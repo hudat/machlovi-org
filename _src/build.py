@@ -1,0 +1,464 @@
+"""Build machlovi.org: static pages with numbered, linked citations.
+
+Run:  python3 _src/build.py      (from the repo root)
+Folders starting with "_" are not published by GitHub Pages.
+"""
+import html, json, os, re
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+SITE = "https://machlovi.org"
+UPDATED = "2026-12-08"
+
+# ---------------------------------------------------------------- sources
+S = {
+ "gaz1890": ("Gazetteer of Kashmir and Ladak (1890), entry “MACHALU”, p. 578; Saltoro entry pp. 714–715", "https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt"),
+ "gaz1890pop": ("Gazetteer of Kashmir and Ladak (1890), Khapalu population table, pp. 487–488", "https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt"),
+ "thomson": ("Thomas Thomson, Western Himalaya and Tibet (1852), p. 209", "https://archive.org/details/westernhimalayaa42146gut"),
+ "vigne": ("G. T. Vigne, Travels in Kashmir, Ladak, Iskardo, vol. 2 (1842)", "https://archive.org/details/travelsinkashmir02vign"),
+ "doam": ("Department of Archaeology & Museums, Pakistan: Khanqah-e-Moallah Machulo, site 8198", "https://doam.gov.pk/public/sites/8198"),
+ "icimod": ("ICIMOD (2022), Building resilience to water-induced hazards in Gilgit-Baltistan, Disaster Profile of Khaplu", "https://adaptationataltitude.org/wp-content/uploads/2023/08/himaldoc2022_ib_buildingresiliencetowater-inducedhazardsingb_1.pdf"),
+ "undp": ("UNDP GLOF-II project, 2022 flood report, Annex B", "https://www.adaptation-undp.org/sites/default/files/resources/glof-ii-flood_report.pdf"),
+ "lurralde": ("Barbier, Rico & Izagirre, Lurralde 47 (2024), pp. 101–134 (in Basque)", "https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf"),
+ "ffb2017": ("Felix Foundation Baltistan, Report on content training phase II (2017)", "https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf"),
+ "ffb2015": ("Felix Foundation Baltistan, Success stories (2015)", "https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/success-stories-5b0254570d87a.pdf"),
+ "ffbabout": ("Felix Foundation Baltistan, About", "https://felixbaltistan.com/about/"),
+ "zehra": ("Nazeen Zehra, Mujeres del Valle de Hushe (Baltistan Fundazioa, 2014)", "https://biblioteca.hegoa.ehu.eus/downloads/20047/%2Fsystem%2Fpdf%2F3618%2FMUJERES_del_Valle_de_Hushe_Pakistan.pdf"),
+ "dawn2006": ("Dawn, 11 December 2006: Machulu climbing school and climbers", "https://www.dawn.com/news/222837"),
+ "dawn2015": ("Dawn, 18 April 2015: travel feature on Machlu", "https://www.dawn.com/news/1176091"),
+ "hj78": ("Bernadette McDonald, “Days of joy and sorrow”, Himalayan Journal 78 (2023)", "https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/"),
+ "pt2016": ("Javed Machlovi, “The tale of ruined school building in Machulu village of Mashabrum”, Pamir Times, 6 November 2016", "https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/"),
+ "pturdu2019": ("Pamir Times Urdu, 15 March 2019: AIOU exam centre demanded for Ghanche", "https://urdu.pamirtimes.net/2019/03/15/ghanche-aiou-examination-center-demanded/"),
+ "herald2017": ("Herald (Dawn), 2017 travelogue", "http://herald.dawn.com/news/1153704"),
+ "wiki_ghanche": ("Wikipedia: Ghanche District (uncited muhallah list)", "https://en.wikipedia.org/wiki/Ghanche_District"),
+ "wiki_khaplu": ("Wikipedia: Khaplu", "https://en.wikipedia.org/wiki/Khaplu"),
+ "wiki_mla": ("Wikipedia: Machulo La", "https://en.wikipedia.org/wiki/Machulo_La"),
+ "wiki_chaqchan": ("Wikipedia: Chaqchan Mosque", "https://en.wikipedia.org/wiki/Chaqchan_Mosque"),
+ "wiki_dogra": ("Wikipedia: Dogra invasion of Baltistan", "https://en.wikipedia.org/wiki/Dogra_invasion_of_Baltistan"),
+ "tns2017": ("The News on Sunday (2017), “Kingdom in the high mountains”", "https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains"),
+ "francke": ("A. H. Francke, Antiquities of Indian Tibet, vol. 2, Khapalu chronicle", "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page-hr/0207.html.en"),
+ "noorb": ("noorbakhshia.com (2018), list of Noorbakhshi scholars", "https://www.noorbakhshia.com/en/?p=1308"),
+ "visitin": ("Visit In Pakistan (2022), Things to do in Machulo (travel site, unverified)", "https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/"),
+ "akdn": ("AKDN: Conservation and development in Gilgit-Baltistan", "https://the.akdn/en/where-we-work/south-asia/pakistan/conservation-and-development-in-gilgit-baltistan-pakistan"),
+ "apricot_la": ("Apricot Tours: Machulo La trek (tour operator)", "https://www.apricottours.pk/tours/machulo-la-trek/"),
+ "apricot_day": ("Apricot Tours: Machulo valley tour (tour operator)", "https://www.apricottours.pk/tours/machulo-valley-tour/"),
+ "machulocompk": ("Machulo Treks & Tours: Machulo La trek (local operator, Skardu)", "https://machulo.com.pk/destinations/machulo-la-trek/"),
+ "jasmine": ("Jasmine Tours: Machulu Top La trek (tour operator)", "https://www.jasminetours.com/tour/machulu-top-la-trek"),
+ "pktraveler": ("Pakistan Traveler: Machulo La trek", "https://pakistantraveler.com/machulo-la-trek"),
+ "frogs": ("Ze Wandering Frogs (2018), Machollo: a traditional village in Baltistan (travel blog)", "https://www.zewanderingfrogs.com/skardu/machollo-a-traditional-pakistani-village-in-baltistan-hushe-valley"),
+ "swisssherpa": ("Swiss Sherpa Foundation: education of high porters, Hushe valley (2017)", "https://www.swiss-sherpa.org/project/education-of-high-porters-hushe-valley-pakistan-may-2017"),
+ "mayfung_dawn": ("Dawn: Mayfung festival in Baltistan", "https://www.dawn.com/news/1962560"),
+ "balti": ("Wikipedia: Balti language", "https://en.wikipedia.org/wiki/Balti_language"),
+ "prince": ("The Prince Organization (2018), villages of Ghanche (blog)", "https://www.theprinceorganization.com/2018/09/ghanche-kharmang-village-mehdiabad.html"),
+ "family": ("Machlovi family (family-provided information)", "https://machlovi.com/"),
+}
+
+# ---------------------------------------------------------------- pages
+NAV = [("/", "Machulu"), ("/history/", "History"), ("/khanqah-e-mualla/", "Khanqah-e-Mualla"),
+       ("/mountaineering/", "Climbers"), ("/visit/", "Visiting"), ("/photos/", "Photos"),
+       ("/sources/", "Sources"), ("/about/", "About")]
+
+def pic(name, alt, w=1200, h=800, cls="", lazy=True, pos=""):
+    st = f' style="object-position:{pos}"' if pos else ""
+    load = 'loading="lazy" ' if lazy else 'fetchpriority="high" '
+    return (f'<img class="{cls}" src="/photos/{name}-700.webp" srcset="/photos/{name}-700.webp 700w, /photos/{name}-1200.webp 1200w" '
+            f'sizes="(max-width: 760px) 100vw, 760px" alt="{html.escape(alt)}" width="{w}" height="{h}" {load}decoding="async"{st} />')
+
+PAGES = []
+def page(path, title, desc, h1, lede, body, hero=None, schema=None, og=None, kind="WebPage"):
+    PAGES.append(dict(path=path, title=title, desc=desc, h1=h1, lede=lede, body=body, hero=hero, schema=schema or [], og=og, kind=kind))
+
+# ---- home
+page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machlovi.org",
+ "Machulu (Machulo, Machlu) is a Balti village near Khaplu in Ghanche District, Gilgit-Baltistan, Pakistan. Its history, Khanqah-e-Mualla, climbers, photos and sources, compiled with citations.",
+ "Machulu",
+ "A Balti village of terraced fields and apricot orchards in the lower Hushe valley, Ghanche District, Gilgit-Baltistan, Pakistan. Also written Machulo, Machlu and مچلو.",
+ """
+<dl class="facts">
+  <div><dt>Location</dt><dd>Lower Hushe valley, about 15&nbsp;km by road from Khaplu [[apricot_day]]</dd></div>
+  <div><dt>District</dt><dd>Ghanche, Gilgit-Baltistan, Pakistan; Masherbrum subdivision [[pturdu2019]]</dd></div>
+  <div><dt>Elevation</dt><dd>About 2,500–2,600&nbsp;m; the 1890 Gazetteer gives 8,600&nbsp;ft [[gaz1890]] [[apricot_la]]</dd></div>
+  <div><dt>People</dt><dd>Roughly 5,000 (informal estimates; no published census figure) [[lurralde]] [[frogs]]</dd></div>
+  <div><dt>Language</dt><dd>Balti [[ffb2017]]</dd></div>
+  <div><dt>Landmark</dt><dd><a href="/khanqah-e-mualla/">Khanqah-e-Mualla</a>, 19th century [[doam]]</dd></div>
+</dl>
+
+<section>
+<h2>The village</h2>
+<p>Machulu lies in its own side valley, cut by the Machulo Nallah stream, where it meets the lower Hushe River across the Shyok from Khaplu [[icimod]] [[gaz1890]]. The valley above the village covers about 32.5&nbsp;km² [[lurralde]]. In 1890 the <em>Gazetteer of Kashmir and Ladak</em> described it as “a collection of villages” at the junction of the Saltoro and Hushe streams, with more than two hundred houses together with neighbouring Tallis [[gaz1890]].</p>
+<p>Apricot orchards dominate the fields, and the village is known for dried apricots and apricot-kernel oil [[lurralde]] [[frogs]]. A long irrigation channel feeds the terraces [[visitin]], and local farmers built the first greenhouses in the valley [[ffb2015]]. Portering and expedition work on the Karakoram peaks are a major source of income [[prince]] [[dawn2006]].</p>
+<p>Machulu is the largest of the Hushe valley’s villages by most accounts, home to roughly a quarter of the valley’s people [[lurralde]]. Its people are Balti and, like the whole valley, follow the Noorbakhshi tradition of Islam [[ffb2017]].</p>
+</section>
+
+<section>
+<h2>Explore</h2>
+<div class="cards">
+  <a href="/history/"><b>History</b><span>From Thomson’s “Machulu river” in 1847 to the kingdom of Khaplu.</span></a>
+  <a href="/khanqah-e-mualla/"><b>Khanqah-e-Mualla</b><span>The 19th-century khanqah at the heart of the village.</span></a>
+  <a href="/mountaineering/"><b>Climbers</b><span>Machulu’s K2 summiters, rescuers and its climbing school.</span></a>
+  <a href="/visit/"><b>Visiting</b><span>Getting there, and the Machulo La trek to a view of K2.</span></a>
+  <a href="/photos/"><b>Photos</b><span>Machulu in July 2017, photographed by Husam Machlovi.</span></a>
+  <a href="/sources/"><b>Sources</b><span>Every fact on this site, with its source and how reliable it is.</span></a>
+</div>
+</section>
+
+<section>
+<h2>Why this site exists</h2>
+<p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the Machlovi family, whose name means “from Machulu” [[family]]. <a href="/about/">More about this site</a>.</p>
+</section>
+""",
+ hero=("village-among-poplars", "Houses among poplars and orchards in Machulu, beneath the Karakoram"),
+ kind="WebPage")
+
+# ---- history
+page("/history/", "History of Machulu, Ghanche: from 1847 to today | machlovi.org",
+ "Dated history of Machulu village in Ghanche, Gilgit-Baltistan: Thomson’s 1847 Machulu river, the 1890 Gazetteer entry, the kingdom of Khaplu, Dogra rule, 1947 and the modern district, with sources and conflicting dates flagged.",
+ "History",
+ "What the written record says about Machulu, and the history of the Khaplu region around it. Where sources disagree, both versions are given.",
+ """
+<section>
+<h2>Machulu in the written record</h2>
+<ol class="lineage">
+  <li><span class="role">November 1847</span><span class="name">The “Machulu river”</span>
+  <span class="note">The botanist Thomas Thomson crossed the Shyok and named the combined Saltoro and Hushe stream the “Machulu river”, describing “the wide valley of the Machulu”. This is the earliest dated use of the name found in print [[thomson]].</span></li>
+  <li><span class="role">1890</span><span class="name">The Gazetteer’s “MACHALU”</span>
+  <span class="note">The <em>Gazetteer of Kashmir and Ladak</em> gives Machalu its own entry: “a collection of villages” at the junction of the Saltoro river and the Hushe stream, at about 8,600&nbsp;ft, with “over two hundred houses” together with Tallis [[gaz1890]]. Its population table for the Khapalu district counts Machulu with Tallis at 250 houses [[gaz1890pop]]. The Gazetteer contradicts itself on which bank of the Hushe the village stands [[gaz1890]].</span></li>
+  <li><span class="role">19th century</span><span class="name">Khanqah-e-Mualla</span>
+  <span class="note">The khanqah at the centre of the historic settlement is dated to the 19th century by Pakistan’s Department of Archaeology [[doam]]. <a href="/khanqah-e-mualla/">More on the khanqah</a>.</span></li>
+  <li><span class="role">1950s</span><span class="name">The first school</span>
+  <span class="note">The scholar Ali Musa founded the primary school at Machulu Marain. It became a middle school in the 1970s and moved to a new building in 1990 [[pt2016]].</span></li>
+  <li><span class="role">1997</span><span class="name">A climbing school</span>
+  <span class="note">Young men of Machulu began a climbing school on their own initiative, later named after the Basque climber Félix Iñurrategi [[ffb2017]] [[dawn2006]].</span></li>
+  <li><span class="role">2002 – 2012</span><span class="name">Floods on the Machulo Nallah</span>
+  <span class="note">Debris flows in 2002 and 2008 destroyed flour mills and bridges; flash floods in 2011 and 2012 damaged forest and farmland [[icimod]].</span></li>
+  <li><span class="role">2004</span><span class="name">K2</span>
+  <span class="note">Two Machulu climbers were reported among the first Balti climbers to reach the summit of K2 [[dawn2006]]. <a href="/mountaineering/">More on Machulu’s climbers</a>.</span></li>
+  <li><span class="role">July 2017</span><span class="name">A new school</span>
+  <span class="note">Enayatullah Machlovi celebrated the grand opening of his school in Machulu [[family]].</span></li>
+  <li><span class="role">29 July 2022</span><span class="name">Flood</span>
+  <span class="note">A flood event “Machulo to gamba bagh” was recorded in the UNDP GLOF-II flood report; it was not a glacial lake outburst [[undp]].</span></li>
+</ol>
+<p class="muted">Between 1890 and the 2000s, no public record of Machulu has been found online. Family papers, the khanqah’s records and the memories of elders are the way to fill that gap; <a href="/about/">please share what you know</a>.</p>
+</section>
+
+<section>
+<h2>The Khaplu region around Machulu</h2>
+<p class="muted">Machulu’s wider history is the history of the kingdom of Khaplu. Dates for the region differ between sources; this table gives each version.</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Event</th><th>What sources say</th></tr></thead>
+<tbody>
+<tr><td>Origins of the Yabgo rulers of Khaplu</td><td>About 800 AD [[tns2017]], or after the 10th century [[wiki_khaplu]]</td></tr>
+<tr><td>Islam reaches Khaplu; the Chaqchan Mosque</td><td>Dated to 1370 [[wiki_chaqchan]] or 1381 [[noorb]]</td></tr>
+<tr><td>Skardu annexes Khaplu</td><td>1820 [[wiki_ghanche]], or about 1825–28 by Vigne’s account [[vigne]]</td></tr>
+<tr><td>Dogra conquest</td><td>1839–41 [[wiki_dogra]] [[francke]]</td></tr>
+<tr><td>Khaplu Palace built</td><td>1840 [[tns2017]] [[akdn]]</td></tr>
+<tr><td>Part of Pakistan</td><td>After the 1947–48 war [[wiki_ghanche]]</td></tr>
+<tr><td>End of Khaplu’s princely rule</td><td>1972 [[tns2017]]</td></tr>
+<tr><td>Ghanche District</td><td>Created 1974, merged into Skardu, re-created 1989 [[wiki_ghanche]]</td></tr>
+</tbody></table></div>
+<p>The Gazetteer often names Machulu together with neighbouring Tallis [[gaz1890]], which some accounts call the first seat of the Yabgo rulers before Khaplu. That link has not yet been checked against the standard histories of Baltistan.</p>
+</section>
+""",
+ hero=("river-valley", "The wide river valley below Machulu"), kind="Article")
+
+# ---- khanqah
+page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | machlovi.org",
+ "Khanqah-e-Mualla (Khanqah-e-Moallah Machulo) is a 19th-century khanqah of stone and timber at the centre of Machulu, Ghanche, Gilgit-Baltistan, listed by Pakistan’s Department of Archaeology. Record, photos and open questions.",
+ "Khanqah-e-Mualla",
+ "The khanqah at the heart of Machulu, also written Khanqah-e-Moallah. It is the village’s only listed historic monument.",
+ """
+<section>
+<h2>The official record</h2>
+<p>Pakistan’s Department of Archaeology and Museums lists the khanqah as site 8198, “Khanqah-e-Moallah Machulo” [[doam]]:</p>
+<blockquote>“This Khanqah is situated on a slope in the center of the historic settlement of Machulo, and is primarily built of stone, timber and concrete. The building is square-shaped, with a verandah on its eastern and southern sides.”</blockquote>
+<dl class="facts">
+  <div><dt>Period</dt><dd>19th century CE [[doam]]</dd></div>
+  <div><dt>Ownership</dt><dd>Private [[doam]]</dd></div>
+  <div><dt>Legal protection</dt><dd>Not protected [[doam]]</dd></div>
+  <div><dt>Record’s reference</dt><dd>A. H. Dani, <em>History of Northern Areas of Pakistan</em> (2001) [[doam]]</dd></div>
+</dl>
+<p class="muted">The record files the khanqah as a “tomb”, as it does every khanqah in Ghanche; it is a place of prayer. No conservation work by the Aga Khan Trust for Culture has taken place in Machulu; its Ghanche projects are in Khaplu [[akdn]].</p>
+</section>
+
+<section>
+<h2>What is reported but not confirmed</h2>
+<p>A travel website describes the khanqah as about 380 years old, rebuilt and extended several times, able to hold more than 6,000 worshippers, and led by Syed Munir Hussain, son of the late Syed Muhammad, the “Mir Wa’ez Machulo” [[visitin]]. None of this appears in an official or academic source, and the age conflicts with the 19th-century date in the government record. One possible explanation is an older foundation rebuilt in modern materials, but nothing yet documents it.</p>
+<p>A list of Noorbakhshi scholars names Shaikh Abdul Kareem Imami Machulu and Syed Muhammad Shah Machulu, without dates [[noorb]].</p>
+<p>The khanqah’s founding, its building phases and the lives of its leaders are best recorded by the community itself. <a href="/about/">If you can help, please get in touch</a>.</p>
+</section>
+
+<section>
+<h2>Photos</h2>
+<div class="gallery">
+  <figure class="wide"><a href="/photos/#khanqah">""" + pic("mosque-beneath-peaks", "Khanqah-e-Mualla in Machulu with its carved wooden tower, beneath the Karakoram peaks") + """</a><figcaption>Khanqah-e-Mualla beneath the peaks, July 2017</figcaption></figure>
+  <figure><a href="/photos/">""" + pic("wooden-gallery", "A carved wooden gallery laid with prayer rugs, open to the valley, Machulu") + """</a><figcaption>A carved wooden gallery with prayer rugs</figcaption></figure>
+  <figure><a href="/photos/">""" + pic("hillside-mosque", "A small whitewashed mosque on the hillside, Machulu") + """</a><figcaption>A small mosque on the hillside</figcaption></figure>
+</div>
+</section>
+""",
+ hero=("mosque-beneath-peaks", "Khanqah-e-Mualla in Machulu beneath the Karakoram peaks"), kind="Article",
+ schema=[{"@type": ["PlaceOfWorship", "LandmarksOrHistoricalBuildings"], "@id": SITE + "/khanqah-e-mualla/#khanqah",
+          "name": "Khanqah-e-Mualla", "alternateName": ["Khanqah-e-Moallah Machulo", "Khanqah-e-Moallah"],
+          "description": "A 19th-century khanqah of stone, timber and concrete on a slope at the centre of the historic settlement of Machulu.",
+          "containedInPlace": {"@id": SITE + "/#machulu"}, "sameAs": "https://doam.gov.pk/public/sites/8198",
+          "image": SITE + "/photos/mosque-beneath-peaks.jpg"}])
+
+# ---- mountaineering
+page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing school | machlovi.org",
+ "Machulu, in Ghanche, Gilgit-Baltistan, has a strong mountaineering tradition: climbers reported among the first Balti K2 summiters in 2004, high-altitude rescuers, and a climbing school started in 1997.",
+ "Climbers of Machulu",
+ "Machulu’s best-documented modern story is in the mountains: high-altitude climbers, rescuers and a village climbing school.",
+ """
+<section>
+<h2>K2 and the high peaks</h2>
+<p>In 2006 Dawn reported that Mohammad Khan and Mohammad Hussain of Machulu, with Nisar Hussain of Sadpara, were the first Balti climbers to reach the summit of K2, in 2004 [[dawn2006]]. The same report names Ibrahim Rustam, born in Machulu, who had summited Gasherbrum II twice and Muztagh Ata and joined a 1995 Everest expedition [[dawn2006]].</p>
+<p>In 2023 the <em>Himalayan Journal</em> profiled Muhammad Hussain of Machulu, known as “Little Hussain”, who has carried out six high-altitude rescues, including on Broad Peak in 2021, and Muhammad Ali Machulu, with some thirty years of high-altitude work and five summits of Gasherbrum II [[hj78]]. Whether “Little Hussain” is the Mohammad Hussain of the 2004 K2 climb is not confirmed.</p>
+</section>
+
+<section>
+<h2>The climbing school</h2>
+<p>A climbing school was begun in Machulu in 1997 “on self-basis” by Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali and others, and was later named after the Basque climber Félix Iñurrategi, who died on Gasherbrum II in 2000 [[ffb2017]] [[zehra]]. By 2006 it had about fifty graduates [[dawn2006]].</p>
+<p>The Felix Foundation Baltistan, based in Machulu and supported from the Basque Country, grew out of that friendship. It has run teacher training, a women’s training centre opened in 2007, higher-education grants and a guest house [[ffbabout]] [[zehra]] [[ffb2017]]. In 2017 the Swiss Sherpa Foundation trained porters from the Hushe valley [[swisssherpa]].</p>
+</section>
+""",
+ hero=("valley-view", "Looking down the long mountain valley from Machulu"), kind="Article")
+
+# ---- visit
+page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machlovi.org",
+ "How to reach Machulu from Skardu and Khaplu, and the Machulo La trek to a view of K2, Broad Peak, the Gasherbrums and Masherbrum, with altitudes as given by different sources.",
+ "Visiting Machulu",
+ "Machulu is reached by road from Khaplu, and it is the starting point of the Machulo La trek, sold as the easiest way to see K2.",
+ """
+<section>
+<h2>Getting there</h2>
+<p>From Skardu, the road to Khaplu takes three to four hours. From Khaplu the road crosses the Shyok at the Saling bridge into the Hushe valley, and Machulu is about 15&nbsp;km, or half an hour, further on [[apricot_day]] [[jasmine]] [[ffb2017]]. Some sources give about 10&nbsp;km. A 2017 travelogue describes reaching an upper part of the village on foot [[herald2017]].</p>
+<p>Tour operators sell day trips from Khaplu for the apricot orchards and views [[apricot_day]]. A guest house run by the Felix Foundation has been listed for visitors [[machulocompk]].</p>
+</section>
+
+<section>
+<h2>The Machulo La trek</h2>
+<p>Above the village, the Machulo La pass and ridge give a view of K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum [[wiki_mla]]. The route climbs through the village’s summer pastures [[apricot_la]] [[machulocompk]].</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Height given</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td>4,500 m</td><td>[[pktraveler]]</td></tr>
+<tr><td>4,700–4,800 m</td><td>[[machulocompk]]</td></tr>
+<tr><td>About 5,000 m</td><td>[[wiki_mla]]</td></tr>
+<tr><td>5,071 m</td><td>[[jasmine]]</td></tr>
+<tr><td>4,900 m and 5,200 m</td><td>[[apricot_la]]</td></tr>
+</tbody></table></div>
+<p class="muted">The heights differ because sources measure the pass, the viewpoint and the camps. The local operator Machulo Treks &amp; Tours says its founders first explored the viewpoint in 1994 [[machulocompk]].</p>
+</section>
+
+<section>
+<h2>Seasons and hazards</h2>
+<p>The Machulo Nallah stream is prone to debris flows and flash floods in summer, recorded in 2002, 2008, 2011, 2012 and 2022 [[icimod]] [[undp]]. Check local conditions before travelling in the monsoon months.</p>
+</section>
+""",
+ hero=("harvest-path-peaks", "A path between harvested fields beneath the Karakoram peaks in Machulu"), kind="Article")
+
+# ---- photos
+PHOTOS = [
+ ("mosque-beneath-peaks","Khanqah-e-Mualla beneath the peaks","Khanqah-e-Mualla in Machulu with its carved wooden tower, beneath the Karakoram peaks",1200,800,"wide","khanqah"),
+ ("harvest-path-peaks","A path between the harvested fields","A path between harvested fields and fruit trees beneath jagged Karakoram peaks, Machulu",1200,800,"",""),
+ ("village-among-poplars","Houses among the poplars","Flat-roofed houses among poplar and fruit trees, Machulu",1200,800,"",""),
+ ("flat-rooftops","Flat earthen rooftops","Flat earthen rooftops of village houses seen from above, Machulu",1200,800,"",""),
+ ("terraced-fields-orchard","Terraced fields at harvest","Terraced fields at harvest edged with fruit trees, Machulu",1200,800,"",""),
+ ("working-the-terraces","Working the terraces","A person working the terraced fields in summer, Machulu",1200,800,"",""),
+ ("village-below-peaks","The village below the peaks","Houses and poplars below snow-dusted peaks, Machulu",800,1200,"tall",""),
+ ("covered-lane","A covered lane","A narrow covered lane between dry-stone houses, roofed with timber beams, Machulu",800,1200,"tall",""),
+ ("wooden-gallery","A carved wooden gallery","A carved wooden gallery laid with prayer rugs, open to the valley, Machulu",1200,800,"",""),
+ ("hillside-mosque","A small mosque on the hillside","A small whitewashed mosque with a little tower on a rocky hillside, Machulu",1200,800,"",""),
+ ("house-red-balcony","A house with a red balcony","A two-storey stone house with a red wooden balcony, Machulu",1200,800,"",""),
+ ("stone-timber-house","A house of stone and timber","A house built of stone and timber with wooden window frames, Machulu",1200,800,"",""),
+ ("river-valley","The river valley below","A wide braided river valley between bare mountains, seen from Machulu",1200,800,"wide",""),
+ ("lamb","A lamb","Close-up of a brown and white lamb, Machulu",1200,800,"",""),
+ ("calf","A calf in its stall","A young calf looking up from its stall, Machulu",800,1200,"",""),
+ ("green-valley-slopes","Green slopes beneath bare mountains","Green poplars and fields on slopes beneath bare mountains, Machulu",1200,800,"",""),
+ ("valley-view","Looking down the valley","Looking down a long mountain valley under cloud, Machulu",1200,800,"",""),
+ ("river-and-orchards","Orchards along the river","Orchards and green fields along a broad river, Machulu",1200,800,"",""),
+ ("mountain-and-river","A mountain spur above the river plain","A rocky mountain spur above the river plain, Machulu",1200,800,"",""),
+ ("enayatullah-machlovi-school-opening-machulu","Enayatullah Machlovi at the grand opening of his school, July 2017","Enayatullah Machlovi at the grand opening of his school in Machulu, with students and families gathered under a vine-covered pergola, July 2017",1200,900,"wide",""),
+ ("enayatullah-machlovi-machulu","Enayatullah Machlovi","Enayatullah Machlovi on a hillside above the river valley in Machulu, 2017",1200,800,"",""),
+ ("husam-machlovi-machulu","Husam Machlovi","Husam Machlovi on a ridge above the river valley in Machulu, 2017",1200,800,"",""),
+]
+figs = []
+for n, cap, alt, w, h, cls, anchor in PHOTOS:
+    idattr = f' id="{anchor}"' if anchor else ""
+    c = f' class="{cls}"' if cls else ""
+    figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-1200.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap)}</figcaption></figure>')
+page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machlovi.org",
+ "Photographs of Machulu village in Ghanche, Gilgit-Baltistan, taken by Husam Machlovi in July 2017: Khanqah-e-Mualla, terraced fields, houses, lanes, valleys and family.",
+ "Photos",
+ "Machulu in July 2017, photographed by Husam Machlovi.",
+ '<section><div class="gallery">' + "\n".join(figs) + '</div><p class="muted">Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machlovi.org”.</p></section>',
+ hero=None, kind="CollectionPage")
+
+# ---- about
+page("/about/", "About machlovi.org | Machulu’s community and heritage site",
+ "machlovi.org is a community and heritage site about Machulu village, kept by the Machlovi family. How facts are sourced, and how to contribute history, photos or corrections.",
+ "About this site",
+ "machlovi.org gathers what is known about Machulu, with a source for every fact, and invites the village’s people to add what only they know.",
+ """
+<section>
+<h2>Who keeps it</h2>
+<p>The site is kept by the Machlovi family. The family name was created by Enayatullah Machlovi and means “from Machulu”; the story of the name is at <a href="https://machlovi.com/">machlovi.com</a> [[family]]. Photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in July 2017.</p>
+</section>
+<section>
+<h2>How facts are sourced</h2>
+<p>Every statement links to its source. Official records, academic work and historical texts are preferred; travel sites and Wikipedia are used only where nothing better exists, and are marked as such on the <a href="/sources/">sources page</a>. Where sources disagree, both versions are given. Information that comes from the family is labelled as family-provided.</p>
+</section>
+<section>
+<h2>Contribute</h2>
+<p>Much of Machulu’s history is held in families, not archives: the founding of the khanqah, the muhallahs and their names, old photos and documents, the lives of teachers, scholars and climbers. If you can add to it or correct it, please get in touch through <a href="https://husammachlovi.com/">husammachlovi.com</a>.</p>
+</section>
+""", kind="AboutPage")
+
+# ---------------------------------------------------------------- render
+CSS_VER = "1"
+def render(p):
+    used = []
+    def cite(m):
+        k = m.group(1)
+        if k not in used: used.append(k)
+        n = used.index(k) + 1
+        return f'<sup class="ref"><a href="#ref-{n}" aria-label="Source {n}">{n}</a></sup>'
+    body = re.sub(r"\s+\[\[", "[[", p["body"])
+    body = re.sub(r"\[\[(\w+)\]\]", cite, body)
+    body = re.sub(r"</sup> <sup", "</sup><sup", body)
+    refs = "".join(f'<li id="ref-{i+1}"><a href="{html.escape(S[k][1])}" rel="noopener">{html.escape(S[k][0])}</a></li>' for i, k in enumerate(used))
+    refs_html = f'<section class="refs"><h2>Sources</h2><ol>{refs}</ol></section>' if used else ""
+
+    url = SITE + p["path"]
+    hero_html, og_img = "", SITE + "/photos/village-among-poplars.jpg"
+    if p["hero"]:
+        n, alt = p["hero"]
+        hero_html = f'<div class="hero-image">{pic(n, alt, lazy=False)}</div>'
+        og_img = SITE + f"/photos/{n}-1200.webp"
+        if n in ("village-among-poplars", "mosque-beneath-peaks"):
+            og_img = SITE + f"/photos/{n}.jpg"
+
+    nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == p["path"] else ""}>{t}</a>' for h, t in NAV)
+
+    graph = [{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "machlovi.org", "inLanguage": "en",
+              "publisher": {"@id": "https://machlovi.com/#website"}},
+             {"@type": p["kind"] if p["kind"] != "Article" else "WebPage", "@id": url + "#webpage", "url": url, "name": p["title"],
+              "description": p["desc"], "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#machulu"},
+              "dateModified": UPDATED, "inLanguage": "en"}]
+    if p["path"] == "/":
+        graph.append({"@type": "Place", "@id": SITE + "/#machulu", "name": "Machulu",
+            "alternateName": ["Machulo", "Machlu", "Machalu", "Machollo", "مچلو"], "url": SITE + "/",
+            "description": "A Balti village in the lower Hushe valley, Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km from Khaplu.",
+            "address": {"@type": "PostalAddress", "addressLocality": "Machulu", "addressRegion": "Gilgit-Baltistan", "addressCountry": "PK"},
+            "containedInPlace": {"@type": "AdministrativeArea", "name": "Ghanche District", "sameAs": "https://en.wikipedia.org/wiki/Ghanche_District"},
+            "containsPlace": {"@id": SITE + "/khanqah-e-mualla/#khanqah"},
+            "sameAs": ["https://machlovi.com/#machulu"],
+            "image": SITE + "/photos/village-among-poplars.jpg"})
+    else:
+        graph.append({"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Machulu", "item": SITE + "/"},
+            {"@type": "ListItem", "position": 2, "name": p["h1"], "item": url}]})
+    graph += p["schema"]
+    ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
+
+    crumbs = "" if p["path"] == "/" else f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Machulu</a> &rsaquo; <span aria-current="page">{html.escape(p["h1"])}</span></nav>'
+    lb = LIGHTBOX if 'class="zoom"' in body else ""
+    return f"""<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>{html.escape(p["title"])}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="{html.escape(p["desc"])}" />
+  <link rel="canonical" href="{url}" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta name="theme-color" content="#f4f1ea" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="{"article" if p["kind"] == "Article" else "website"}" />
+  <meta property="og:site_name" content="machlovi.org" />
+  <meta property="og:url" content="{url}" />
+  <meta property="og:title" content="{html.escape(p["title"])}" />
+  <meta property="og:description" content="{html.escape(p["desc"])}" />
+  <meta property="og:image" content="{og_img}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">
+{ld}
+  </script>
+  <script>try{{if(localStorage.getItem("machlovi-theme")==="dark")document.documentElement.setAttribute("data-theme","dark")}}catch(e){{}}</script>
+  <link rel="stylesheet" href="/styles.css?v={CSS_VER}" />
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <header class="site">
+    <div class="bar">
+      <a class="brand" href="/">machlovi<span>.org</span></a>
+      <button id="theme-toggle" type="button" aria-label="Switch to dark theme">
+        <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+    <nav class="sitenav" aria-label="Site">{nav}</nav>
+  </header>
+  <main id="content">
+    {hero_html}
+    <div class="intro">
+      {crumbs}
+      <h1>{html.escape(p["h1"])}</h1>
+      <p class="lede">{p["lede"]}</p>
+    </div>
+    {body}
+    {refs_html}
+  </main>
+  <footer class="site">
+    <div>machlovi.org: Machulu’s community and heritage site, kept by the Machlovi family. Updated {UPDATED}.</div>
+    <div><a href="https://machlovi.com/">machlovi.com</a> &middot; the story of the Machlovi name</div>
+  </footer>
+{lb}
+  <script>
+  {{
+    const root=document.documentElement, btn=document.getElementById("theme-toggle");
+    const apply=t=>{{const d=t==="dark";d?root.setAttribute("data-theme","dark"):root.removeAttribute("data-theme");btn.setAttribute("aria-label",d?"Switch to light theme":"Switch to dark theme");try{{localStorage.setItem("machlovi-theme",t)}}catch(e){{}}}};
+    let saved="light";try{{saved=localStorage.getItem("machlovi-theme")||"light"}}catch(e){{}}
+    apply(saved);
+    btn.addEventListener("click",()=>apply(root.getAttribute("data-theme")==="dark"?"light":"dark"));
+  }}
+  </script>
+</body>
+</html>
+"""
+
+LIGHTBOX = """  <dialog class="lightbox" aria-label="Photo viewer">
+    <button type="button" class="lb-close" aria-label="Close">&times;</button>
+    <button type="button" class="lb-prev" aria-label="Previous photo">&lsaquo;</button>
+    <figure><img alt="" /><figcaption></figcaption></figure>
+    <button type="button" class="lb-next" aria-label="Next photo">&rsaquo;</button>
+  </dialog>
+  <script>
+  {
+    const links=[...document.querySelectorAll(".gallery a.zoom")], dlg=document.querySelector(".lightbox");
+    if(links.length&&dlg&&dlg.showModal){
+      const img=dlg.querySelector("img"), cap=dlg.querySelector("figcaption"); let i=0;
+      const show=n=>{i=(n+links.length)%links.length;const a=links[i];img.src=a.href;img.alt=a.querySelector("img").alt;cap.textContent=a.parentElement.querySelector("figcaption").textContent};
+      links.forEach((a,n)=>a.addEventListener("click",e=>{e.preventDefault();show(n);dlg.showModal()}));
+      dlg.querySelector(".lb-close").addEventListener("click",()=>dlg.close());
+      dlg.querySelector(".lb-prev").addEventListener("click",()=>show(i-1));
+      dlg.querySelector(".lb-next").addEventListener("click",()=>show(i+1));
+      dlg.addEventListener("click",e=>{if(e.target===dlg)dlg.close()});
+      dlg.addEventListener("keydown",e=>{if(e.key==="ArrowLeft")show(i-1);if(e.key==="ArrowRight")show(i+1)});
+    }
+  }
+  </script>"""
+
+for p in PAGES:
+    out = os.path.join(ROOT, p["path"].strip("/"), "index.html")
+    os.makedirs(os.path.dirname(out), exist_ok=True)
+    open(out, "w").write(render(p))
+
+# sitemap
+urls = [p["path"] for p in PAGES] + ["/sources/"]
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+for u in urls:
+    sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod></url>")
+sm.append("</urlset>")
+open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
+print("built", len(PAGES), "pages")

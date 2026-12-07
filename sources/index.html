@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Machulu sources: what the public record says | machlovi.org</title>
+<meta name="claude:search" content="A sourced research catalog of everything publicly documented about Machulu, a Balti village in Ghanche District, Gilgit-Baltistan, Pakistan. Readers browse sections on geography, history, the khanqah, people and media, each fact with a linked source and reliability tag, plus lists of what is safe to publish and known errors. Laid out like an archive finding aid with a timeline of the public record.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Every publicly documented fact about Machulu, Ghanche, Gilgit-Baltistan, with its source and a reliability rating, contradictions flagged, and a list of known errors that circulate online.">
+<link rel="canonical" href="https://machlovi.org/sources/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta name="robots" content="index, follow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&family=Archivo+Narrow:wght@500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, scholarly, careful about certainty, an archive register, not a brochure.
+   IDEA: a finding aid in a regional archive: every record carries its provenance stamp.
+   PICTURE: the record itself on a timeline, two survey entries, a century of silence, then the modern sources.
+   COLOUR and TYPE: white paper, Karakoram stone grey bands, apricot accent; Literata text, Archivo Narrow labels.
+   LAYOUT: title and summary, timeline band, section links, long-form catalog in one readable column with full-width tables. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141517);--ink:light-dark(#1d1f22,#e9e7e2);--mute:light-dark(#5c6066,#a3a7ad);
+--stone:light-dark(#eceae6,#202226);--rule:light-dark(#d9d6d0,#34373c);--apricot:light-dark(#b45a12,#f0a25a);
+--off:light-dark(#1f5c99,#8cc0f5);--acad:light-dark(#2f6b3a,#9fd4a8);--media:light-dark(#6a3d8f,#cfa8f0);
+--ngo:light-dark(#8a5a00,#f0c76a);--tour:light-dark(#9a3b3b,#f0a0a0);--ugc:light-dark(#5c6066,#b9bdc3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.62 Literata,Georgia,serif;overflow-x:clip}
+a{color:var(--apricot);text-underline-offset:3px;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(5vw,16px)}
+header.wrap{padding-top:clamp(32px,5vw,64px);padding-bottom:22px}
+.kicker{font:600 15px/1.2 "Archivo Narrow",system-ui,sans-serif;color:var(--apricot);margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:600;margin:0 0 16px;text-wrap:balance}
+.lede{max-width:68ch;color:var(--mute);margin:0}
+.stats{display:flex;flex-wrap:wrap;gap:10px 28px;margin:20px 0 0;font:500 15px/1.3 "Archivo Narrow",system-ui,sans-serif;color:var(--mute)}
+.stats b{display:block;font:600 26px/1.1 Literata,serif;color:var(--ink)}
+.band{background:var(--stone);padding:clamp(22px,3vw,36px) 0}
+.fig{position:relative;height:96px}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.events{list-style:none;margin:10px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:6px 22px;font:500 15px/1.35 "Archivo Narrow",system-ui,sans-serif}
+.events li{display:flex;gap:8px;align-items:baseline}.events b{font-weight:600;flex:none;width:3.2em}.events i{flex:none;width:9px;height:9px;border-radius:50%;background:currentColor;align-self:center}
+.figcap{font:500 15px/1.4 "Archivo Narrow",system-ui,sans-serif;color:var(--mute);margin:8px 0 0}
+nav.scroll{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:14px 0;border-bottom:1px solid var(--rule);background:var(--bg);z-index:2}
+@media(min-width:900px){nav.scroll{position:sticky;top:0}}
+nav.scroll a{flex:none;font:600 15px/1 "Archivo Narrow",system-ui,sans-serif;color:var(--ink);text-decoration:none;padding:10px 12px;border:1px solid var(--rule);border-radius:999px;min-height:44px;display:flex;align-items:center}
+nav.scroll a:hover,nav.scroll a:focus-visible{border-color:var(--apricot);color:var(--apricot)}
+.key{display:flex;flex-wrap:wrap;gap:8px 16px;margin:18px 0 0;font:500 14px/1.3 "Archivo Narrow",system-ui,sans-serif;color:var(--mute)}
+.key span.tag{margin-right:6px}
+main{padding-bottom:64px}
+main h2{font-size:clamp(26px,3.4vw,34px);line-height:1.12;font-weight:600;margin:56px 0 14px;text-wrap:balance}
+main h3{font:600 20px/1.3 Literata,serif;margin:32px 0 10px}
+main p,main li{max-width:70ch}
+main ul,main ol{padding-left:1.2em}
+main li{margin:4px 0}
+.tw{overflow-x:auto;margin:14px 0 22px;border-top:2px solid var(--ink)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+th{font:600 14px/1.3 "Archivo Narrow",system-ui,sans-serif;text-align:left;color:var(--mute);padding:10px 12px 8px 0;border-bottom:1px solid var(--rule)}
+td{vertical-align:top;padding:10px 12px 10px 0;border-bottom:1px solid var(--rule)}
+td:first-child{width:42%}
+.tag{display:inline-block;font:600 12px/1 "Archivo Narrow",system-ui,sans-serif;letter-spacing:.02em;padding:4px 6px 3px;border-radius:4px;border:1px solid currentColor;white-space:nowrap;vertical-align:1px}
+.t-off{color:var(--off)}.t-acad{color:var(--acad)}.t-media{color:var(--media)}.t-ngo{color:var(--ngo)}.t-tour{color:var(--tour)}.t-ugc{color:var(--ugc)}
+footer{border-top:1px solid var(--rule);padding:22px 0 40px;font:500 14px/1.5 "Archivo Narrow",system-ui,sans-serif;color:var(--mute)}
+@media(prefers-reduced-motion:no-preference){.dot{animation:pop .5s ease-out both}@keyframes pop{from{opacity:0;transform:translateY(6px)}}}
+@media(max-width:600px){table{font-size:14px}td:first-child{width:auto}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--rule)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:6.5em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6em;margin-inline-start:-6.5em;white-space:normal;font:600 13px/1.5 "Archivo Narrow",system-ui,sans-serif;color:var(--mute)}.stack td:empty{display:none}.fig{height:96px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<header class="wrap">
+  <p class="kicker"><a href="/" style="color:inherit">&larr; machlovi.org</a> &middot; Sources</p>
+  <h1>Machulu&#x27;s public record: what the sources say</h1>
+  <p class="lede">Everything findable in public sources about Machulu (Machulo, Machlu, Machalu, مچلو), a Balti village in Ghanche District, Gilgit-Baltistan, Pakistan. Each fact carries its source and a reliability rating; contradictions are flagged beside the fact.</p>
+  <div class="stats">
+    <div><b>119</b>linked citations</div>
+    <div><b>39</b>distinct sources</div>
+    <div><b>12</b>known errors to avoid</div>
+    <div><b>5</b>research areas</div>
+  </div>
+</header>
+<div class="band">
+  <div class="wrap">
+    <div class="fig" id="tl" role="img" aria-label="Timeline of dated public records about Machulu, from 1847 and 1890, then a gap until 2002, then records up to 2024"><svg></svg></div>
+    <ol class="events"><li><i class="t-acad"></i><b>1847</b><span>Thomson names the “Machulu river”</span></li><li><i class="t-acad"></i><b>1890</b><span>Gazetteer of Kashmir and Ladak: “MACHALU”</span></li><li><i class="t-acad"></i><b>2002</b><span>Debris flow, Machulo Nallah</span></li><li><i class="t-media"></i><b>2004</b><span>Machulu climbers on K2 (reported 2006)</span></li><li><i class="t-acad"></i><b>2008</b><span>Debris flow destroys 7 mills</span></li><li><i class="t-acad"></i><b>2011</b><span>Flash flood</span></li><li><i class="t-ngo"></i><b>2014</b><span>Zehra, Mujeres del Valle de Hushe</span></li><li><i class="t-media"></i><b>2016</b><span>Pamir Times: Machulu school op-ed</span></li><li><i class="t-ngo"></i><b>2017</b><span>Felix Foundation training report</span></li><li><i class="t-acad"></i><b>2022</b><span>ICIMOD hazard profile; UNDP flood list</span></li><li><i class="t-media"></i><b>2023</b><span>Himalayan Journal climber profiles</span></li><li><i class="t-acad"></i><b>2024</b><span>Lurralde study of the Hushe valley</span></li></ol>
+    <p class="figcap">The public record: two survey-era entries, more than a century with nothing found, then modern hazard, mountaineering, NGO and academic sources.</p>
+  </div>
+</div>
+<div class="wrap">
+  <nav class="scroll" aria-label="Sections"><a href="#five-spellings-one-place-names-location">names, location and administration</a><a href="#a-19th-century-khanqah-and-a-survey-era">history, religion and heritage</a><a href="#apricots-porters-and-a-basque-partnershi">population, economy, education and services</a><a href="#k2-from-the-back-door-tourism-people-and">tourism, people and media</a><a href="#gaps-that-need-offline-or-community-sour">Gaps that need offline or community sources</a><a href="#what-to-publish-what-to-verify-what-neve">What to publish, what to verify, what never to reuse</a><a href="#conclusion">Conclusion</a></nav>
+  <div class="key"><span><span class="tag t-off">OFF</span>Government</span><span><span class="tag t-acad">ACAD</span>Academic / primary</span><span><span class="tag t-media">MEDIA</span>News / journal</span><span><span class="tag t-ngo">NGO</span>NGO</span><span><span class="tag t-tour">TOUR</span>Tour operator</span><span><span class="tag t-ugc">UGC</span>User-generated</span></div>
+  <main>
+<p>Public sources on Machulu (also spelled Machulo, Machlu, Machollo, Machalu, Machilu; Urdu <strong>مچلو</strong>) are thin but reliable enough to build a heritage website on. The village sits in the lower Hushe valley of Ghanche District, about 15 km by road from Khaplu. Only a few sources count as primary evidence. The colonial survey record names it: Thomas Thomson's "Machulu river" (1847), and the 1890 <em>Gazetteer of Kashmir and Ladak</em> entry "MACHALU", which counts more than 200 houses for Machulu and neighbouring Tallis together. Pakistan's Department of Archaeology &amp; Museums (DOAM) lists one monument, the <strong>Khanqah-e-Moallah Machulo</strong>, which it dates to the <strong>19th century CE</strong> and records as privately owned and <strong>not protected</strong>. The International Centre for Integrated Mountain Development (ICIMOD) has a hazard table recording debris flows and flash floods from the <strong>Machulo Nallah</strong> in 2002, 2008, 2011 and 2012. Machulu's strongest modern profile is in <strong>high-altitude mountaineering</strong>. Dawn reported in 2006 that two Machulu men were among the first Balti climbers to summit K2 (2004), and the <em>Himalayan Journal</em> (2023) profiles two Machulu climbers. A Basque-linked NGO and climbing school, Felix Iñurrategi Foundation Baltistan (FFB, also written FIFBM), has its headquarters in the village. No official census figure, constituency mapping, school register or Machulu-specific climate data was found. Popular figures (population "5,900 per the 2015 census", a "380-year-old" khanqah) are unreliable, and several widely copied claims are outright errors. The sections below catalogue each fact with its source and rating, then sort them into what can be published now, what needs checking, and what must not be reused.</p>
+<p><strong>Reliability key used throughout:</strong> <strong><span class="tag t-off" title="Government">OFF</span></strong> government record · <strong><span class="tag t-acad" title="Academic / primary">ACAD</span></strong> academic, intergovernmental or historical primary text · <strong><span class="tag t-media" title="News / journal">MEDIA</span></strong> established news outlet or journal · <strong><span class="tag t-ngo" title="NGO">NGO</span></strong> self-published NGO material · <strong><span class="tag t-tour" title="Tour operator">TOUR</span></strong> commercial tour operator or travel site · <strong><span class="tag t-ugc" title="User-generated">UGC</span></strong> user-generated (Wikipedia, Wikimapia, map aggregators, blogs, YouTube). "Snippet" means the page was seen only as a search-engine excerpt and could not be opened. "Snippet" findings are unverified.</p>
+<h2 id="five-spellings-one-place-names-location">Five spellings, one place: names, location and administration</h2>
+<p>The spelling variants point to the same place. "Machulu" appears in Thomson (1852) and Wikipedia. "Machalu" appears in the 1890 Gazetteer. "Machulo" is the form used by tour operators, DOAM, UNDP and the Felix Foundation. "Machlu" appears in Dawn and GeoNames. "Machollo" is used by a travel blog, and "Machilu" by ICIMOD. In Urdu, Pamir Times and a YouTube vlog write <strong>مچلو</strong>; ماچلو and ماچولو returned nothing relevant. The site owners' surname, <strong>Machlovi</strong> ("from Machulu"), appears in print as the byline of a 2016 Pamir Times op-ed by Javed Machlovi (<a href="https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/" rel="noopener">Pamir Times</a>).</p>
+<h3>Location and physical setting</h3>
+<div class="tw"><table class="stack">
+<thead>
+<tr>
+<th>Fact</th>
+<th>Source</th>
+<th>Rating</th>
+<th>Flags</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"MACHALU", lat. 35°16′, long. 76°28′, elev. 8,600 ft (≈2,620 m). Described as a collection of villages at the junction of the Saltoro river with the Hushé stream, on the right bank of the Hushé. With neighbouring Tallis it has more than 200 houses.</td>
+<td><a href="https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt" rel="noopener">Gazetteer of Kashmir and Ladak, 1890, p. 578</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span> (primary)</td>
+<td>The Gazetteer's own SALTORO entry says the village is on the <strong>left</strong> bank. The longitude is about 5′ east of modern values.</td>
+</tr>
+<tr>
+<td>The combined Saltoro–Hushe river was "sometimes called the Machalu river, from a village on the left bank"</td>
+<td><a href="https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt" rel="noopener">Gazetteer 1890, pp. 714–715</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span></td>
+<td>Contradicts the right-bank statement above</td>
+</tr>
+<tr>
+<td>Thomson's sidenote reads "MACHULU RIVER, November, 1847". He describes "the wide valley of the Machulu" and a stream "probably at least as large as the Nubra river". This is the earliest dated printed "Machulu" found.</td>
+<td><a href="https://archive.org/details/westernhimalayaa42146gut" rel="noopener">Thomson, <em>Western Himalaya and Tibet</em> (1852), p. 209</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span> (primary)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Coordinates ≈35.2435°N, 76.3977°E (from GeoNames)</td>
+<td><a href="https://bamwor.com/en/countries/pakistan/cities/machlu" rel="noopener">bamwor.com</a></td>
+<td><span class="tag t-ugc" title="User-generated">UGC</span>, snippet</td>
+<td>About 2.5 km south of the DOAM khanqah point</td>
+</tr>
+<tr>
+<td>Khanqah point 35.266333, 76.389550</td>
+<td><a href="https://doam.gov.pk/public/sites/8198" rel="noopener">DOAM site 8198</a></td>
+<td><span class="tag t-off" title="Government">OFF</span></td>
+<td>DOAM coordinates in this batch cluster with sites in Talis and Dumsum, so they should not be used for mapping</td>
+</tr>
+<tr>
+<td>Village elevation given as 2,600 m</td>
+<td><a href="https://www.apricottours.pk/tours/machulo-la-trek/" rel="noopener">Apricot Tours</a></td>
+<td><span class="tag t-tour" title="Tour operator">TOUR</span></td>
+<td>Other values: 2,478 m (<a href="https://machulo.com.pk/destinations/machulo-la-trek/" rel="noopener">machulo.com.pk</a>), "about 3,000 m" (<a href="http://herald.dawn.com/news/1153704" rel="noopener">Herald 2017</a>)</td>
+</tr>
+<tr>
+<td>About 15 km by road from Khaplu, roughly 30 minutes</td>
+<td><a href="https://www.apricottours.pk/tours/machulo-valley-tour/" rel="noopener">Apricot Tours</a>; <a href="https://www.jasminetours.com/tour/machulu-top-la-trek" rel="noopener">Jasmine Tours</a></td>
+<td><span class="tag t-tour" title="Tour operator">TOUR</span></td>
+<td>Other tour pages say about 10 km (snippet). About 115 km from Skardu airport (<a href="https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/" rel="noopener">Visit In Pakistan</a>).</td>
+</tr>
+<tr>
+<td>The Hushe valley is reached from Khaplu via the Saling bridge</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB report 2017</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+<td>FFB calls it a "suspension" bridge; a tour guide calls it an "RCC" bridge (possibly replaced over time)</td>
+</tr>
+<tr>
+<td>The village has its own stream, the <strong>Machulo Nallah</strong>. The Machulu sub-basin is 32.5 km².</td>
+<td><a href="https://adaptationataltitude.org/wp-content/uploads/2023/08/himaldoc2022_ib_buildingresiliencetowater-inducedhazardsingb_1.pdf" rel="noopener">ICIMOD 2022</a>; <a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde 47 (2024)</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span></td>
+<td>No named glacier at its head was found</td>
+</tr>
+<tr>
+<td>Walnut and poplar groves; nearer Khaplu than Skardu</td>
+<td><a href="https://www.dawn.com/news/1176091" rel="noopener">Dawn, 18 Apr 2015</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span></td>
+<td>The same article contains the Shyok error (see the last section)</td>
+</tr>
+</tbody>
+</table></div>
+<p>The coordinates suggest Machulu lies about 10 km north-north-east of Khaplu in a straight line, on the north side of the Shyok, in the side valley of the Machulo Nallah, which joins the lower Hushe River. That position fits both the Gazetteer's "junction" description and the ~15 km road distance. No source states which bank the village is on, so treat it as an inference. No official coordinates or elevation from the Survey of Pakistan or the census were found.</p>
+<h3>Administration</h3>
+<p>The best-supported chain is <strong>Ghanche District → Masherbrum (Mashabrum) tehsil/subdivision, headquartered at Thagas/Thigus → Machulo union council</strong>. Pamir Times Urdu (2019) describes Machlo as a union council in the Masherbrum subdivision and names Muhammad Hassan Balma as a former "UC president" (<a href="https://urdu.pamirtimes.net/2019/03/15/ghanche-aiou-examination-center-demanded/" rel="noopener">Pamir Times Urdu</a>, <span class="tag t-media" title="News / journal">MEDIA</span>). Pamir Times English (2016) places Machulu in "Tehsil Mashabrum" (<a href="https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/" rel="noopener">Pamir Times</a>, <span class="tag t-media" title="News / journal">MEDIA</span>). Wikipedia lists six Ghanche tehsils, including Masherbrum (<a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia</a>, <span class="tag t-ugc" title="User-generated">UGC</span>).</p>
+<p>Three contradictions affect this chain. First, Wikipedia's Ghanche page puts Machulu under <strong>Khaplu</strong> tehsil. That probably reflects the arrangement before Masherbrum tehsil was created, but no creation date or notification was found. Second, the Hushe infobox on Wikipedia gives <strong>Chorbat</strong> tehsil, which is almost certainly wrong (<a href="https://en.wikipedia.org/wiki/Hushe" rel="noopener">Wikipedia: Hushe</a>). Third, a Wikipedia infobox and mirror list Hushe's union council as "Machulo". That would mean the UC covers more than one village, but its full extent is undocumented.</p>
+<p>Wikipedia lists eleven muhallahs: <strong>Ashurpi, Malikpi, Manthalpi, Khadi, Badawa, Hilbi, Mallon, Teshari, Marin, Bongri, Baqdurpi</strong> (<a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia: Ghanche</a>, <span class="tag t-ugc" title="User-generated">UGC</span>, uncited). This list has no second source.</p>
+<p>Ghanche has three Gilgit-Baltistan Assembly seats (GBA-22, GBA-23 and GBA-24), but <strong>no source says which one covers Machulo</strong> (<a href="https://en.wikipedia.org/wiki/GBA-22_(Ghanche-I)" rel="noopener">GBA-22</a>; <a href="https://en.wikipedia.org/wiki/GBA-23_(Ghanche-II)" rel="noopener">GBA-23</a>, <span class="tag t-ugc" title="User-generated">UGC</span>). Wikimapia files the village under India, Jammu &amp; Kashmir, Kargil (<a href="http://wikimapia.org/2411836/Machulu" rel="noopener">Wikimapia</a>), which is an error.</p>
+<h2 id="a-19th-century-khanqah-and-a-survey-era">A 19th-century khanqah and a survey-era village: history, religion and heritage</h2>
+<h3>Village-specific history</h3>
+<p>Every datable public record of Machulu before the 20th century comes from British survey literature. Thomson forded the Shyok in November 1847 and named the river after the village. The 1890 Gazetteer's population table for the Khapalu <em>ilaqa</em> lists "Malhilu" (OCR for Machilu/Machalu) with Tallis at <strong>250 houses</strong>. The ilaqa total was about 2,300 houses, and the compiler admitted his estimates were "somewhat too small" (<a href="https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt" rel="noopener">Gazetteer, pp. 487–488</a>, <span class="tag t-acad" title="Academic / primary">ACAD</span>). The 250 houses in the table and the "over two hundred" in the village entry are compatible estimates, not the same figure. G. T. Vigne travelled through the area in 1835–38 but does not name Machulu (<a href="https://archive.org/details/travelsinkashmir02vign" rel="noopener">Vigne vol. 2</a>, <span class="tag t-acad" title="Academic / primary">ACAD</span>).</p>
+<p>The Gazetteer repeatedly pairs Machulu with <strong>Tallis/Thalis</strong>. A Simple Wikipedia snippet names Thalis as the first Yabgo capital before Khaplu (<a href="https://simple.wikipedia.org/wiki/Yabgo_dynasty" rel="noopener">Simple Wikipedia</a>, <span class="tag t-ugc" title="User-generated">UGC</span>, unverified). If that is right, Machulu sat beside the dynasty's earliest seat, which is worth checking in Dani or Hasnu. <strong>No founding legend, noble family, fort (khar) or battle at Machulu was found in any online source.</strong></p>
+<h3>Regional timeline (context only, not Machulu-specific)</h3>
+<p>Regional dates disagree from source to source. A heritage site should present each as "sources differ".</p>
+<div class="tw"><table class="stack">
+<thead>
+<tr>
+<th>Event</th>
+<th>Versions</th>
+<th>Sources</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Yabgo origins</td>
+<td>c. 800 AD (Beg Manthal from Yarkand) vs. after the 10th century</td>
+<td><a href="https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains" rel="noopener">TNS 2017</a> (<span class="tag t-media" title="News / journal">MEDIA</span>); <a href="https://en.wikipedia.org/wiki/Khaplu" rel="noopener">Wikipedia: Khaplu</a> (<span class="tag t-ugc" title="User-generated">UGC</span>)</td>
+</tr>
+<tr>
+<td>Islamisation / Chaqchan Mosque</td>
+<td>1370 vs. 783 AH / 1381 AD. The version that credits Syed Nurbakhsh with the 1370 date is impossible, because he was born in 1392.</td>
+<td><a href="https://en.wikipedia.org/wiki/Chaqchan_Mosque" rel="noopener">Wikipedia: Chaqchan</a> (<span class="tag t-ugc" title="User-generated">UGC</span>); <a href="https://www.noorbakhshia.com/en/?p=1308" rel="noopener">noorbakhshia.com</a> (<span class="tag t-ugc" title="User-generated">UGC</span>)</td>
+</tr>
+<tr>
+<td>Skardu annexes Khaplu</td>
+<td>1820 (uncited) vs. c. 1825–28 (Vigne)</td>
+<td><a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia: Ghanche</a>; <a href="https://archive.org/details/travelsinkashmir02vign" rel="noopener">Vigne</a></td>
+</tr>
+<tr>
+<td>Dogra conquest</td>
+<td>Winter 1839/40, 1840 or 1841. The 1846 date in TNS is the Treaty of Amritsar, not the conquest.</td>
+<td><a href="https://en.wikipedia.org/wiki/Dogra_invasion_of_Baltistan" rel="noopener">Wikipedia</a>; <a href="https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page-hr/0207.html.en" rel="noopener">Francke</a> (<span class="tag t-acad" title="Academic / primary">ACAD</span>); <a href="https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains" rel="noopener">TNS</a></td>
+</tr>
+<tr>
+<td>Khaplu Palace built</td>
+<td>1840</td>
+<td><a href="https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains" rel="noopener">TNS</a>; <a href="https://the.akdn/en/where-we-work/south-asia/pakistan/conservation-and-development-in-gilgit-baltistan-pakistan" rel="noopener">AKDN</a> (<span class="tag t-ngo" title="NGO">NGO</span>)</td>
+</tr>
+<tr>
+<td>Chorbat villages lost to India</td>
+<td>December 1971</td>
+<td><a href="https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains" rel="noopener">TNS</a>; <a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia</a></td>
+</tr>
+<tr>
+<td>End of Khaplu princely rule</td>
+<td>1972 vs. 1974</td>
+<td><a href="https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains" rel="noopener">TNS</a>; <a href="https://simple.wikipedia.org/wiki/Khaplu_Kingdom" rel="noopener">Simple Wikipedia</a></td>
+</tr>
+<tr>
+<td>Ghanche District</td>
+<td>1974, abolished, re-created 1989 (uncited)</td>
+<td><a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia</a></td>
+</tr>
+</tbody>
+</table></div>
+<h3>Khanqah-e-Moallah Machulo</h3>
+<p>DOAM record 8198 is the only official heritage record for the village (<a href="https://doam.gov.pk/public/sites/8198" rel="noopener">DOAM</a>, <span class="tag t-off" title="Government">OFF</span>). Its full description reads: "situated on a slope in the center of the historic settlement of Machulo… primarily built of stone, timber and concrete… square-shaped, with a verandah on its eastern and southern sides". The record gives the date as 19th century CE, ownership as private and legal status as not protected. It has no photo, and its only reference is Dani, <em>History of Northern Areas of Pakistan</em> (2001).</p>
+<p>The record has three quirks.</p>
+<ul>
+<li><strong>Typology:</strong> DOAM files it as "Monument – Tomb", as it does every Ghanche khanqah. That label is a classification artefact, not evidence of a burial.</li>
+<li><strong>Near-duplicate wording:</strong> the Talis khanqah record (8199), dated to the 17th century, uses almost the same text, which raises the possibility of template reuse (<a href="https://doam.gov.pk/public/sites/8199" rel="noopener">DOAM 8199</a>).</li>
+<li><strong>Clustered coordinates:</strong> the khanqah's coordinates sit within about 70–210 m of records for sites in Talis and Dumsum.</li>
+</ul>
+<p>Among Ghanche khanqahs, DOAM dates only Saling and Machulo to the 19th century. Nearby Marzigond is dated to the 18th century and was extended by the community in 2003 (<a href="https://doam.gov.pk/public/sites/8192" rel="noopener">DOAM 8192</a>).</p>
+<p>The 19th-century date conflicts with two other claims. Visit In Pakistan says the khanqah is "approximately 380 years" old, has been "reshaped and extended" three times, is about 80% concrete, holds more than 6,000 worshippers (target 9,000), and is led by <strong>Syed Munir Hussain</strong>, son of the late <strong>Syed Muhammad, "Mir Wa'ez Machulo"</strong> (<a href="https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/" rel="noopener">Visit In Pakistan, 2022</a>, <span class="tag t-tour" title="Tour operator">TOUR</span>, unverified). A blog attributes the khanqah to Mir Syed Ali Hamadani (<a href="https://www.theprinceorganization.com/2018/09/ghanche-kharmang-village-mehdiabad.html" rel="noopener">Prince Organization</a>, <span class="tag t-ugc" title="User-generated">UGC</span>). The likeliest reconciliation is an older foundation followed by largely modern fabric, but no source documents the founding. Do not confuse this building with the Khaplu Bala khanqah (<a href="https://en.wikipedia.org/wiki/Khanqah-e-Mualla_Noorbakshia_Khaplu_Bala" rel="noopener">Wikipedia</a>). No AKCSP/AKTC conservation work has touched Machulu; their Ghanche projects are all in Khaplu (<a href="https://the.akdn/en/where-we-work/south-asia/pakistan/conservation-and-development-in-gilgit-baltistan-pakistan" rel="noopener">AKDN</a>).</p>
+<h3>Religion and religious figures</h3>
+<p>A 2017 FFB report describes the eight-village Hushe valley as <strong>100% Noorbakhshi</strong> and Balti-speaking (<a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a>, <span class="tag t-ngo" title="NGO">NGO</span>). This is the nearest thing to a sect figure for Machulu. A devotional source names two Machulu scholars, <strong>Shaikh Abdul Kareem Imami Machulu</strong> and <strong>Syed Muhammad Shah Machulu</strong>, without dates or biographies (<a href="https://www.noorbakhshia.com/en/?p=1308" rel="noopener">noorbakhshia.com</a>, <span class="tag t-ugc" title="User-generated">UGC</span>). It is plausible, but unconfirmed, that Syed Muhammad Shah Machulu is the "Syed Muhammad" named by Visit In Pakistan. District-level sect percentages circulating online are unverified, and one mirror's "51.7% Buddhist" figure is nonsense (<a href="https://wikipedia.com/wiki/Ghanche" rel="noopener">wikipedia.com mirror</a>).</p>
+<h3>Language and culture</h3>
+<p>No source documents Machulu-specific festivals, crafts, cuisine or music. The regional context is sourced. Machulu would speak the central (Khaplu) Balti dialect, which is an inference from dialect geography (<a href="https://en.wikipedia.org/wiki/Balti_language" rel="noopener">Wikipedia: Balti</a>). The Yige script revival included a three-month University of Baltistan course in 2020 (<a href="https://tribune.com.pk/story/2466158/speaking-for-balti" rel="noopener">Express Tribune</a>, <span class="tag t-media" title="News / journal">MEDIA</span>, snippet). Mayfung, the fire festival held on 21 December, is celebrated in Ghanche (<a href="https://www.dawn.com/news/1962560" rel="noopener">Dawn</a>; <a href="https://www.arabnews.pk/node/1992151/pakistan" rel="noopener">Arab News</a>, <span class="tag t-media" title="News / journal">MEDIA</span>).</p>
+<p>Visit In Pakistan names three private parks in the village: Go Xoq Bagh, Stanjung Rat and CharaqChaq Pa (<span class="tag t-tour" title="Tour operator">TOUR</span>). A Hamariweb article titled "Machulo Baltistan (An introduction of Balti culture)" exists but could not be opened (<a href="https://hamariweb.com/articles/35379" rel="noopener">hamariweb</a>).</p>
+<h2 id="apricots-porters-and-a-basque-partnershi">Apricots, porters and a Basque partnership: population, economy, education and services</h2>
+<h3>Population</h3>
+<p>There is <strong>no official census figure for Machulu</strong>. The informal figures are:</p>
+<div class="tw"><table class="stack">
+<thead>
+<tr>
+<th>Figure</th>
+<th>Source</th>
+<th>Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"About 5,000 souls" (2018)</td>
+<td><a href="https://www.zewanderingfrogs.com/skardu/machollo-a-traditional-pakistani-village-in-baltistan-hushe-valley" rel="noopener">Ze Wandering Frogs</a></td>
+<td>TOUR/blog</td>
+</tr>
+<tr>
+<td>"Machulo might be at 5,000", about a quarter of the valley (interview estimate)</td>
+<td><a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde 47 (2024)</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span></td>
+</tr>
+<tr>
+<td>More than 5,400</td>
+<td><a href="https://www.linkedin.com/pulse/things-do-machulo-skardu-baltistan-visit-in-pakistan-treks-tours" rel="noopener">LinkedIn repost</a></td>
+<td><span class="tag t-ugc" title="User-generated">UGC</span></td>
+</tr>
+<tr>
+<td>5,900 "as per the census of 2015"</td>
+<td><a href="https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/" rel="noopener">Visit In Pakistan</a></td>
+<td>TOUR. <strong>False attribution: Pakistan held no 2015 census.</strong></td>
+</tr>
+<tr>
+<td>Hushe valley: 11,146 people in 8 villages (2017)</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+</tr>
+<tr>
+<td>Hushe valley: about 15,000 people in 11 villages (2023)</td>
+<td><a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde 2024</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span></td>
+</tr>
+<tr>
+<td>Ghanche District: 157,822 (2023 census)</td>
+<td><a href="https://en.wikipedia.org/wiki/Ghanche_District" rel="noopener">Wikipedia</a></td>
+<td><span class="tag t-ugc" title="User-generated">UGC</span> citing census</td>
+</tr>
+</tbody>
+</table></div>
+<p>The two valley totals differ partly because they count different numbers of villages (8 vs. 11). A defensible public phrasing is "roughly 5,000 people (informal estimates); the largest village of the Hushe valley".</p>
+<h3>Economy</h3>
+<p>The economy rests on agriculture and tourism (<a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a>, <span class="tag t-ngo" title="NGO">NGO</span>). Apricots dominate, both as dried fruit and as kernel oil, described as "another famed product from Machollo" (<a href="https://www.zewanderingfrogs.com/skardu/machollo-a-traditional-pakistani-village-in-baltistan-hushe-valley" rel="noopener">Ze Wandering Frogs</a>, blog). Lurralde confirms apricot orchards dominate the southern villages, Machulo among them, and credits an irrigation system with major cropland gains (<a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde</a>, <span class="tag t-acad" title="Academic / primary">ACAD</span>).</p>
+<p>Visit In Pakistan names the main irrigation channel <strong>"Hrmaq Hrkong"</strong> and gives its length as 6.8 km. It says spring water is the main drinking source (<span class="tag t-tour" title="Tour operator">TOUR</span>). According to FFB, Fida Ali of Machulo set up the first greenhouses in the valley, and by 2015 about 30% of households in three villages had them (<a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/success-stories-5b0254570d87a.pdf" rel="noopener">FFB Success Stories 2015</a>, <span class="tag t-ngo" title="NGO">NGO</span>). Portering and expedition work are major income sources (<a href="https://www.theprinceorganization.com/2018/09/ghanche-kharmang-village-mehdiabad.html" rel="noopener">Prince Organization</a>, blog). In 2017 the Swiss Sherpa Foundation trained nine Hushe valley porters (<a href="https://www.swiss-sherpa.org/project/education-of-high-porters-hushe-valley-pakistan-may-2017" rel="noopener">Swiss Sherpa</a>, <span class="tag t-ngo" title="NGO">NGO</span>).</p>
+<h3>Education</h3>
+<div class="tw"><table class="stack">
+<thead>
+<tr>
+<th>Fact</th>
+<th>Source</th>
+<th>Rating</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Primary School Machulu Marain</strong> was founded by the late scholar <strong>Ali Musa</strong> about six decades before 2016 (so the 1950s). It became a middle school in the 1970s and moved to a new building in 1990; the old building was described as ruined.</td>
+<td><a href="https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/" rel="noopener">Pamir Times, Javed Machlovi, 6 Nov 2016</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span> (op-ed)</td>
+</tr>
+<tr>
+<td><strong>Munawar Public School</strong>, described as the community's "first English Medium school", had branches I, II and III by 2017</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/success-stories-5b0254570d87a.pdf" rel="noopener">FFB 2015</a>; <a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+</tr>
+<tr>
+<td><strong>Professional Development Center Machulo (PDCM)</strong> hosted teacher training on 24 July – 3 August 2017</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+</tr>
+<tr>
+<td>Machulo has 3 schools; the valley has 10 schools across 8 settlements</td>
+<td><a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde 2024</a></td>
+<td><span class="tag t-acad" title="Academic / primary">ACAD</span></td>
+</tr>
+<tr>
+<td>A climbing school was started in <strong>1997</strong> "on self-basis" by Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali and others, and later named after Félix Iñurrategi</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+</tr>
+<tr>
+<td>The climbing school is in Machulu village; coordinator Shamsher Ali; 50 graduates by 2006</td>
+<td><a href="https://www.dawn.com/news/222837" rel="noopener">Dawn, 11 Dec 2006</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span></td>
+</tr>
+<tr>
+<td>No AIOU exam centre in Machlo; most distance learners are girls (2019)</td>
+<td><a href="https://urdu.pamirtimes.net/2019/03/15/ghanche-aiou-examination-center-demanded/" rel="noopener">Pamir Times Urdu</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>The "Marain" in the school's name probably matches the muhallah "Marin" on Wikipedia's list (an inference).</p>
+<p><strong>Family-provided information:</strong> the Machlovi family states that <strong>Enayatullah Machlovi (born 1958)</strong> celebrated the grand opening of his school in Machulu in <strong>July 2017</strong>. Public searches in English and Urdu found no record of this school. The only documented education event in Machulu that month is the FFB teacher training at PDCM, and nothing links the two. This entry awaits the school's name, so it can be checked against the GB education department's school list or the school's own records.</p>
+<h3>Health, NGOs, infrastructure and hazards</h3>
+<p>A health centre in Machulo is attended by a doctor 2–3 times a week, and there is no hospital in the valley (<a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">Lurralde</a>, <span class="tag t-acad" title="Academic / primary">ACAD</span>). A map aggregator labels it "Basic Health Unit Machulo" (<a href="https://pk.geoview.info/hushe_valley_road,1246117230w" rel="noopener">geoview</a>, <span class="tag t-ugc" title="User-generated">UGC</span>, snippet).</p>
+<p>FFB's postal address is "District Ghanche-Machulo" (<a href="https://felixbaltistan.com/about/" rel="noopener">felixbaltistan.com</a>). It runs a guest house and vocational centres, and gave about 60 higher-education grants by 2015. Its Basque partner, Baltistan Fundazioa, was founded in 2001 after Iñurrategi's death on Gasherbrum II in 2000. FFB set up women's committees in 2006 and the <strong>Machulo Women's Training Centre in 2007</strong>, and ran free student buses (<a href="https://biblioteca.hegoa.ehu.eus/downloads/20047/%2Fsystem%2Fpdf%2F3618%2FMUJERES_del_Valle_de_Hushe_Pakistan.pdf" rel="noopener">Zehra 2014</a>, NGO/grey literature). Sources give FFB's start date as 1998, 2001 or 2002. These probably mark first contact, the Basque founding and Pakistani registration respectively.</p>
+<p>ICIMOD's hazard table records the following events on the <strong>Machulo Nallah</strong> (<a href="https://adaptationataltitude.org/wp-content/uploads/2023/08/himaldoc2022_ib_buildingresiliencetowater-inducedhazardsingb_1.pdf" rel="noopener">ICIMOD 2022</a>, <span class="tag t-acad" title="Academic / primary">ACAD</span>):</p>
+<ul>
+<li><strong>2002:</strong> debris flow destroyed <strong>8 flour mills and 2 bridges</strong>.</li>
+<li><strong>2008:</strong> debris flow destroyed <strong>7 flour mills</strong>.</li>
+<li><strong>2011:</strong> flash flood affected about <strong>300 kanals (≈37.5 acres) of forest land</strong>.</li>
+<li><strong>2012:</strong> Hushe River flooding and erosion affected about 20 kanals.</li>
+</ul>
+<p>UNDP's GLOF-II report lists a flood event, "Machulo to gamba bagh", on <strong>29 July 2022</strong> (<a href="https://www.adaptation-undp.org/sites/default/files/resources/glof-ii-flood_report.pdf" rel="noopener">UNDP GLOF-II</a>, <span class="tag t-off" title="Government">OFF</span>). Despite the annex title, it should not be called a glacial lake outburst. Baltistan Fundazioa reconstruction after the August 2010 floods appears only in a search snippet (<a href="https://biblioteca.hegoa.ehu.eus/downloads/18842/%2Fsystem%2Fpdf%2F542%2FEmerge_un_nuevo_Talis.pdf" rel="noopener">Hegoa</a>). No source documents Machulu's power supply, water scheme or telecom service.</p>
+<h2 id="k2-from-the-back-door-tourism-people-and">K2 from the back door: tourism, people and media</h2>
+<h3>Tourism and trekking</h3>
+<p>Machulu is the trailhead for the <strong>Machulo La "K2 viewpoint"</strong> trek, which operators sell as the easiest and cheapest view of K2. From the pass or ridge, trekkers see K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum (<a href="https://en.wikipedia.org/wiki/Machulo_La" rel="noopener">Wikipedia: Machulo La</a>, <span class="tag t-ugc" title="User-generated">UGC</span>). Wikipedia places the pass at 35°16′25″N 76°19′08″E. Its claim that the pass lies inside Central Karakoram National Park rests on a tourism citation.</p>
+<p>Stated altitudes vary widely: 4,500 m (<a href="https://pakistantraveler.com/machulo-la-trek" rel="noopener">Pakistan Traveler</a>), 4,700–4,800 m (<a href="https://machulo.com.pk/destinations/machulo-la-trek/" rel="noopener">machulo.com.pk</a>), 4,900 m and 5,200 m (<a href="https://www.apricottours.pk/tours/machulo-la-trek/" rel="noopener">Apricot Tours</a>), about 5,000 m (Wikipedia), 5,071 m (<a href="https://www.jasminetours.com/tour/machulu-top-la-trek" rel="noopener">Jasmine Tours</a>) and up to 5,200 m (<a href="https://www.tourhq.com/tours/24184/10-days-trek-and-safari-for-views-of-machulu-la-amp-skardu-balistan-region" rel="noopener">tourHQ</a>). The spread probably reflects pass versus viewpoint versus camp. Camp names also vary between operators: Khadi/Khady Broq, Qoli/Quli Brangsa, Chogho Spang and Gari Khil. "Broq" is a summer pasture, and "Khadi" doubles as a muhallah name.</p>
+<p>Apricot Tours sells a Machulo day tour from Khaplu at US$130–150 per person (<span class="tag t-tour" title="Tour operator">TOUR</span>). The local operator <strong>Machulo Treks &amp; Tours</strong> (machulo.com.pk, office in Skardu) says its founders <strong>Shamshair Ali and Akhon Ibrahim</strong> "explored" the viewpoint in 1994 and guided Spanish visitors there in 1995 (<span class="tag t-tour" title="Tour operator">TOUR</span>, self-description). The Government of Gilgit-Baltistan's e-tourism page "Machulo Valley" now returns <strong>404</strong> and has no Wayback Machine snapshot (<a href="https://e-tourism.gbit.gov.pk/tourist-destinations/machulo-valley" rel="noopener">GB e-tourism</a>).</p>
+<p>One account conflicts with all the others. A 2017 Herald travelogue describes Machulu as reachable "only on foot, after roughly a three-hour hike", at about 3,000 m (<a href="http://herald.dawn.com/news/1153704" rel="noopener">Herald</a>, <span class="tag t-media" title="News / journal">MEDIA</span>). Every operator describes jeep access, so the writer was probably describing an upper hamlet.</p>
+<h3>Notable people</h3>
+<div class="tw"><table class="stack">
+<thead>
+<tr>
+<th>Person</th>
+<th>Claim</th>
+<th>Source</th>
+<th>Rating / flag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mohammad Khan and Mohammad Hussain</td>
+<td>Of Machulu; with Nisar Hussain (Sadpara), "first Balti climbers" to summit K2 (2004)</td>
+<td><a href="https://www.dawn.com/news/222837" rel="noopener">Dawn 2006</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span>; the "first" claim is not independently verified, so attribute it to Dawn</td>
+</tr>
+<tr>
+<td>Ibrahim Rustam</td>
+<td>Machulu-born; summited G-II twice and Muztagh Ata; member of a 1995 Everest expedition; climbing-school founder</td>
+<td><a href="https://www.dawn.com/news/222837" rel="noopener">Dawn 2006</a>; <a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf" rel="noopener">FFB 2017</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span> / NGO</td>
+</tr>
+<tr>
+<td>Muhammad Hussain ("Little Hussain")</td>
+<td>Of Machulu; carried out 6 high-altitude rescues; took part in the 2021 Broad Peak rescue of Anastasia Runova</td>
+<td><a href="https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/" rel="noopener">Himalayan Journal 78 (2023), Bernadette McDonald</a></td>
+<td>MEDIA/journal. Possibly the same person as Dawn's Mohammad Hussain; <strong>unconfirmed</strong></td>
+</tr>
+<tr>
+<td>Muhammad Ali Machulu</td>
+<td>About 30 years as a high-altitude worker; 5 summits of G-II</td>
+<td><a href="https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/" rel="noopener">Himalayan Journal 78</a></td>
+<td>MEDIA/journal</td>
+</tr>
+<tr>
+<td>Shamsher / Shamshair Ali</td>
+<td>Climbing-school coordinator (2006); co-founder of machulo.com.pk</td>
+<td><a href="https://www.dawn.com/news/222837" rel="noopener">Dawn 2006</a>; <a href="https://machulo.com.pk/destinations/machulo-la-trek/" rel="noopener">machulo.com.pk</a></td>
+<td>Probably one person; <strong>unconfirmed</strong></td>
+</tr>
+<tr>
+<td>Ali Musa (late)</td>
+<td>Scholar; founded Primary School Machulu Marain in the 1950s</td>
+<td><a href="https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/" rel="noopener">Pamir Times 2016</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span> (op-ed)</td>
+</tr>
+<tr>
+<td>Shaikh Abdul Kareem Imami Machulu; Syed Muhammad Shah Machulu</td>
+<td>Noorbakhshi scholars, undated</td>
+<td><a href="https://www.noorbakhshia.com/en/?p=1308" rel="noopener">noorbakhshia.com</a></td>
+<td><span class="tag t-ugc" title="User-generated">UGC</span></td>
+</tr>
+<tr>
+<td>Syed Munir Hussain; Syed Muhammad ("Mir Wa'ez Machulo")</td>
+<td>Current and former khanqah leaders</td>
+<td><a href="https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/" rel="noopener">Visit In Pakistan</a></td>
+<td><span class="tag t-tour" title="Tour operator">TOUR</span>, unverified</td>
+</tr>
+<tr>
+<td>Fida Ali</td>
+<td>First greenhouse in the valley</td>
+<td><a href="https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/success-stories-5b0254570d87a.pdf" rel="noopener">FFB 2015</a></td>
+<td><span class="tag t-ngo" title="NGO">NGO</span></td>
+</tr>
+<tr>
+<td>Muhammad Hassan Balma</td>
+<td>Former UC president of Machlo; former PTI president</td>
+<td><a href="https://urdu.pamirtimes.net/2019/03/15/ghanche-aiou-examination-center-demanded/" rel="noopener">Pamir Times Urdu 2019</a></td>
+<td><span class="tag t-media" title="News / journal">MEDIA</span></td>
+</tr>
+<tr>
+<td>Enayatullah Machlovi (b. 1958)</td>
+<td>School opening, July 2017</td>
+<td>Family-provided</td>
+<td>No public trace; awaiting the school's name</td>
+</tr>
+</tbody>
+</table></div>
+<p>No GB Assembly member could be confirmed as being from Machulu.</p>
+<h3>News, academic work and media</h3>
+<p>Dedicated news coverage is sparse:</p>
+<ul>
+<li>Dawn, 2006: the climbing school (<a href="https://www.dawn.com/news/222837" rel="noopener">Dawn</a>).</li>
+<li>Pamir Times, 2009: a photo post (<a href="https://pamirtimes.net/2009/07/08/beautiful-baltistan/" rel="noopener">Pamir Times</a>).</li>
+<li>Dawn, 2015: a travel feature (<a href="https://www.dawn.com/news/1176091" rel="noopener">Dawn</a>).</li>
+<li>Pamir Times, 2016: the school op-ed.</li>
+<li>Herald, 2017: a travelogue.</li>
+<li>Pamir Times Urdu, 2019: the AIOU exam-centre demand.</li>
+</ul>
+<p>Academic material is mostly in Basque and Spanish. Barbier, Rico and Izagirre's 2024 paper in <em>Lurralde</em> 47:101–134 is the best recent peer-reviewed source (<a href="https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf" rel="noopener">PDF</a>). Nazeen Zehra's <em>Mujeres del Valle de Hushe</em> (2014) records women's life histories under a Creative Commons licence (<a href="https://biblioteca.hegoa.ehu.eus/downloads/20047/%2Fsystem%2Fpdf%2F3618%2FMUJERES_del_Valle_de_Hushe_Pakistan.pdf" rel="noopener">PDF</a>).</p>
+<p>Wikimedia Commons holds at least <strong>nine freely licensed photos</strong> that the site can reuse with attribution. Examples include "Machulu baltistan.jpg" (CC BY 2.0, Sultan Jalaludin, 2013) (<a href="https://commons.wikimedia.org/wiki/File:Machulu_baltistan.jpg" rel="noopener">Commons</a>) and four 2013 images by Mr.rizwanmaqsood (CC BY-SA 3.0) (<a href="https://commons.wikimedia.org/wiki/File:Historical_Machlu_Village.jpg" rel="noopener">example</a>). The Nasr Rahman photo shows identifiable people and needs care if reused (<a href="https://commons.wikimedia.org/wiki/File:Machulo_-_GB_-_Nasr_Rahman.jpg" rel="noopener">Commons</a>).</p>
+<p>YouTube hosts 30+ vlogs about the village. The most viewed is Shamim Shakir's "You'll Be Surprised How People Live Here | Machuloo Valley", with about 2.07 million views (<a href="https://youtu.be/elUQyeojASQ" rel="noopener">YouTube</a>, <span class="tag t-ugc" title="User-generated">UGC</span>). Gohar Balti's video shows the khanqah and a guest house (<a href="https://youtu.be/ekIrfdM3Uwc" rel="noopener">YouTube</a>). English Wikipedia has <strong>no article on Machulu village</strong>; "Machulo" on English Wikipedia is a village in Myanmar.</p>
+<h2 id="gaps-that-need-offline-or-community-sour">Gaps that need offline or community sources</h2>
+<p>The online record cannot answer the following. Each needs print, official or oral sources.</p>
+<p><strong>Official records:</strong></p>
+<ul>
+<li><strong>Census:</strong> Pakistan Bureau of Statistics (PBS) or GB Bureau of Statistics village, mauza or union-council tables for 1998, 2017 and 2023.</li>
+<li><strong>Elections:</strong> the GB Election Commission delimitation that maps Machulo UC to a GBA constituency.</li>
+<li><strong>Administration:</strong> the notification creating Masherbrum tehsil, and the full list of villages in Machulo UC.</li>
+<li><strong>Education:</strong> the GB education department's register of government schools in Machulu.</li>
+<li><strong>Health and services:</strong> the health department's record of the Machulu facility, its power feeder or micro-hydro, its water scheme and telecom coverage.</li>
+<li><strong>Climate:</strong> Pakistan Meteorological Department normals for Khaplu or Skardu.</li>
+</ul>
+<p><strong>Print history:</strong></p>
+<ul>
+<li>Dani (2001), the sole DOAM reference for the khanqah.</li>
+<li>Hashmatullah Khan's <em>History of Baltistan</em> (1939, Urdu).</li>
+<li>Hasnu/Hasrat, Afridi (1988), Rieck (1995) on the Noorbakhshis, and Francke's Khapalu chronicle, read in full.</li>
+<li>AAJ 2005 records, to verify the 2004 K2 summits.</li>
+</ul>
+<p><strong>Community and oral history:</strong></p>
+<ul>
+<li>Founding legend and early settlement.</li>
+<li>The khanqah's founder and its building phases.</li>
+<li>Biographies and dates for the Machulu Syed family and the two named scholars.</li>
+<li>Muhallah list and boundaries; whether Talis belongs to the same unit.</li>
+<li>Festivals, crafts, songs and food.</li>
+<li>The location "gamba bagh" (2022 flood).</li>
+<li>Current status of the climbing school.</li>
+<li>Identity links (Mohammad Hussain / Little Hussain; Shamsher / Shamshair Ali).</li>
+<li>The name of Enayatullah Machlovi's school.</li>
+<li>Photos and documents held by families and the khanqah committee.</li>
+</ul>
+<p><strong>Retry later:</strong></p>
+<ul>
+<li>The Internet Archive copy of the GB e-tourism page.</li>
+<li>The baltistan.eus history pages (they returned HTTP 520).</li>
+<li>Hamariweb article 35379.</li>
+<li>Urdu GB outlets (Daily K2, Bad-e-Shimal).</li>
+</ul>
+<h2 id="what-to-publish-what-to-verify-what-neve">What to publish, what to verify, what never to reuse</h2>
+<p><strong>Safe to publish as-is, with citation:</strong></p>
+<ul>
+<li>Location in Ghanche District on the Khaplu–Hushe road, about 15 km from Khaplu.</li>
+<li>The Thomson 1847 and Gazetteer 1890 records, quoted and dated.</li>
+<li>The DOAM khanqah record, quoted verbatim: 19th century CE, private, not protected.</li>
+<li>The ICIMOD Machulo Nallah hazard events of 2002, 2008, 2011 and 2012.</li>
+<li>The UNDP-listed flood of 29 July 2022, described as a "flood event", not a GLOF.</li>
+<li>The Dawn 2006 climbing-school report and Machulu climbers, attributed to Dawn.</li>
+<li>The <em>Himalayan Journal</em> profiles of Little Hussain and Muhammad Ali Machulu.</li>
+<li>FFB/Baltistan Fundazioa's presence, PDCM, Munawar Public School and the 2007 Women's Training Centre, attributed to FFB or Zehra.</li>
+<li>The Ali Musa school history, attributed to the 2016 Pamir Times op-ed.</li>
+<li>The Lurralde 2024 findings: 3 schools, a part-time health centre, a 32.5 km² sub-basin.</li>
+<li>Commons photos, with licence and author credit.</li>
+<li>The Machulo La trek as a K2 viewpoint, with its altitude given as "about 4,700–5,100 m depending on point".</li>
+</ul>
+<p><strong>Needs verification before publishing:</strong></p>
+<ul>
+<li>Any population figure. Use "about 5,000 (informal estimates)", never "census".</li>
+<li>Tehsil. Masherbrum is best supported; give it with its source.</li>
+<li>The muhallah list, which comes from uncited Wikipedia.</li>
+<li>The khanqah's age beyond "19th century per DOAM", its capacity and its current leadership.</li>
+<li>Noorbakhshi scholars' dates.</li>
+<li>The "first Balti K2 summiters" claim.</li>
+<li>Person-identity merges (Mohammad Hussain / Little Hussain; Shamsher / Shamshair Ali).</li>
+<li>Village elevation (2,478–2,620 m).</li>
+<li>The 10 km vs. 15 km distance from Khaplu.</li>
+<li>FFB founding year.</li>
+<li>Saling bridge type.</li>
+<li>Thalis as the first Yabgo capital.</li>
+<li>The Enayatullah Machlovi school (family-provided; awaiting the school's name).</li>
+<li>Whether Machulo La lies inside CKNP.</li>
+</ul>
+<p><strong>Known errors — do not reuse:</strong></p>
+<ol>
+<li>Dawn (2015) says the Shyok "enters Gilgit-Baltistan from Machlu". The Shyok enters GB far upstream in Chorbat (<a href="https://www.dawn.com/news/1176091" rel="noopener">Dawn</a>).</li>
+<li>Wikimapia places Machulu in India / Jammu &amp; Kashmir / Kargil (<a href="http://wikimapia.org/2411836/Machulu" rel="noopener">Wikimapia</a>).</li>
+<li>"5,900 as per the census of 2015": no such census exists.</li>
+<li>Wikipedia's Hushe infobox puts Machulo UC in "Chorbat tehsil".</li>
+<li>A Commons file title says "Khaplu Ghizer". Machlu is in Ghanche, not Ghizer (<a href="https://commons.wikimedia.org/wiki/File:Machlu_Village,_Khaplu_Ghizer_GB_(Pakistan).jpg" rel="noopener">Commons</a>).</li>
+<li>GeoNames ID 1264215 is "Makhu", India, not Machulu.</li>
+<li>English Wikipedia's "Machulo" article is about a village in Myanmar.</li>
+<li>"51.7% Buddhist" for Ghanche.</li>
+<li>The Chaqchan story that Syed Nurbakhsh founded it in 1370 is impossible, because he was born in 1392.</li>
+<li>DOAM's "Tomb" label for the khanqah should be described as a prayer hall. DOAM's coordinates should not be used for maps.</li>
+<li>Vlog-title claims such as "near Siachen Glacier", "1000 year old village" and "world's highest ancient village" are clickbait, not facts.</li>
+<li>The "380-year-old" khanqah date and the Hamadani attribution conflict with the official 19th-century dating. Use them only as reported tradition, never as fact.</li>
+</ol>
+<h2 id="conclusion">Conclusion</h2>
+<p>Machulu's documentary record is old at the start and recent at the end, with almost nothing in between. A single paragraph in an 1890 gazetteer is followed by more than a century of silence, which ends with a DOAM listing, a flood table, mountaineering press and Basque NGO literature. machlovi.org can therefore fill a real gap. No Wikipedia article, community site or official page on the village currently exists; the government tourism page is dead. Machulu's most distinctive public story is its climbers, and the khanqah is its most important heritage asset. That asset is unprotected, poorly described and possibly misdated, so community documentation (photos, building phases, oral history of the Syed family) would add something no public archive holds.</p>
+<p>The main risk for the site is not too little information but copying confident-sounding errors. The "2015 census", the Shyok entry point, the Kargil placement and the 380-year date are all on the open web and look authoritative. Pairing every published claim with its source and its rating, as above, will make the site more credible than any of the sources it draws on. It would also position the site to seed a properly cited Wikipedia article on the village.</p>
+  </main>
+</div>
+<footer class="wrap">Compiled December 2026 from web research across geography, administration, history, heritage and media. Facts marked as snippets were seen only in search results. Community and print sources listed under “Gaps” have not been consulted yet.</footer>
+<script>
+{
+const EV=[[1847, "Thomson names the \u201cMachulu river\u201d", "acad"],[1890, "Gazetteer of Kashmir and Ladak: \u201cMACHALU\u201d", "acad"],[2002, "Debris flow, Machulo Nallah", "acad"],[2004, "Machulu climbers on K2 (reported 2006)", "media"],[2008, "Debris flow destroys 7 mills", "acad"],[2011, "Flash flood", "acad"],[2014, "Zehra, Mujeres del Valle de Hushe", "ngo"],[2016, "Pamir Times: Machulu school op-ed", "media"],[2017, "Felix Foundation training report", "ngo"],[2022, "ICIMOD hazard profile; UNDP flood list", "acad"],[2023, "Himalayan Journal climber profiles", "media"],[2024, "Lurralde study of the Hushe valley", "acad"]];
+const box=document.getElementById('tl'), s=box.querySelector('svg');
+const col=c=>getComputedStyle(document.documentElement).getPropertyValue('--'+c).trim();
+const esc=t=>t.replace(/[&<>"']/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[m]);
+const draw=()=>{
+  const W=s.clientWidth,H=s.clientHeight,narrow=W<560;
+  const pad=narrow?14:24, gapW=narrow?40:90;
+  // broken axis: 1840-1895 | gap | 2000-2026
+  const leftW=(W-2*pad-gapW)*0.28, rightW=(W-2*pad-gapW)-leftW;
+  const x=y=>y<1950? pad+(y-1840)/(1895-1840)*leftW : pad+leftW+gapW+(y-2000)/(2026-2000)*rightW;
+  const axisY=H-44, ink=col('ink'), mute=col('mute'), rule=col('rule');
+  let o=`<line x1="${pad}" x2="${pad+leftW}" y1="${axisY}" y2="${axisY}" stroke="${ink}" stroke-width="1.5"/>`;
+  o+=`<line x1="${pad+leftW+gapW}" x2="${W-pad}" y1="${axisY}" y2="${axisY}" stroke="${ink}" stroke-width="1.5"/>`;
+  o+=`<line x1="${pad+leftW+6}" x2="${pad+leftW+gapW-6}" y1="${axisY}" y2="${axisY}" stroke="${mute}" stroke-dasharray="3 5"/>`;
+  o+=`<text x="${pad+leftW+gapW/2}" y="${axisY-14}" text-anchor="middle" font-size="12" fill="${mute}" font-family="Archivo Narrow,sans-serif">${narrow?'112 yrs':'112 years, nothing found'}</text>`;
+  const ticks=narrow?[1850,1890,2000,2024]:[1850,1870,1890,2000,2010,2020];
+  for(const t of ticks) o+=`<text x="${x(t)}" y="${axisY+22}" text-anchor="middle" font-size="12" fill="${mute}" font-family="Archivo Narrow,sans-serif">${t}</text>`;
+  EV.forEach(([y,t,c],i)=>{
+    o+=`<circle class="dot" style="animation-delay:${i*60}ms" cx="${x(y)}" cy="${axisY}" r="6" fill="${col(c)}"><title>${y}: ${esc(t)}</title></circle>`;
+  });
+  s.setAttribute('viewBox',`0 0 ${W} ${H}`);
+  s.innerHTML=o;
+};
+const ro=new ResizeObserver(draw); ro.observe(box);
+}
+</script>
+</body>
+</html>

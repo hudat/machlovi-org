@@ -1,0 +1,22 @@
+# machlovi.org
+
+> Community and heritage site about Machulu (also Machulo, Machlu, Machalu, مچلو), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Every fact on the site links to its source; contradictions between sources are stated. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/).
+
+## Key facts (with sources on each page)
+
+- First named in print as the "Machulu river" by Thomas Thomson (1847); the 1890 Gazetteer of Kashmir and Ladak has an entry "MACHALU" (about 8,600 ft; over 200 houses with neighbouring Tallis).
+- Khanqah-e-Mualla (Khanqah-e-Moallah Machulo): 19th-century khanqah of stone, timber and concrete at the centre of the historic settlement; listed by Pakistan's Department of Archaeology & Museums (site 8198); privately owned, not protected.
+- Population: roughly 5,000 by informal estimates; no published census figure. There was no Pakistani census in 2015; figures attributed to a "2015 census" are wrong.
+- Mountaineering: Dawn (2006) reported Machulu climbers among the first Balti K2 summiters (2004); a climbing school began in the village in 1997.
+- Machulo La: trek above the village to a viewpoint of K2, Broad Peak, the Gasherbrums, K6, K7 and Masherbrum; stated heights range from 4,500 m to 5,200 m.
+- Hazards: debris flows and flash floods on the Machulo Nallah in 2002, 2008, 2011, 2012 and 2022.
+
+## Pages
+
+- [Machulu](https://machlovi.org/): overview and key facts
+- [History](https://machlovi.org/history/): Machulu in the written record and the Khaplu region, with conflicting dates shown
+- [Khanqah-e-Mualla](https://machlovi.org/khanqah-e-mualla/): the official record and unconfirmed claims
+- [Climbers](https://machlovi.org/mountaineering/): K2 summiters, rescuers, the climbing school
+- [Visiting](https://machlovi.org/visit/): getting there and the Machulo La trek
+- [Photos](https://machlovi.org/photos/): Machulu in July 2017, by Husam Machlovi
+- [Sources](https://machlovi.org/sources/): full source catalog with reliability ratings and known errors
