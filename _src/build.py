@@ -314,8 +314,37 @@ page("/about/", "About machulu.com | Machulu’s community and heritage site",
 </section>
 """, kind="AboutPage")
 
+# ---- sources (the full catalog, from _src/sources.md)
+import sys
+sys.path.insert(0, os.path.join(ROOT, "_src", "_vendor"))
+import markdown
+_md = open(os.path.join(ROOT, "_src", "sources.md")).read()
+_intro, _rest = _md.split("\n\n", 1)
+_html = markdown.markdown(_rest, extensions=["tables", "sane_lists"])
+TAGS = {"OFF": "Government record", "ACAD": "Academic or historical primary text", "MEDIA": "News outlet or journal",
+        "NGO": "NGO's own material", "TOUR": "Tour operator or travel site", "UGC": "User-generated: Wikipedia, maps, blogs, video"}
+_html = re.sub(r"(?:(?<=\()|(?<=, )|(?<=; )|(?<=<td>)|(?<=g>)|(?<=\+ ))(OFF|ACAD|MEDIA|NGO|TOUR|UGC)\b(?=[),;<\s])(?![^<]*>)",
+               lambda m: f'<abbr class="tag t-{m.group(1).lower()}" title="{TAGS[m.group(1)]}">{m.group(1)}</abbr>', _html)
+_html = _html.replace("<table>", '<div class="tw"><table class="stack">').replace("</table>", "</table></div>")
+_html = re.sub(r'<a href="(https?://[^"]+)">', r'<a href="\1" rel="noopener">', _html)
+_toc = []
+def _h2(m):
+    t = re.sub("<[^>]+>", "", m.group(1)); slug = re.sub(r"[^a-z0-9]+", "-", t.lower()).strip("-")[:40].strip("-")
+    _toc.append((slug, t.split(":")[0]))
+    return f'</section><section id="{slug}"><h2>{m.group(1)}</h2>'
+_html = re.sub(r"<h2>(.*?)</h2>", _h2, _html)
+_html = _html.replace("</section>", "", 1) + "</section>"
+_key = '<div class="key">' + "".join(f'<span><abbr class="tag t-{k.lower()}">{k}</abbr> {v}</span>' for k, v in TAGS.items()) + "</div>"
+_html = _html.replace('</section><section id="five', '<p class="muted">Reliability ratings used below:</p>' + _key + '</section><section id="five', 1)
+_toc_html = '<nav class="toc" aria-label="On this page"><b>On this page</b><ol>' + "".join(f'<li><a href="#{a}">{html.escape(t)}</a></li>' for a, t in _toc) + "</ol></nav>"
+page("/sources/", "Machulu sources: what the public record says | machulu.com",
+ "Every publicly documented fact about Machulu, Ghanche, Gilgit-Baltistan, with its source and a reliability rating, contradictions flagged, open questions, and errors that circulate online.",
+ "Sources",
+ markdown.markdown(_intro)[3:-4],
+ _toc_html + _html, kind="CollectionPage")
+
 # ---------------------------------------------------------------- render
-CSS_VER = "1"
+CSS_VER = "2"
 def render(p):
     used = []
     def cite(m):
@@ -456,7 +485,7 @@ for p in PAGES:
     open(out, "w").write(render(p))
 
 # sitemap
-urls = [p["path"] for p in PAGES] + ["/sources/"]
+urls = [p["path"] for p in PAGES]
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
 for u in urls:
     imgs = ""
