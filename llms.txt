@@ -1,8 +1,13 @@
 # machulu.com
 
-> Community and heritage site about Machulu (also Machulo, Machlu, Machalu, مچلو), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Every fact on the site links to its source; contradictions between sources are stated. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/).
+> Community and heritage site about Machulu (also Machulo, Machlu, Machalu, Machilu in colonial records, مچلو), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Every fact on the site links to its source; contradictions between sources are stated. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/).
 
 ## Key facts (with sources on each page)
+
+- On the right (west) bank of the lower Hushe, about 35.242 N, 76.398 E; Talis about 1 km north.
+- Colonial records: Lydekker's geological survey (1880), Captain Adair (1894, crossed the Hushe on skin rafts), and the 1938 Masherbrum expedition, which names two Machulu porters, Hussein and Rahim.
+- Census counts: 1,119 people (c. 1951) and 1,255 (c. 1961), per Afridi's Baltistan in History (1988) via Dieter Schuh.
+- Khanqah-e-Mualla (خانقاہ معلی مچلو): a four-column square hall in the 1980s (Dani), enlarged to nine columns by 2012; local tradition credits its founding to "Amir Kabeer Syed"; the shrine of the saint Syed Ibrahim stands to its north; current Mir Waiz Syed Munir Hussain (per a 2018 Noorbakhshi seminary list).
 
 - First named in print as the "Machulu river" by Thomas Thomson (1847); the 1890 Gazetteer of Kashmir and Ladak has an entry "MACHALU" (about 8,600 ft; over 200 houses with neighbouring Tallis).
 - Khanqah-e-Mualla (Khanqah-e-Moallah Machulo): 19th-century khanqah of stone, timber and concrete at the centre of the historic settlement; listed by Pakistan's Department of Archaeology & Museums (site 8198); privately owned, not protected.
@@ -17,6 +22,7 @@
 - [History](https://machulu.com/history/): Machulu in the written record and the Khaplu region, with conflicting dates shown
 - [Khanqah-e-Mualla](https://machulu.com/khanqah-e-mualla/): the official record and unconfirmed claims
 - [Climbers](https://machulu.com/mountaineering/): K2 summiters, rescuers, the climbing school
+- [Life today](https://machulu.com/today/): water, glacier grafting, power, schools, health, community groups, wildlife and hazards
 - [Visiting](https://machulu.com/visit/): getting there and the Machulo La trek
 - [Photos](https://machulu.com/photos/): Machulu in July 2017, by Husam Machlovi
 - [Sources](https://machulu.com/sources/): full source catalog with reliability ratings and known errors

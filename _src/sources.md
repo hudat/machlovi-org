@@ -226,6 +226,33 @@ The online record cannot answer the following. If you hold print records, docume
 - Urdu GB outlets (Daily K2, Bad-e-Shimal).
 
 
+## Corrections from later research
+
+A second round of research in December 2026 found records under the colonial spelling "Machilu" and corrected several points above. Where this table and the sections above differ, this table is right, and the site's pages already use the corrected version.
+
+| # | Earlier research said | Corrected to | Basis |
+|---|---|---|---|
+| 1 | "No source states which bank the village is on"; Gazetteer contradiction left open | **Right (west) bank** of the Hushe; the Gazetteer's SALTORO "left bank" is the error | [Lydekker 1881](https://archive.org/details/recordsgeologic11indigoog); [Swift 1982](https://archive.org/details/trekkersguidetot00swif); [Schuh 2012](http://www.tibet-encyclopaedia.de/machulu-baltistan.html) |
+| 2 | Simple Wikipedia names Thalis as the first Yabgo capital | The sentence is gone. The claim traces to Encyclopaedia Indica citing Afridi (no page); a rival tradition says Haldi | [Simple Wikipedia](https://simple.wikipedia.org/wiki/Yabgo_dynasty); [Encyclopaedia Indica](https://indicaonline.miraheze.org/wiki/Khaplu_Kingdom); [Wikipedia: Haldi](https://en.wikipedia.org/wiki/Haldi,_Baltistan) |
+| 3 | Pre-20th-century record = Thomson 1847 + Gazetteer 1890; "Machilu" is an ICIMOD spelling | Add Lydekker (1880) and Adair (1894); **Machilu** was the standard colonial spelling | [GSI](https://archive.org/details/recordsgeologic11indigoog); [Adair](https://archive.org/details/cu31924023017738) |
+| 4 | "No founding legend, noble family, fort or battle at Machulu" | A founding tradition ("Amir Kabeer Syed") and the Syed Ibrahim astana are recorded; the nearest fort is at Haldi | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html); [Schuh, "Haldi"](http://www.tibet-encyclopaedia.de/haldi-baltistan.html) |
+| 5 | DOAM description treated as the current building | It matches Dani's 1980s four-column building; nine columns by 2012 | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html) |
+| 6 | Mir Waiz leadership is "TOUR, unverified" | Confirmed by the Noorbakhshi seminary (2018) and a 2020 sermon recording | [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796); [YouTube](https://www.youtube.com/watch?v=VFUVZe67n-k) |
+| 7 | noorbakhshia.com ?p=1308 cited with no author or date | "Sufism and Noorbakhshiat in History of Gilgit Baltistan", Eng. Nazir Hussain, 1 June 2018 | [noorbakhshia.com](https://www.noorbakhshia.com/en/?p=1308) |
+| 8 | Muhallah list has no second source | Bongri, Teshiri, Marin and Mallon are now confirmed in Urdu | [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796) |
+| 9 | "No official census figure" | Still none current, but c. 1951 = 1,119 and c. 1961 = 1,255 (Afridi via Schuh) | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html) |
+| 10 | "No source documents Machulu's power supply, water scheme" | Balegon power house (2018) or Marzigon station (2024); no piped household water | [Pamir Times Urdu](https://urdu.pamirtimes.net/2018/07/22/asd-855/); [Lurralde](https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf) |
+| 11 | Mohammad Khan and Mohammad Hussain both summited K2 in 2004 (Dawn 2006) | Dawn 2014 lists only Mohammad Hussain (27 July 2004); Khan's summit is contested | [Dawn 2014](https://www.dawn.com/news/1121781) |
+| 12 | UNDP 2022 event: call it a "flood event" | Also: row 59 of 64, and explicitly **not** in a GLOF-II valley | [UNDP](https://www.adaptation-undp.org/sites/default/files/resources/glof-ii-flood_report.pdf) |
+| 13 | The Machulo Nallah "joins the lower Hushe River" | It probably joins at or below the Hushe–Saltoro confluence (inference from Lurralde's basin accounting) | [Lurralde p. 104](https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf) |
+| 14 | Hamariweb article could not be opened | Recovered: Kamal Anjum, 15 Jul 2013; its Chaqchan "1840 / Daulat Ali Khan" line and its Nanga Parbat view are errors | [Wayback](http://web.archive.org/web/20181226162123/http://hamariweb.com:80/articles/35379) |
+| 15 | Shamsher / Shamshair Ali identity "unconfirmed" | Now likely the same man: an FFB coordinator who lives in Machulo (2010) | [Schuh, "Talis"](http://www.tibet-encyclopaedia.de/talis-baltistan.html) |
+| 16 | FFB start date 1998 / 2001 / 2002 | FIFBM "founded in 2002", succeeding the "Machulo Green Mountain School" (snippet) | [baltistan.eus](https://www.baltistan.eus/en/about-ur/history) |
+| 17 | Commons Rizwan photos credited to Mr.rizwanmaqsood | Credit line is "Flicks.by.Rizwan" | [Commons](https://commons.wikimedia.org/wiki/File:Historical_Machlu_Village.jpg) |
+| 18 | "Dedicated news coverage is sparse" | Pamir Times Urdu has about 12 dated items (2017–2023); NPR 2023 and Dawn 2017 and 2025 are new | see Education and Environment sections above |
+| 19 | Possible merge of "Syed Muhammad Shah Machulu" with the late Mir Waiz | The 2018 DDO of that name was alive after the Mir Waiz's death, so do not merge them | [Pamir Times Urdu](https://urdu.pamirtimes.net/2018/03/20/ad-56/); [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796) |
+| 20 | Spelling list | Add Machilu, Muchilu, Muchiloo, Machuloo, Macholo, Machelu | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html); [Lydekker](https://archive.org/details/recordsgeologic11indigoog) |
+
 ## Errors that circulate online
 
 These claims appear online but are wrong or unsupported. They are listed so they stop being repeated.
