@@ -1,0 +1,8 @@
+_src
+.git
+.gitignore
+.assetsignore
+wrangler.jsonc
+.wrangler
+node_modules
+.DS_Store

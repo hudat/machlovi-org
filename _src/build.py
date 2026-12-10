@@ -1,7 +1,7 @@
 """Build machlovi.org: static pages with numbered, linked citations.
 
 Run:  python3 _src/build.py      (from the repo root)
-Folders starting with "_" are not published by GitHub Pages.
+Deploy: npx wrangler deploy (Cloudflare Workers static assets; .assetsignore keeps _src out).
 """
 import html, json, os, re
 
