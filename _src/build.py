@@ -89,13 +89,17 @@ S = {
  "balti": ("Wikipedia: Balti language", "https://en.wikipedia.org/wiki/Balti_language"),
  "prince": ("The Prince Organization (2018), villages of Ghanche (blog)", "https://www.theprinceorganization.com/2018/09/ghanche-kharmang-village-mehdiabad.html"),
  "photos": ("Husam Machlovi, photographs of Machulu, July 2017", "https://husammachlovi.com/"),
+ "srtm": ("SRTM 30 m elevation model via OpenTopoData, at the OpenStreetMap village and pass points (queried December 2026)", "https://api.opentopodata.org/v1/srtm30m?locations=35.2421015,76.3983431|35.2711695,76.3439999"),
+ "wiki_hushe": ("Wikipedia: Hushe (infobox: union council Machulo)", "https://en.wikipedia.org/wiki/Hushe"),
+ "wiki_ghanche": ("Wikipedia: Ghanche District (villages and muhallahs table)", "https://en.wikipedia.org/wiki/Ghanche_District"),
+ "wiki_cones": ("Wikipedia: Haldi Cones", "https://en.wikipedia.org/wiki/Haldi_Cones"),
  "family": ("Machlovi family (family-provided information)", "https://machlovi.com/"),
 }
 
 # ---------------------------------------------------------------- pages
 NAV = [("/", "Machulu"), ("/history/", "History"), ("/khanqah-e-mualla/", "Khanqah-e-Mualla"),
        ("/mountaineering/", "Climbers"), ("/visit/", "Visiting"), ("/today/", "Today"), ("/photos/", "Photos"),
-       ("/sources/", "Sources"), ("/about/", "About")]
+       ("/faq/", "FAQ"), ("/sources/", "Sources"), ("/about/", "About")]
 
 def pic(name, alt, w=1200, h=800, cls="", lazy=True, pos=""):
     st = f' style="object-position:{pos}"' if pos else ""
@@ -116,7 +120,8 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 <dl class="facts">
   <div><dt>Location</dt><dd>Right (west) bank of the lower Hushe, about 15&nbsp;km by road from Khaplu [[lydekker]] [[schuh]] [[apricot_day]]</dd></div>
   <div><dt>District</dt><dd>Ghanche, Gilgit-Baltistan, Pakistan; Masherbrum subdivision [[pturdu2019]]</dd></div>
-  <div><dt>Elevation</dt><dd>About 2,500–2,600&nbsp;m; the 1890 Gazetteer gives 8,600&nbsp;ft [[gaz1890]] [[apricot_la]]</dd></div>
+  <div><dt>Coordinates</dt><dd>35.242°&nbsp;N, 76.398°&nbsp;E [[osm_village]]</dd></div>
+  <div><dt>Elevation</dt><dd>About 2,600&nbsp;m (8,600&nbsp;ft); terrain data give 2,637&nbsp;m at the village centre [[gaz1890]] [[apricot_la]] [[srtm]]</dd></div>
   <div><dt>People</dt><dd>1,119 at the census of c.&nbsp;1951 and 1,255 in c.&nbsp;1961 [[schuh]]; roughly 5,000 today by informal estimates [[lurralde]] [[frogs]]</dd></div>
   <div><dt>Language</dt><dd>Balti [[ffb2017]]</dd></div>
   <div><dt>Landmark</dt><dd><a href="/khanqah-e-mualla/">Khanqah-e-Mualla</a>, 19th century [[doam]]</dd></div>
@@ -126,7 +131,8 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 <h2>The village</h2>
 <p>Machulu lies in its own side valley, cut by the Machulo Nallah stream, where it meets the lower Hushe River across the Shyok from Khaplu [[icimod]] [[gaz1890]]. The valley above the village covers about 32.5&nbsp;km² [[lurralde]]. In 1890 the <em>Gazetteer of Kashmir and Ladak</em> described it as “a collection of villages” at the junction of the Saltoro and Hushe streams, with more than two hundred houses together with neighbouring Tallis [[gaz1890]].</p>
 <p>Apricot orchards dominate the fields, and the village is known for dried apricots and apricot-kernel oil [[lurralde]] [[frogs]]. A long irrigation channel feeds the terraces [[visitin]], and local farmers built the first greenhouses in the valley [[ffb2015]]. Portering and expedition work on the Karakoram peaks are a major source of income [[prince]] [[dawn2006]].</p>
-<p>Machulu is the largest of the Hushe valley’s villages by most accounts, home to roughly a quarter of the valley’s people [[lurralde]]. Its people are Balti and, like the whole valley, follow the Noorbakhshi tradition of Islam [[ffb2017]]. Its neighbourhoods (muhallahs) include Bongri, Teshiri, Marin and Mallon [[noorb2018]].</p>
+<p>Machulu is the largest of the Hushe valley’s villages by most accounts, home to roughly a quarter of the valley’s people [[lurralde]]. Its people are Balti and, like the whole valley, follow the Noorbakhshi tradition of Islam [[ffb2017]]. Its neighbourhoods (muhallahs) include Bongri, Teshiri, Marin and Mallon [[noorb2018]] [[wiki_ghanche]]. Hushe and the other upper-valley villages fall in the Machulo union council [[wiki_hushe]].</p>
+<p>Travel sites often call it the “Machlu valley” or “Machulo valley”: the name of the side valley and its stream as well as of the village. From Machulu you can see Masherbrum and the granite Haldi Cones, and the village is the starting point of the Machulo La trek to a view of K2 [[apricot_day]] [[wiki_mla]]. <a href="/faq/">Common questions about Machulu</a>.</p>
 <p>In older records the village is the gateway to the Hushe valley: the place where a British officer’s party was ferried across the river on skin rafts in 1894, where the 1938 Masherbrum expedition found its strongest porters, and where trekkers spent their first night in the 1980s [[adair]] [[hj1938]] [[swift1982]]. <a href="/history/">Read the history</a>.</p>
 </section>
 
@@ -139,6 +145,7 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
   <a href="/today/"><b>Life today</b><span>Water, power, schools, health and the hazards the village lives with.</span></a>
   <a href="/visit/"><b>Visiting</b><span>Getting there, and the Machulo La trek to a view of K2.</span></a>
   <a href="/photos/"><b>Photos</b><span>Machulu in July 2017, photographed by Husam Machlovi.</span></a>
+  <a href="/faq/"><b>Questions</b><span>Short, sourced answers: where it is, altitude, how to get there, the K2 trek.</span></a>
   <a href="/sources/"><b>Sources</b><span>Every fact on this site, with its source and how reliable it is.</span></a>
   <a href="https://machlovi.com/"><b>The Machlovi name</b><span>The family name that means “from Machulu”, on machlovi.com.</span></a>
 </div>
@@ -296,7 +303,7 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
  """
 <section>
 <h2>Getting there</h2>
-<p>From Skardu, the road to Khaplu takes three to four hours. From Khaplu the road crosses the Shyok at the Saling bridge into the Hushe valley, and Machulu is about 15&nbsp;km, or half an hour, further on [[apricot_day]] [[jasmine]] [[ffb2017]]. Some sources give about 10&nbsp;km. A 2017 travelogue describes reaching an upper part of the village on foot [[herald2017]].</p>
+<p>From Skardu, Machulu is about four hours by road [[machulocompk]]. The road to Khaplu takes three to four hours. From Khaplu the road crosses the Shyok at the Saling bridge into the Hushe valley, and Machulu is about 15&nbsp;km, or half an hour, further on [[apricot_day]] [[jasmine]] [[ffb2017]]. Some sources give about 10&nbsp;km. A 2017 travelogue describes reaching an upper part of the village on foot [[herald2017]].</p>
 <p>Tour operators sell day trips from Khaplu for the apricot orchards and views [[apricot_day]]. A guest house run by the Felix Foundation has been listed for visitors [[machulocompk]].</p>
 </section>
 
@@ -318,7 +325,27 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
 <tr><td>5,071 m</td><td>[[jasmine]]</td></tr>
 <tr><td>4,900 m and 5,200 m</td><td>[[apricot_la]]</td></tr>
 </tbody></table></div>
-<p class="muted">The heights differ because sources measure the pass, the viewpoint and the camps. The local operator Machulo Treks &amp; Tours says its founders first explored the viewpoint in 1994 [[machulocompk]].</p>
+<p class="muted">Elevation data at both mapped positions of the pass give about 4,300&nbsp;m [[srtm]]; the higher figures may refer to the ridge-top viewpoint. The heights differ because sources measure the pass, the viewpoint and the camps. The local operator Machulo Treks &amp; Tours says its founders first explored the viewpoint in 1994 [[machulocompk]].</p>
+</section>
+
+<section id="how-long">
+<h2>How long is the Machulo La trek?</h2>
+<p>From Machulu to the viewpoint and back takes two to four days on foot, depending on the operator. Package tours from Islamabad run 9 to 12 days because they include the flight or drive to Skardu, the road to Machulu and spare days for weather [[apricot_la]] [[machulocompk]]. One operator’s itinerary:</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Day</th><th>Stage</th><th>Height given</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>Machulu village to Camp&nbsp;I, Khadi Broq, about three hours</td><td>2,600&nbsp;m to 3,800&nbsp;m</td></tr>
+<tr><td>2</td><td>Camp&nbsp;II, Qouli Brangsa</td><td>4,150&nbsp;m</td></tr>
+<tr><td>3</td><td>Machulo La viewpoint</td><td>4,900–5,200&nbsp;m</td></tr>
+<tr><td>4</td><td>Back down to Machulu, about six hours</td><td>2,600&nbsp;m</td></tr>
+</tbody></table></div>
+<p>The local operator Machulo Treks &amp; Tours does it in two days: up to one camp at Qoli Brangsa (about 4,300&nbsp;m), then the viewpoint (4,700–4,800&nbsp;m) and back, after a night in the Felix Foundation guest house in the village [[machulocompk]]. Apricot Tours rates the trek “moderate to difficult”, needing fitness and acclimatisation, and notes that camps lie close to where Machulu’s people keep their cattle in summer [[apricot_la]].</p>
+</section>
+
+<section>
+<h2>When to go, permits and guides</h2>
+<p>Operators run the trek in summer; scheduled departures are in late June [[apricot_la]]. Day visits to the village are offered all year, with apricot blossom in spring and orchard colour in autumn [[apricot_day]] [[machulocompk]].</p>
+<p>Machulo La lies in Central Karakoram National Park [[wiki_mla]]. Operators list a national-park trekking permit and a licensed guide (“government requirement”) in their packages, and say paperwork in Skardu can take up to two days [[machulocompk]] [[apricot_la]]. Rules change: check current requirements with a licensed operator or the Gilgit-Baltistan tourism department before you go.</p>
 </section>
 
 <section>
@@ -326,7 +353,14 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
 <p>The road can be blocked by landslides above Machulu [[mock2002]]. The Machulo Nallah stream is prone to debris flows and flash floods in summer, recorded in 2002, 2008, 2011, 2012 and 2022 [[icimod]] [[undp]]. Check local conditions before travelling in the monsoon months.</p>
 </section>
 """,
- hero=("harvest-path-peaks", "A path between harvested fields beneath the Karakoram peaks in Machulu"), kind="Article")
+ hero=("harvest-path-peaks", "A path between harvested fields beneath the Karakoram peaks in Machulu"), kind="Article",
+ schema=[{"@type": "TouristAttraction", "@id": SITE + "/visit/#machulo-la", "name": "Machulo La",
+   "alternateName": ["Machulu La", "Machulo La K2 viewpoint", "K2 viewpoint (Machulo La)"],
+   "description": "Pass and ridge above Machulu village in Central Karakoram National Park, reached on a 2–4 day trek, with a view of K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum.",
+   "geo": {"@type": "GeoCoordinates", "latitude": 35.2712, "longitude": 76.3440},
+   "containedInPlace": {"@type": "Place", "name": "Central Karakoram National Park", "sameAs": "https://en.wikipedia.org/wiki/Central_Karakoram_National_Park"},
+   "sameAs": ["https://en.wikipedia.org/wiki/Machulo_La", "https://www.openstreetmap.org/node/9772909018"],
+   "touristType": "Trekkers", "url": SITE + "/visit/"}])
 
 # ---- today
 page("/today/", "Life in Machulu today: water, power, schools, health and hazards | machulu.com",
@@ -420,6 +454,59 @@ page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.
           "creditText": "Husam Machlovi", "copyrightNotice": "© Husam Machlovi", "dateCreated": "2017-07",
           "contentLocation": {"@id": SITE + "/#machulu"}} for n, cap, alt, *_ in PHOTOS])
 
+# ---- faq
+FAQ = [
+ ("where", "Where is Machulu?",
+  "Machulu is a village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, at about 35.242° N, 76.398° E. It sits on the right (west) bank of the Hushe River, about 15&nbsp;km by road from Khaplu, the district headquarters [[osm_village]] [[apricot_day]] [[schuh]]."),
+ ("spelling", "Are Machlu, Machulo and Machulu the same place?",
+  "Yes. The same village is written Machulu, Machulo, Machlu, Machollo and Machalu in English, Machilu in colonial records and مچلو in Urdu. Dawn uses Machlu; Pakistan’s archaeology department and OpenStreetMap use Machulo [[dawn2015]] [[doam]] [[osm_village]] [[gaz1890]]. This site uses Machulu, as Thomson did in 1847."),
+ ("valley", "Is Machulu a valley?",
+  "Machulu is a village, but it lies in its own side valley, cut by the Machulo Nallah stream where it meets the Hushe River. Travel sites call this the “Machlu valley” or “Machulo valley”. It covers about 32.5&nbsp;km² and is part of the larger Hushe valley [[icimod]] [[lurralde]] [[apricot_day]]."),
+ ("getting", "How do I get to Machulu from Skardu?",
+  "By road, in about four hours. Drive from Skardu to Khaplu (three to four hours), cross the Shyok River at the Saling bridge into the Hushe valley, and continue about 15&nbsp;km, or half an hour, to Machulu [[machulocompk]] [[apricot_day]] [[ffb2017]]. Skardu has flights from Islamabad. <a href=\"/visit/\">Visiting Machulu</a>."),
+ ("altitude", "What is the altitude of Machulu?",
+  "About 2,600&nbsp;m (8,600&nbsp;ft) above sea level. The 1890 Gazetteer of Kashmir and Ladak gives 8,600&nbsp;ft, a tour operator gives 2,600&nbsp;m, and satellite terrain data give 2,637&nbsp;m at the village centre [[gaz1890]] [[apricot_la]] [[srtm]]. Fields and houses climb the slope above that."),
+ ("k2", "Can you see K2 from Machulu?",
+  "Not from the village itself. K2 is seen from Machulo La, the pass and ridge above Machulu, two to four days’ walk up and back. From there trekkers see K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum. From the village you can see Masherbrum and the Haldi Cones [[wiki_mla]] [[apricot_la]] [[apricot_day]]."),
+ ("trek", "How long and how hard is the Machulo La trek?",
+  "Two to four days on foot from Machulu, or 9 to 12 days as a package from Islamabad. Camps are at Khadi Broq (about 3,800&nbsp;m) and Qouli Brangsa (4,150–4,300&nbsp;m). Stated heights for the viewpoint range from 4,300 to 5,200&nbsp;m. One operator rates it “moderate to difficult” and acclimatisation matters [[apricot_la]] [[machulocompk]] [[srtm]]. <a href=\"/visit/#how-long\">Day by day</a>."),
+ ("when", "When is the best time to visit Machulu?",
+  "For the Machulo La trek, summer: operators run it from late June. For the village, spring brings apricot blossom and autumn turns the orchards gold and red. Summer, the monsoon season, also brings a risk of flash floods and debris flows on the Machulo Nallah, and landslides can block the road [[apricot_la]] [[machulocompk]] [[icimod]] [[mock2002]]."),
+ ("permit", "Do you need a permit to trek Machulo La?",
+  "Machulo La is in Central Karakoram National Park. Tour operators include a national-park trekking permit and a licensed guide, which one calls a government requirement, and say paperwork in Skardu can take up to two days. Rules change, so confirm with a licensed operator or the Gilgit-Baltistan tourism department [[wiki_mla]] [[machulocompk]] [[apricot_la]]."),
+ ("stay", "Where can you stay in Machulu?",
+  "A guest house run by the Felix Foundation in the village has been listed for visitors and trekkers. Many visitors come as a day trip from Khaplu [[machulocompk]] [[apricot_day]]."),
+ ("known", "What is Machulu known for?",
+  "Apricot orchards, dried apricots and apricot-kernel oil; the 19th-century Khanqah-e-Mualla; its mountaineers and porters, including some of the first Balti climbers to summit K2 (2004); and the Machulo La trek to a view of K2 [[lurralde]] [[doam]] [[dawn2006]] [[wiki_mla]]."),
+ ("people", "What language do people speak in Machulu, and what is their religion?",
+  "Balti, a Tibetic language. Like the rest of the Hushe valley, the village follows the Noorbakhshi tradition of Islam, and its religious centre is the Khanqah-e-Mualla [[ffb2017]] [[noorb2018]]."),
+ ("population", "What is the population of Machulu?",
+  "The last published counts are 1,119 people at the census of about 1951 and 1,255 in about 1961. Recent informal estimates put it at roughly 5,000, making it the largest village in the Hushe valley. No recent census figure for the village has been published [[schuh]] [[lurralde]] [[frogs]]."),
+ ("khanqah", "What is the Khanqah-e-Mualla in Machulu?",
+  "A 19th-century Noorbakhshi khanqah (a prayer and gathering hall) of stone and timber at the centre of the old village. Pakistan’s Department of Archaeology &amp; Museums lists it as site 8198 [[doam]]. <a href=\"/khanqah-e-mualla/\">Read more</a>."),
+ ("climbers", "Have climbers from Machulu summited K2?",
+  "Yes. Dawn reported in 2006 that two Machulu men were among the first Balti climbers to reach the summit of K2, in 2004, and the village has had a climbing school since 1997 [[dawn2006]] [[aaj2005]]. <a href=\"/mountaineering/\">Machulu’s climbers</a>."),
+ ("hazards", "Is Machulu prone to floods?",
+  "Yes, in summer. The Machulo Nallah has had debris flows and flash floods in 2002, 2008, 2011, 2012 and 2022. A 2010 mudflow also struck neighbouring Talis [[icimod]] [[undp]] [[schuh_talis]]. <a href=\"/today/\">Life in Machulu today</a>."),
+ ("machlovi", "What does the surname Machlovi mean?",
+  "“From Machulu”. Machlovi is a family name taken from the village. The family’s story is on <a href=\"https://machlovi.com/\">machlovi.com</a> [[family]]."),
+]
+def _plain(s):
+    s = re.sub(r"\s*\[\[\w+\]\]", "", s)
+    s = re.sub(r"\s*<a [^>]*>[^<]*</a>\.?", "", s)
+    s = re.sub(r"<[^>]+>", "", s)
+    return html.unescape(s.replace("&nbsp;", " ")).strip()
+page("/faq/", "Machulu FAQ: where it is, altitude, getting there, K2 view | machulu.com",
+ "Short, sourced answers to common questions about Machulu (Machulo, Machlu): location, spellings, altitude, how to get there from Skardu, the Machulo La K2 viewpoint trek, permits, population and more.",
+ "Questions about Machulu",
+ "Short answers to the questions people most often ask about Machulu, each with its sources. The other pages go into more detail.",
+ '<nav class="toc" aria-label="Questions"><ol>' + "".join(f'<li><a href="#{i}">{html.escape(q)}</a></li>' for i, q, a in FAQ) + "</ol></nav>\n"
+ + "\n".join(f'<section id="{i}">\n<h2>{html.escape(q)}</h2>\n<p>{a}</p>\n</section>' for i, q, a in FAQ),
+ hero=("terraced-fields-orchard", "Terraced fields at harvest edged with fruit trees, Machulu"),
+ kind="FAQPage",
+ schema=[])
+PAGES[-1]["faq"] = [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": _plain(a)}} for i, q, a in FAQ]
+
 # ---- about
 page("/about/", "About machulu.com | Machulu’s community and heritage site",
  "machulu.com is a community and heritage site about Machulu village, kept by the Machlovi family. How facts are sourced, and how to contribute history, photos or corrections.",
@@ -500,13 +587,18 @@ def render(p):
              {"@type": p["kind"] if p["kind"] != "Article" else "WebPage", "@id": url + "#webpage", "url": url, "name": p["title"],
               "description": p["desc"], "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#machulu"},
               "dateModified": UPDATED, "inLanguage": "en"}]
+    if p.get("faq"): graph[1]["mainEntity"] = p["faq"]
     if p["path"] == "/":
         graph.append({"@type": "Place", "@id": SITE + "/#machulu", "name": "Machulu",
-            "alternateName": ["Machulo", "Machlu", "Machalu", "Machilu", "Machollo", "مچلو"], "url": SITE + "/",
+            "alternateName": ["Machulo", "Machlu", "Machalu", "Machilu", "Machollo", "Machlu valley", "Machulo valley", "مچلو"], "url": SITE + "/",
             "description": "A Balti village in the lower Hushe valley, Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km from Khaplu.",
             "address": {"@type": "PostalAddress", "addressLocality": "Machulu", "addressRegion": "Gilgit-Baltistan", "addressCountry": "PK"},
-            "containedInPlace": {"@type": "AdministrativeArea", "name": "Ghanche District", "sameAs": "https://en.wikipedia.org/wiki/Ghanche_District"},
-            "containsPlace": {"@id": SITE + "/khanqah-e-mualla/#khanqah"},
+            "geo": {"@type": "GeoCoordinates", "latitude": 35.2421, "longitude": 76.3983, "elevation": "2637 m"},
+            "hasMap": "https://www.openstreetmap.org/node/13300730356",
+            "containedInPlace": [{"@type": "AdministrativeArea", "name": "Ghanche District", "sameAs": "https://en.wikipedia.org/wiki/Ghanche_District"},
+                {"@type": "Place", "name": "Hushe Valley", "sameAs": "https://en.wikipedia.org/wiki/Hushe_Valley"}],
+            "containsPlace": [{"@id": SITE + "/khanqah-e-mualla/#khanqah"}, {"@id": SITE + "/visit/#machulo-la"}],
+            "touristType": ["Trekkers", "Heritage travellers"],
             "sameAs": ["https://machlovi.com/#machulu"],
             "image": SITE + "/photos/village-among-poplars.jpg"})
     else:

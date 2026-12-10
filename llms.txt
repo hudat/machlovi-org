@@ -5,15 +5,18 @@
 ## Key facts (with sources on each page)
 
 - On the right (west) bank of the lower Hushe, about 35.242 N, 76.398 E; Talis about 1 km north.
+- Elevation about 2,600 m (8,600 ft); SRTM terrain data give 2,637 m at the village centre.
+- Travel sites call it the "Machlu valley" or "Machulo valley": the village lies in its own side valley (Machulo Nallah, about 32.5 km²) within the Hushe valley. Hushe and the upper-valley villages are in the Machulo union council.
 - Colonial records: Lydekker's geological survey (1880), Captain Adair (1894, crossed the Hushe on skin rafts), and the 1938 Masherbrum expedition, which names two Machulu porters, Hussein and Rahim.
 - Census counts: 1,119 people (c. 1951) and 1,255 (c. 1961), per Afridi's Baltistan in History (1988) via Dieter Schuh.
 - Khanqah-e-Mualla (خانقاہ معلی مچلو): a four-column square hall in the 1980s (Dani), enlarged to nine columns by 2012; local tradition credits its founding to "Amir Kabeer Syed"; the shrine of the saint Syed Ibrahim stands to its north; current Mir Waiz Syed Munir Hussain (per a 2018 Noorbakhshi seminary list).
 
 - First named in print as the "Machulu river" by Thomas Thomson (1847); the 1890 Gazetteer of Kashmir and Ladak has an entry "MACHALU" (about 8,600 ft; over 200 houses with neighbouring Tallis).
 - Khanqah-e-Mualla (Khanqah-e-Moallah Machulo): 19th-century khanqah of stone, timber and concrete at the centre of the historic settlement; listed by Pakistan's Department of Archaeology & Museums (site 8198); privately owned, not protected.
-- Population: roughly 5,000 by informal estimates; no published census figure. There was no Pakistani census in 2015; figures attributed to a "2015 census" are wrong.
+- Population: roughly 5,000 by informal estimates; no census figure for the village has been published since c. 1961. There was no Pakistani census in 2015; figures attributed to a "2015 census" are wrong.
 - Mountaineering: Dawn (2006) reported Machulu climbers among the first Balti K2 summiters (2004); a climbing school began in the village in 1997.
-- Machulo La: trek above the village to a viewpoint of K2, Broad Peak, the Gasherbrums, K6, K7 and Masherbrum; stated heights range from 4,500 m to 5,200 m.
+- Machulo La: pass and ridge above the village, in Central Karakoram National Park, with a view of K2, Broad Peak, the Gasherbrums, K6, K7 and Masherbrum. K2 is not visible from the village itself. Stated heights range from 4,300 m (terrain data at the mapped pass) to 5,200 m (an operator's viewpoint figure). 2 to 4 days on foot from Machulu (camps: Khadi Broq about 3,800 m, Qouli Brangsa 4,150 to 4,300 m); 9 to 12 days as a package from Islamabad. Operators run it in summer (from late June) and include a park permit and licensed guide.
+- Getting there: about 4 hours by road from Skardu; 15 km (about 30 minutes) from Khaplu via the Saling bridge over the Shyok.
 - Hazards: debris flows and flash floods on the Machulo Nallah in 2002, 2008, 2011, 2012 and 2022.
 
 ## Pages
@@ -23,6 +26,7 @@
 - [Khanqah-e-Mualla](https://machulu.com/khanqah-e-mualla/): the official record and unconfirmed claims
 - [Climbers](https://machulu.com/mountaineering/): K2 summiters, rescuers, the climbing school
 - [Life today](https://machulu.com/today/): water, glacier grafting, power, schools, health, community groups, wildlife and hazards
-- [Visiting](https://machulu.com/visit/): getting there and the Machulo La trek
+- [Visiting](https://machulu.com/visit/): getting there, the Machulo La trek day by day, seasons, permits and hazards
+- [FAQ](https://machulu.com/faq/): short sourced answers: location, spellings, altitude, Skardu to Machulu, K2 view, trek length, permits, population, language, religion
 - [Photos](https://machulu.com/photos/): Machulu in July 2017, photographed by Husam Machlovi (https://husammachlovi.com/)
 - [Sources](https://machulu.com/sources/): full source catalog with reliability ratings and known errors
