@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://machlovi.org/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/history/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/khanqah-e-mualla/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/mountaineering/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/visit/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/photos/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/about/</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://machlovi.org/sources/</loc><lastmod>2026-12-08</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://machlovi.org/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/history/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/khanqah-e-mualla/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/mountaineering/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/visit/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/photos/</loc><lastmod>2026-12-10</lastmod><image:image><image:loc>https://machlovi.org/photos/mosque-beneath-peaks-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/harvest-path-peaks-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/village-among-poplars-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/flat-rooftops-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/terraced-fields-orchard-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/working-the-terraces-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/village-below-peaks-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/covered-lane-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/wooden-gallery-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/hillside-mosque-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/house-red-balcony-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/stone-timber-house-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/river-valley-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/lamb-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/calf-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/green-valley-slopes-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/valley-view-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/river-and-orchards-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/mountain-and-river-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/enayatullah-machlovi-school-opening-machulu-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/enayatullah-machlovi-machulu-1200.webp</image:loc></image:image><image:image><image:loc>https://machlovi.org/photos/husam-machlovi-machulu-1200.webp</image:loc></image:image></url>
+  <url><loc>https://machlovi.org/about/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://machlovi.org/sources/</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>

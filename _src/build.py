@@ -7,7 +7,7 @@ import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://machlovi.org"
-UPDATED = "2026-12-08"
+UPDATED = "2026-12-10"
 
 # ---------------------------------------------------------------- sources
 S = {
@@ -98,12 +98,13 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machlovi.org",
   <a href="/visit/"><b>Visiting</b><span>Getting there, and the Machulo La trek to a view of K2.</span></a>
   <a href="/photos/"><b>Photos</b><span>Machulu in July 2017, photographed by Husam Machlovi.</span></a>
   <a href="/sources/"><b>Sources</b><span>Every fact on this site, with its source and how reliable it is.</span></a>
+  <a href="https://machlovi.com/"><b>The Machlovi name</b><span>The family name that means “from Machulu”, on machlovi.com.</span></a>
 </div>
 </section>
 
 <section>
 <h2>Why this site exists</h2>
-<p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the Machlovi family, whose name means “from Machulu” [[family]]. <a href="/about/">More about this site</a>.</p>
+<p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the <a href="https://machlovi.com/">Machlovi family</a>, whose name means “from Machulu” [[family]]. <a href="/about/">More about this site</a>.</p>
 </section>
 """,
  hero=("village-among-poplars", "Houses among poplars and orchards in Machulu, beneath the Karakoram"),
@@ -456,9 +457,12 @@ for p in PAGES:
 
 # sitemap
 urls = [p["path"] for p in PAGES] + ["/sources/"]
-sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
+sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
 for u in urls:
-    sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod></url>")
+    imgs = ""
+    if u == "/photos/":
+        imgs = "".join(f"<image:image><image:loc>{SITE}/photos/{ph[0]}-1200.webp</image:loc></image:image>" for ph in PHOTOS)
+    sm.append(f"  <url><loc>{SITE}{u}</loc><lastmod>{UPDATED}</lastmod>{imgs}</url>")
 sm.append("</urlset>")
 open(os.path.join(ROOT, "sitemap.xml"), "w").write("\n".join(sm) + "\n")
 print("built", len(PAGES), "pages")
