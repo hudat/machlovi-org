@@ -1,8 +1,15 @@
 {
   "name": "machlovi-org",
+  "main": "_worker/index.js",
   "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "machlovi.org", "custom_domain": true },
+    { "pattern": "www.machlovi.org", "custom_domain": true }
+  ],
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
+    "run_worker_first": true,
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
   }
