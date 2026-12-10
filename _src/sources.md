@@ -14,7 +14,7 @@ The spelling variants point to the same place. "Machulu" appears in Thomson (185
 | Fact | Source | Rating | Flags |
 |---|---|---|---|
 | "MACHALU", lat. 35°16′, long. 76°28′, elev. 8,600 ft (≈2,620 m). Described as a collection of villages at the junction of the Saltoro river with the Hushé stream, on the right bank of the Hushé. With neighbouring Tallis it has more than 200 houses. | [Gazetteer of Kashmir and Ladak, 1890, p. 578](https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt) | ACAD (primary) | The Gazetteer's own SALTORO entry says the village is on the **left** bank. The longitude is about 5′ east of modern values. |
-| The combined Saltoro–Hushe river was "sometimes called the Machalu river, from a village on the left bank" | [Gazetteer 1890, pp. 714–715](https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt) | ACAD | Contradicts the right-bank statement above |
+| The combined Saltoro–Hushe river was "sometimes called the Machalu river, from a village on the left bank" | [Gazetteer 1890, pp. 714–715](https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt) | ACAD | An error: Lydekker, Swift and Schuh all put the village on the right (west) bank (see revision 1) |
 | Thomson's sidenote reads "MACHULU RIVER, November, 1847". He describes "the wide valley of the Machulu" and a stream "probably at least as large as the Nubra river". This is the earliest dated printed "Machulu" found. | [Thomson, *Western Himalaya and Tibet* (1852), p. 209](https://archive.org/details/westernhimalayaa42146gut) | ACAD (primary) | — |
 | Coordinates ≈35.2435°N, 76.3977°E (from GeoNames) | [bamwor.com](https://bamwor.com/en/countries/pakistan/cities/machlu) | UGC, snippet | About 2.5 km south of the DOAM khanqah point |
 | Khanqah point 35.266333, 76.389550 | [DOAM site 8198](https://doam.gov.pk/public/sites/8198) | OFF | DOAM coordinates in this batch cluster with sites in Talis and Dumsum, so they should not be used for mapping |
@@ -42,7 +42,7 @@ Ghanche has three Gilgit-Baltistan Assembly seats (GBA-22, GBA-23 and GBA-24), b
 
 Every datable public record of Machulu before the 20th century comes from British survey literature. Thomson forded the Shyok in November 1847 and named the river after the village. The 1890 Gazetteer's population table for the Khapalu *ilaqa* lists "Malhilu" (OCR for Machilu/Machalu) with Tallis at **250 houses**. The ilaqa total was about 2,300 houses, and the compiler admitted his estimates were "somewhat too small" ([Gazetteer, pp. 487–488](https://archive.org/stream/dli.ministry.08174/GR168_djvu.txt), ACAD). The 250 houses in the table and the "over two hundred" in the village entry are compatible estimates, not the same figure. G. T. Vigne travelled through the area in 1835–38 but does not name Machulu ([Vigne vol. 2](https://archive.org/details/travelsinkashmir02vign), ACAD).
 
-The Gazetteer repeatedly pairs Machulu with **Tallis/Thalis**. A Simple Wikipedia snippet names Thalis as the first Yabgo capital before Khaplu ([Simple Wikipedia](https://simple.wikipedia.org/wiki/Yabgo_dynasty), UGC, unverified). If that is right, Machulu sat beside the dynasty's earliest seat, which is worth checking in Dani or Hasnu. **No founding legend, noble family, fort (khar) or battle at Machulu was found in any online source.**
+The Gazetteer repeatedly pairs Machulu with **Tallis/Thalis**. A Simple Wikipedia sentence (since removed) named Thalis as the first Yabgo capital before Khaplu ([Simple Wikipedia](https://simple.wikipedia.org/wiki/Yabgo_dynasty), UGC). The claim traces to Encyclopaedia Indica citing Afridi without a page, and a rival tradition names Haldi (see revision 2). If it were right, Machulu sat beside the dynasty's earliest seat, which is worth checking in Dani or Hasnu. **No founding legend, noble family, fort (khar) or battle at Machulu was found in any online source.**
 
 ### Regional timeline (context only, not Machulu-specific)
 
@@ -81,13 +81,13 @@ A 2017 FFB report describes the eight-village Hushe valley as **100% Noorbakhshi
 
 No source documents Machulu-specific festivals, crafts, cuisine or music. The regional context is sourced. Machulu would speak the central (Khaplu) Balti dialect, which is an inference from dialect geography ([Wikipedia: Balti](https://en.wikipedia.org/wiki/Balti_language)). The Yige script revival included a three-month University of Baltistan course in 2020 ([Express Tribune](https://tribune.com.pk/story/2466158/speaking-for-balti), MEDIA, snippet). Mayfung, the fire festival held on 21 December, is celebrated in Ghanche ([Dawn](https://www.dawn.com/news/1962560); [Arab News](https://www.arabnews.pk/node/1992151/pakistan), MEDIA).
 
-Visit In Pakistan names three private parks in the village: Go Xoq Bagh, Stanjung Rat and CharaqChaq Pa (TOUR). A Hamariweb article titled "Machulo Baltistan (An introduction of Balti culture)" exists but could not be opened ([hamariweb](https://hamariweb.com/articles/35379)).
+Visit In Pakistan names three private parks in the village: Go Xoq Bagh, Stanjung Rat and CharaqChaq Pa (TOUR). A Hamariweb article, "Machulo Baltistan (An introduction of Balti culture)" by Kamal Anjum (15 July 2013), is recoverable from the Wayback Machine; its Chaqchan "1840 / Daulat Ali Khan" line and its Nanga Parbat view are errors ([Wayback](http://web.archive.org/web/20181226162123/http://hamariweb.com:80/articles/35379)).
 
 ## Apricots, porters and a Basque partnership: population, economy, education and services
 
 ### Population
 
-There is **no official census figure for Machulu**. The informal figures are:
+There is **no recent official census figure for Machulu**. The only published counts are 1,119 (c. 1951) and 1,255 (c. 1961), census figures quoted by Afridi (1988) via Schuh ([Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html)). The informal figures are:
 
 | Figure | Source | Rating |
 |---|---|---|
@@ -154,14 +154,14 @@ One account conflicts with all the others. A 2017 Herald travelogue describes Ma
 
 | Person | Claim | Source | Rating / flag |
 |---|---|---|---|
-| Mohammad Khan and Mohammad Hussain | Of Machulu; with Nisar Hussain (Sadpara), "first Balti climbers" to summit K2 (2004) | [Dawn 2006](https://www.dawn.com/news/222837) | MEDIA; the "first" claim is not independently verified, so attribute it to Dawn |
+| Mohammad Khan and Mohammad Hussain | Of Machulu; with Nisar Hussain (Sadpara), "first Balti climbers" to summit K2 (2004) | [Dawn 2006](https://www.dawn.com/news/222837) | MEDIA; Dawn's 2014 list has Mohammad Hussain (27 July 2004) and a Mohammad Ali (28 July 2004), not a Mohammad Khan; a 2021 blog names "Muhammad and Hussain (Little Hussain) both from Machulo" as 2004 K2 summiters, so "Khan" is probably Muhammad Ali (see revision 11) |
 | Ibrahim Rustam | Machulu-born; summited G-II twice and Muztagh Ata; member of a 1995 Everest expedition; climbing-school founder | [Dawn 2006](https://www.dawn.com/news/222837); [FFB 2017](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf) | MEDIA / NGO |
 | Muhammad Hussain ("Little Hussain") | Of Machulu; carried out 6 high-altitude rescues; took part in the 2021 Broad Peak rescue of Anastasia Runova | [Himalayan Journal 78 (2023), Bernadette McDonald](https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/) | MEDIA/journal. Possibly the same person as Dawn's Mohammad Hussain; **unconfirmed** |
 | Muhammad Ali Machulu | About 30 years as a high-altitude worker; 5 summits of G-II | [Himalayan Journal 78](https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/) | MEDIA/journal |
-| Shamsher / Shamshair Ali | Climbing-school coordinator (2006); co-founder of machulo.com.pk | [Dawn 2006](https://www.dawn.com/news/222837); [machulo.com.pk](https://machulo.com.pk/destinations/machulo-la-trek/) | Probably one person; **unconfirmed** |
+| Shamsher / Shamshair Ali | Climbing-school coordinator (2006); co-founder of machulo.com.pk | [Dawn 2006](https://www.dawn.com/news/222837); [machulo.com.pk](https://machulo.com.pk/destinations/machulo-la-trek/) | Now likely one person: an FFB coordinator living in Machulo (2010) (see revision 15) |
 | Ali Musa (late) | Scholar; founded Primary School Machulu Marain in the 1950s | [Pamir Times 2016](https://pamirtimes.net/2016/11/06/the-tale-of-ruined-school-building-in-machulu-village-of-mashabrum/) | MEDIA (op-ed) |
 | Shaikh Abdul Kareem Imami Machulu; Syed Muhammad Shah Machulu | Noorbakhshi scholars, undated | [noorbakhshia.com](https://www.noorbakhshia.com/en/?p=1308) | UGC |
-| Syed Munir Hussain; Syed Muhammad ("Mir Wa'ez Machulo") | Current and former khanqah leaders | [Visit In Pakistan](https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/) | TOUR, unverified |
+| Syed Munir Hussain; Syed Muhammad ("Mir Wa'ez Machulo") | Current and former khanqah leaders | [Visit In Pakistan](https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/); [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796) | Confirmed by the Noorbakhshi seminary list (2018) (see revision 6) |
 | Fida Ali | First greenhouse in the valley | [FFB 2015](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/success-stories-5b0254570d87a.pdf) | NGO |
 | Muhammad Hassan Balma | Former UC president of Machlo; former PTI president | [Pamir Times Urdu 2019](https://urdu.pamirtimes.net/2019/03/15/ghanche-aiou-examination-center-demanded/) | MEDIA |
 | Enayatullah Machlovi (b. 1958) | School opening, July 2017 | Family-provided | No public trace; awaiting the school's name |
@@ -170,7 +170,7 @@ No GB Assembly member could be confirmed as being from Machulu.
 
 ### News, academic work and media
 
-Dedicated news coverage is sparse:
+Dedicated news coverage is limited but real: Pamir Times Urdu has about a dozen dated items (2017–2023), and NPR (2023) and Dawn (2017, 2025) have covered the valley. Examples:
 
 - Dawn, 2006: the climbing school ([Dawn](https://www.dawn.com/news/222837)).
 - Pamir Times, 2009: a photo post ([Pamir Times](https://pamirtimes.net/2009/07/08/beautiful-baltistan/)).
@@ -230,9 +230,9 @@ The online record cannot answer the following. If you hold print records, docume
 
 All photographs on machulu.com were taken in Machulu by [Husam Machlovi](https://husammachlovi.com/) in July 2017. They show Khanqah-e-Mualla, the terraced fields and orchards, houses, lanes and the river valley, and Enayatullah Machlovi at the grand opening of his school in Machulu. They are a primary visual record of the village as it was that summer. See them all on the [photos page](/photos/).
 
-## Corrections from later research
+## Revision history
 
-A second round of research in December 2026 found records under the colonial spelling "Machilu" and corrected several points above. Where this table and the sections above differ, this table is right, and the site's pages already use the corrected version.
+A second round of research in December 2026 found records under the colonial spelling "Machilu" and changed the points below. Each change has been made in the text above and on the site's pages; the table records what changed and why.
 
 | # | Earlier research said | Corrected to | Basis |
 |---|---|---|---|
@@ -246,7 +246,7 @@ A second round of research in December 2026 found records under the colonial spe
 | 8 | Muhallah list has no second source | Bongri, Teshiri, Marin and Mallon are now confirmed in Urdu | [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796) |
 | 9 | "No official census figure" | Still none current, but c. 1951 = 1,119 and c. 1961 = 1,255 (Afridi via Schuh) | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html) |
 | 10 | "No source documents Machulu's power supply, water scheme" | Balegon power house (2018) or Marzigon station (2024); no piped household water | [Pamir Times Urdu](https://urdu.pamirtimes.net/2018/07/22/asd-855/); [Lurralde](https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf) |
-| 11 | Mohammad Khan and Mohammad Hussain both summited K2 in 2004 (Dawn 2006) | Dawn 2014 lists only Mohammad Hussain (27 July 2004); Khan's summit is contested | [Dawn 2014](https://www.dawn.com/news/1121781) |
+| 11 | Mohammad Khan and Mohammad Hussain both summited K2 in 2004 (Dawn 2006) | Dawn 2014 lists Mohammad Hussain (27 July 2004) and Mohammad Ali (28 July 2004), not a Mohammad Khan; a 2021 blog names Muhammad and Little Hussain of Machulo as the 2004 summiters. "Khan" is probably Muhammad Ali | [Dawn 2014](https://www.dawn.com/news/1121781); [Everest Mountain 2021](https://everestmountain.co.uk/muhammad-machulo-gasherbrum-2-summit) |
 | 12 | UNDP 2022 event: call it a "flood event" | Also: row 59 of 64, and explicitly **not** in a GLOF-II valley | [UNDP](https://www.adaptation-undp.org/sites/default/files/resources/glof-ii-flood_report.pdf) |
 | 13 | The Machulo Nallah "joins the lower Hushe River" | It probably joins at or below the Hushe–Saltoro confluence (inference from Lurralde's basin accounting) | [Lurralde p. 104](https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf) |
 | 14 | Hamariweb article could not be opened | Recovered: Kamal Anjum, 15 Jul 2013; its Chaqchan "1840 / Daulat Ali Khan" line and its Nanga Parbat view are errors | [Wayback](http://web.archive.org/web/20181226162123/http://hamariweb.com:80/articles/35379) |
