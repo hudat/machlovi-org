@@ -226,6 +226,10 @@ The online record cannot answer the following. If you hold print records, docume
 - Urdu GB outlets (Daily K2, Bad-e-Shimal).
 
 
+## Photographs
+
+All photographs on machulu.com were taken in Machulu by [Husam Machlovi](https://husammachlovi.com/) in July 2017. They show Khanqah-e-Mualla, the terraced fields and orchards, houses, lanes and the river valley, and Enayatullah Machlovi at the grand opening of his school in Machulu. They are a primary visual record of the village as it was that summer. See them all on the [photos page](/photos/).
+
 ## Corrections from later research
 
 A second round of research in December 2026 found records under the colonial spelling "Machilu" and corrected several points above. Where this table and the sections above differ, this table is right, and the site's pages already use the corrected version.

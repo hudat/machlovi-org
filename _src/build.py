@@ -88,6 +88,7 @@ S = {
  "mayfung_dawn": ("Dawn: Mayfung festival in Baltistan", "https://www.dawn.com/news/1962560"),
  "balti": ("Wikipedia: Balti language", "https://en.wikipedia.org/wiki/Balti_language"),
  "prince": ("The Prince Organization (2018), villages of Ghanche (blog)", "https://www.theprinceorganization.com/2018/09/ghanche-kharmang-village-mehdiabad.html"),
+ "photos": ("Husam Machlovi, photographs of Machulu, July 2017", "https://husammachlovi.com/"),
  "family": ("Machlovi family (family-provided information)", "https://machlovi.com/"),
 }
 
@@ -100,7 +101,7 @@ def pic(name, alt, w=1200, h=800, cls="", lazy=True, pos=""):
     st = f' style="object-position:{pos}"' if pos else ""
     load = 'loading="lazy" ' if lazy else 'fetchpriority="high" '
     return (f'<img class="{cls}" src="/photos/{name}-700.webp" srcset="/photos/{name}-700.webp 700w, /photos/{name}-1200.webp 1200w" '
-            f'sizes="(max-width: 760px) 100vw, 760px" alt="{html.escape(alt)}" width="{w}" height="{h}" {load}decoding="async"{st} />')
+            f'sizes="(max-width: 760px) 100vw, 760px" alt="{html.escape(alt + '. Photo by Husam Machlovi')}" width="{w}" height="{h}" {load}decoding="async"{st} />')
 
 PAGES = []
 def page(path, title, desc, h1, lede, body, hero=None, schema=None, og=None, kind="WebPage"):
@@ -145,7 +146,7 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 
 <section>
 <h2>Why this site exists</h2>
-<p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the <a href="https://machlovi.com/">Machlovi family</a>, whose name means “from Machulu” [[family]]. <a href="/about/">More about this site</a>.</p>
+<p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the <a href="https://machlovi.com/">Machlovi family</a>, whose name means “from Machulu” [[family]]. Its photographs were taken in Machulu by <a href="https://husammachlovi.com/">Husam Machlovi</a> in July 2017 [[photos]]. <a href="/about/">More about this site</a>.</p>
 </section>
 """,
  hero=("village-among-poplars", "Houses among poplars and orchards in Machulu, beneath the Karakoram"),
@@ -251,6 +252,7 @@ page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | ma
   <figure><a href="/photos/">""" + pic("wooden-gallery", "A carved wooden gallery laid with prayer rugs, open to the valley, Machulu") + """</a><figcaption>A carved wooden gallery with prayer rugs</figcaption></figure>
   <figure><a href="/photos/">""" + pic("hillside-mosque", "A small whitewashed mosque on the hillside, Machulu") + """</a><figcaption>A small mosque on the hillside</figcaption></figure>
 </div>
+<p class="muted">Photos by <a href="https://husammachlovi.com/">Husam Machlovi</a>, July 2017 [[photos]].</p>
 </section>
 """,
  hero=("mosque-beneath-peaks", "Khanqah-e-Mualla in Machulu beneath the Karakoram peaks"), kind="Article",
@@ -396,21 +398,27 @@ PHOTOS = [
  ("enayatullah-machlovi-machulu","Enayatullah Machlovi","Enayatullah Machlovi on a hillside above the river valley in Machulu, 2017",1200,800,"",""),
  ("husam-machlovi-machulu","Husam Machlovi","Husam Machlovi on a ridge above the river valley in Machulu, 2017",1200,800,"",""),
 ]
+HUSAM = '<a href="https://husammachlovi.com/">Husam Machlovi</a>'
 figs = []
 for n, cap, alt, w, h, cls, anchor in PHOTOS:
     idattr = f' id="{anchor}"' if anchor else ""
     c = f' class="{cls}"' if cls else ""
-    figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-1200.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap)}</figcaption></figure>')
+    figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-1200.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap).replace("Husam Machlovi", HUSAM)}</figcaption></figure>')
 page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.com",
  "Photographs of Machulu village in Ghanche, Gilgit-Baltistan, taken by Husam Machlovi in July 2017: Khanqah-e-Mualla, terraced fields, houses, lanes, valleys and family.",
  "Photos",
- "Machulu in July 2017, photographed by Husam Machlovi.",
- '<section><div class="gallery">' + "\n".join(figs) + '''</div><p class="muted">Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machulu.com”.</p></section>
+ 'Machulu in July 2017, photographed by <a href="https://husammachlovi.com/">Husam Machlovi</a>.',
+ '<section><div class="gallery">' + "\n".join(figs) + '''</div><p class="muted">All photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in Machulu in July 2017 [[photos]]. Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machulu.com”.</p></section>
 <section><h2>More images elsewhere</h2><ul>
 <li>Freely licensed photos of Machulu on Wikimedia Commons [[commons_cat]].</li>
 <li>“Shyok Valley from Machilu”, an illustration in Captain Adair’s <em>A Summer in High Asia</em> (1899), out of copyright [[adair]].</li>
 </ul><p class="muted">Have older photos of Machulu? <a href="/about/">Please share them</a>.</p></section>''',
- hero=None, kind="CollectionPage")
+ hero=None, kind="CollectionPage",
+ schema=[{"@type": "Person", "@id": "https://machlovi.com/#husam", "name": "Husam Machlovi", "url": "https://husammachlovi.com/", "sameAs": ["https://husammachlovi.com/"]}] +
+        [{"@type": "ImageObject", "contentUrl": SITE + f"/photos/{n}-1200.webp", "name": cap, "description": alt,
+          "creator": {"@id": "https://machlovi.com/#husam"}, "copyrightHolder": {"@id": "https://machlovi.com/#husam"},
+          "creditText": "Husam Machlovi", "copyrightNotice": "© Husam Machlovi", "dateCreated": "2017-07",
+          "contentLocation": {"@id": SITE + "/#machulu"}} for n, cap, alt, *_ in PHOTOS])
 
 # ---- about
 page("/about/", "About machulu.com | Machulu’s community and heritage site",
