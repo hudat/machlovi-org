@@ -1,8 +1,11 @@
 {
-  "name": "machlovi-org",
+  "name": "machulu",
   "main": "_worker/index.js",
   "compatibility_date": "2026-12-01",
+  "workers_dev": false,
   "routes": [
+    { "pattern": "machulu.com", "custom_domain": true },
+    { "pattern": "www.machulu.com", "custom_domain": true },
     { "pattern": "machlovi.org", "custom_domain": true },
     { "pattern": "www.machlovi.org", "custom_domain": true }
   ],

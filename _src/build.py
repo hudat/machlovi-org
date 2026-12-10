@@ -1,4 +1,4 @@
-"""Build machlovi.org: static pages with numbered, linked citations.
+"""Build machulu.com: static pages with numbered, linked citations.
 
 Run:  python3 _src/build.py      (from the repo root)
 Deploy: npx wrangler deploy (Cloudflare Workers static assets; .assetsignore keeps _src out).
@@ -6,7 +6,7 @@ Deploy: npx wrangler deploy (Cloudflare Workers static assets; .assetsignore kee
 import html, json, os, re
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-SITE = "https://machlovi.org"
+SITE = "https://machulu.com"
 UPDATED = "2026-12-10"
 
 # ---------------------------------------------------------------- sources
@@ -68,7 +68,7 @@ def page(path, title, desc, h1, lede, body, hero=None, schema=None, og=None, kin
     PAGES.append(dict(path=path, title=title, desc=desc, h1=h1, lede=lede, body=body, hero=hero, schema=schema or [], og=og, kind=kind))
 
 # ---- home
-page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machlovi.org",
+page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
  "Machulu (Machulo, Machlu) is a Balti village near Khaplu in Ghanche District, Gilgit-Baltistan, Pakistan. Its history, Khanqah-e-Mualla, climbers, photos and sources, compiled with citations.",
  "Machulu",
  "A Balti village of terraced fields and apricot orchards in the lower Hushe valley, Ghanche District, Gilgit-Baltistan, Pakistan. Also written Machulo, Machlu and مچلو.",
@@ -111,7 +111,7 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machlovi.org",
  kind="WebPage")
 
 # ---- history
-page("/history/", "History of Machulu, Ghanche: from 1847 to today | machlovi.org",
+page("/history/", "History of Machulu, Ghanche: from 1847 to today | machulu.com",
  "Dated history of Machulu village in Ghanche, Gilgit-Baltistan: Thomson’s 1847 Machulu river, the 1890 Gazetteer entry, the kingdom of Khaplu, Dogra rule, 1947 and the modern district, with sources and conflicting dates flagged.",
  "History",
  "What the written record says about Machulu, and the history of the Khaplu region around it. Where sources disagree, both versions are given.",
@@ -162,7 +162,7 @@ page("/history/", "History of Machulu, Ghanche: from 1847 to today | machlovi.or
  hero=("river-valley", "The wide river valley below Machulu"), kind="Article")
 
 # ---- khanqah
-page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | machlovi.org",
+page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | machulu.com",
  "Khanqah-e-Mualla (Khanqah-e-Moallah Machulo) is a 19th-century khanqah of stone and timber at the centre of Machulu, Ghanche, Gilgit-Baltistan, listed by Pakistan’s Department of Archaeology. Record, photos and open questions.",
  "Khanqah-e-Mualla",
  "The khanqah at the heart of Machulu, also written Khanqah-e-Moallah. It is the village’s only listed historic monument.",
@@ -204,7 +204,7 @@ page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | ma
           "image": SITE + "/photos/mosque-beneath-peaks.jpg"}])
 
 # ---- mountaineering
-page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing school | machlovi.org",
+page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing school | machulu.com",
  "Machulu, in Ghanche, Gilgit-Baltistan, has a strong mountaineering tradition: climbers reported among the first Balti K2 summiters in 2004, high-altitude rescuers, and a climbing school started in 1997.",
  "Climbers of Machulu",
  "Machulu’s best-documented modern story is in the mountains: high-altitude climbers, rescuers and a village climbing school.",
@@ -224,7 +224,7 @@ page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing schoo
  hero=("valley-view", "Looking down the long mountain valley from Machulu"), kind="Article")
 
 # ---- visit
-page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machlovi.org",
+page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu.com",
  "How to reach Machulu from Skardu and Khaplu, and the Machulo La trek to a view of K2, Broad Peak, the Gasherbrums and Masherbrum, with altitudes as given by different sources.",
  "Visiting Machulu",
  "Machulu is reached by road from Khaplu, and it is the starting point of the Machulo La trek, sold as the easiest way to see K2.",
@@ -287,18 +287,18 @@ for n, cap, alt, w, h, cls, anchor in PHOTOS:
     idattr = f' id="{anchor}"' if anchor else ""
     c = f' class="{cls}"' if cls else ""
     figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-1200.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap)}</figcaption></figure>')
-page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machlovi.org",
+page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.com",
  "Photographs of Machulu village in Ghanche, Gilgit-Baltistan, taken by Husam Machlovi in July 2017: Khanqah-e-Mualla, terraced fields, houses, lanes, valleys and family.",
  "Photos",
  "Machulu in July 2017, photographed by Husam Machlovi.",
- '<section><div class="gallery">' + "\n".join(figs) + '</div><p class="muted">Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machlovi.org”.</p></section>',
+ '<section><div class="gallery">' + "\n".join(figs) + '</div><p class="muted">Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machulu.com”.</p></section>',
  hero=None, kind="CollectionPage")
 
 # ---- about
-page("/about/", "About machlovi.org | Machulu’s community and heritage site",
- "machlovi.org is a community and heritage site about Machulu village, kept by the Machlovi family. How facts are sourced, and how to contribute history, photos or corrections.",
+page("/about/", "About machulu.com | Machulu’s community and heritage site",
+ "machulu.com is a community and heritage site about Machulu village, kept by the Machlovi family. How facts are sourced, and how to contribute history, photos or corrections.",
  "About this site",
- "machlovi.org gathers what is known about Machulu, with a source for every fact, and invites the village’s people to add what only they know.",
+ "machulu.com gathers what is known about Machulu, with a source for every fact, and invites the village’s people to add what only they know.",
  """
 <section>
 <h2>Who keeps it</h2>
@@ -340,7 +340,7 @@ def render(p):
 
     nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == p["path"] else ""}>{t}</a>' for h, t in NAV)
 
-    graph = [{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "machlovi.org", "inLanguage": "en",
+    graph = [{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "machulu.com", "inLanguage": "en",
               "publisher": {"@id": "https://machlovi.com/#website"}},
              {"@type": p["kind"] if p["kind"] != "Article" else "WebPage", "@id": url + "#webpage", "url": url, "name": p["title"],
               "description": p["desc"], "isPartOf": {"@id": SITE + "/#website"}, "about": {"@id": SITE + "/#machulu"},
@@ -376,7 +376,7 @@ def render(p):
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <meta property="og:type" content="{"article" if p["kind"] == "Article" else "website"}" />
-  <meta property="og:site_name" content="machlovi.org" />
+  <meta property="og:site_name" content="machulu.com" />
   <meta property="og:url" content="{url}" />
   <meta property="og:title" content="{html.escape(p["title"])}" />
   <meta property="og:description" content="{html.escape(p["desc"])}" />
@@ -392,7 +392,7 @@ def render(p):
   <a class="skip" href="#content">Skip to content</a>
   <header class="site">
     <div class="bar">
-      <a class="brand" href="/">machlovi<span>.org</span></a>
+      <a class="brand" href="/">machulu<span>.com</span></a>
       <button id="theme-toggle" type="button" aria-label="Switch to dark theme">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -411,7 +411,7 @@ def render(p):
     {refs_html}
   </main>
   <footer class="site">
-    <div>machlovi.org: Machulu’s community and heritage site, kept by the Machlovi family. Updated {UPDATED}.</div>
+    <div>machulu.com: Machulu’s community and heritage site, kept by the Machlovi family. Updated {UPDATED}.</div>
     <div><a href="https://machlovi.com/">machlovi.com</a> &middot; the story of the Machlovi name</div>
   </footer>
 {lb}

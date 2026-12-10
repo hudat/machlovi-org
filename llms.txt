@@ -1,4 +1,4 @@
-# machlovi.org
+# machulu.com
 
 > Community and heritage site about Machulu (also Machulo, Machlu, Machalu, مچلو), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Every fact on the site links to its source; contradictions between sources are stated. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/).
 
@@ -13,10 +13,10 @@
 
 ## Pages
 
-- [Machulu](https://machlovi.org/): overview and key facts
-- [History](https://machlovi.org/history/): Machulu in the written record and the Khaplu region, with conflicting dates shown
-- [Khanqah-e-Mualla](https://machlovi.org/khanqah-e-mualla/): the official record and unconfirmed claims
-- [Climbers](https://machlovi.org/mountaineering/): K2 summiters, rescuers, the climbing school
-- [Visiting](https://machlovi.org/visit/): getting there and the Machulo La trek
-- [Photos](https://machlovi.org/photos/): Machulu in July 2017, by Husam Machlovi
-- [Sources](https://machlovi.org/sources/): full source catalog with reliability ratings and known errors
+- [Machulu](https://machulu.com/): overview and key facts
+- [History](https://machulu.com/history/): Machulu in the written record and the Khaplu region, with conflicting dates shown
+- [Khanqah-e-Mualla](https://machulu.com/khanqah-e-mualla/): the official record and unconfirmed claims
+- [Climbers](https://machulu.com/mountaineering/): K2 summiters, rescuers, the climbing school
+- [Visiting](https://machulu.com/visit/): getting there and the Machulo La trek
+- [Photos](https://machulu.com/photos/): Machulu in July 2017, by Husam Machlovi
+- [Sources](https://machulu.com/sources/): full source catalog with reliability ratings and known errors
