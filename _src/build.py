@@ -117,13 +117,50 @@ S = {
  "yt_khanqah": ("YouTube, November 2024: “مچلو خانقاہ تکمیل کے اخری مراحل میں” (Machulo khanqah in its final stages)", "https://www.youtube.com/watch?v=o3MsYznkOeA"),
  "sagaster": ("Ulrike Sagaster, Die Baltis (1989) (in German; seen as a search snippet)", "https://archive.org/details/diebaltiseinberg0000saga"),
  "spectrum": ("Spectrum Guide to Pakistan (1989) (seen as a search snippet)", "https://archive.org/details/spectrumguidetop0000unse"),
+ "osm_places": ("OpenStreetMap: positions of Skardu, Khaplu, Saling, Hushe, Masherbrum and K2", "https://www.openstreetmap.org/"),
  "gbglance": ("Gilgit-Baltistan Planning & Development Department, GB at a Glance 2025", "https://www.pnd.gog.pk/storage/downloads/AiRIlDEcscWPC1s58oXIgpjlVAS7jd-metaR0IgQVQgR2xhbmNlIDIwMjUuMS5wZGY=-.pdf"),
 }
 
 # ---------------------------------------------------------------- pages
-NAV = [("/", "Machulu"), ("/history/", "History"), ("/khanqah-e-mualla/", "Khanqah-e-Mualla"),
-       ("/mountaineering/", "Climbers"), ("/visit/", "Visiting"), ("/today/", "Today"), ("/photos/", "Photos"),
-       ("/faq/", "FAQ"), ("/sources/", "Sources"), ("/about/", "About")]
+NAV = [("/history/", "History"), ("/khanqah-e-mualla/", "Khanqah"), ("/mountaineering/", "Climbers"),
+       ("/today/", "Today"), ("/visit/", "Visit"), ("/photos/", "Photos")]
+FOOTNAV = [("/faq/", "Questions"), ("/sources/", "Sources"), ("/about/", "About this site")]
+
+# ---- locator map (schematic; positions from OpenStreetMap)
+MAP_PTS = {  # name: (lat, lon, label anchor, dx, dy, class)
+ "Khaplu": (35.1635, 76.3442, "end", -10, 16, "town"),
+ "Saling": (35.1885, 76.3710, "start", 10, 10, "minor"),
+ "Machulu": (35.2421, 76.3983, "start", 12, 6, "here"),
+ "Machulo La": (35.2712, 76.3440, "end", -10, -6, "pass"),
+ "Hushe": (35.4502, 76.3581, "start", 10, 4, "minor"),
+ "Masherbrum": (35.6434, 76.3081, "end", -12, 4, "peak"),
+ "K2": (35.8817, 76.5135, "start", 12, 4, "peak"),
+}
+SKARDU = (35.2871, 75.6553)  # off the left edge; drawn as an arrow
+def _xy(lat, lon, k=640):
+    return round(30 + (lon - 75.95) * 0.814 * k, 1), round(24 + (35.93 - lat) * k, 1)
+def locator_map():
+    P = {n: _xy(la, lo) for n, (la, lo, *_) in MAP_PTS.items()}
+    line = lambda a, b, c: f'<line x1="{P[a][0]}" y1="{P[a][1]}" x2="{P[b][0]}" y2="{P[b][1]}" class="{c}"/>'
+    out = ['<svg class="locmap" viewBox="0 0 420 560" role="img" aria-labelledby="map-t map-d">',
+           '<title id="map-t">Where Machulu is</title>',
+           '<desc id="map-d">Schematic map: the road runs east from Skardu to Khaplu, crosses the Shyok at Saling and climbs north to Machulu and on to Hushe. A trek leads west from Machulu to the Machulo La pass, which looks north to K2. Masherbrum stands at the head of the Hushe valley.</desc>',
+           f'<line x1="22" y1="{_xy(*SKARDU)[1]}" x2="{P["Khaplu"][0]}" y2="{P["Khaplu"][1]}" class="road"/>',
+           f'<path d="M8,{_xy(*SKARDU)[1]} l12,-7 v14 Z" class="m-town"/><text x="12" y="{_xy(*SKARDU)[1]-14}" class="t-minor">Skardu, about 4 h by road</text>',
+           line("Khaplu", "Saling", "road"), line("Saling", "Machulu", "road"),
+           line("Machulu", "Hushe", "road"), line("Machulu", "Machulo La", "trek"), line("Machulo La", "K2", "sight")]
+    for n, (la, lo, anc, dx, dy, c) in MAP_PTS.items():
+        x, y = P[n]
+        mark = (f'<path d="M{x-7},{y+6} L{x},{y-7} L{x+7},{y+6} Z" class="m-{c}"/>' if c == "peak"
+                else f'<circle cx="{x}" cy="{y}" r="{8 if c == "here" else 5 if c == "town" else 4}" class="m-{c}"/>')
+        out.append(mark + f'<text x="{x+dx}" y="{y+dy}" text-anchor="{anc}" class="t-{c}">{n}</text>')
+    sx, sy = 30, 540; px = round(20 / 111 * 640, 1)
+    out.append(f'<line x1="{sx}" y1="{sy}" x2="{sx+px}" y2="{sy}" class="scale"/><text x="{sx}" y="{sy-8}" class="t-minor">20 km</text>')
+    out.append('<text x="395" y="44" text-anchor="middle" class="t-minor">N</text><path d="M395,18 L389,32 L401,32 Z" class="m-peak"/>')
+    mx, my = (P["Machulo La"][0] + P["K2"][0]) / 2, (P["Machulo La"][1] + P["K2"][1]) / 2
+    out.append(f'<text x="{mx+8}" y="{my}" class="t-note">view of K2</text>')
+    out.append('</svg>')
+    return "".join(out)
 
 def pic(name, alt, w=1200, h=800, cls="", lazy=True, pos=""):
     st = f' style="object-position:{pos}"' if pos else ""
@@ -150,6 +187,11 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
   <div><dt>Language</dt><dd>Balti [[ffb2017]]</dd></div>
   <div><dt>Landmark</dt><dd><a href="/khanqah-e-mualla/">Khanqah-e-Mualla</a>, 19th century [[doam]]</dd></div>
 </dl>
+
+<section class="where">
+<h2>Where it is</h2>
+<figure class="map">""" + locator_map() + """<figcaption>The road from Skardu reaches Machulu by way of Khaplu and the Saling bridge; a two- to four-day trek climbs to Machulo La for the view of K2. Schematic: positions from OpenStreetMap, routes drawn straight [[osm_places]] [[osm_village]] [[osm_pass]].</figcaption></figure>
+</section>
 
 <section>
 <h2>The village</h2>
@@ -315,11 +357,39 @@ page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing schoo
 
 <section>
 <h2>K2 and the high peaks</h2>
-<p>In 2006 Dawn reported that Mohammad Khan and Mohammad Hussain of Machulu, with Nisar Hussain of Sadpara, were the first Balti climbers to reach the summit of K2, in 2004. By then, Dawn added, ten of the village climbing school’s fifty or so graduates had climbed 8,000&nbsp;m peaks [[dawn2006]].</p>
-<p><b>Muhammad Hussain, “Little Hussain”.</b> His summit is well attested. Dawn’s 2014 list of Pakistani K2 summiters gives “Nisar Hussain and Mohammad Hussain (Chinese Expedition, July 27, 2004)” [[dawn2014]] [[aaj2005]], and in his own account in 2019 he describes leaving the top camp at 11&nbsp;pm and reaching the summit at 7:30&nbsp;am with the China–Tibet anniversary expedition [[pt_hussain2019]]. He says he began as an assistant cook in 1992 and trained at the village’s Green Mountain School; he climbed Masherbrum in 1998 with “Ibrahim and Rustam” of Machulu, Broad Peak in 2002, and Gasherbrum II in 2004. He was on the 2007 Broad Peak rescue team, on K2 with a Serbian team during the 2008 disaster, recovered a body from K2 in 2014 and fixed ropes for the 2018 K2 ski descent [[pt_hussain2019]]. The <em>Himalayan Journal</em> credits him with six high-altitude rescues, including on Broad Peak in 2021, and seven body recoveries; it dates his start to 1998, carrying loads for a Korean women’s team on Gasherbrum II [[hj78]].</p>
-<p><b>The second summiter.</b> Dawn’s 2006 report calls him Mohammad Khan; its 2014 list has no Mohammad Khan, but gives “Mohammad Ali and Shaheen Baig (K2 International Expedition, July 28, 2004)” [[dawn2006]] [[dawn2014]]. A 2021 climbing blog says “Muhammad and Hussain (Little Hussain) both from Machulo village” reached the summit in 2004, and credits this Muhammad with Gasherbrum II summits in 1998, 1999, 2007, 2013 and 2021, the recovery of the Austrian climber Markus Kronthaler’s body from Broad Peak in 2007, and two winter attempts on Nanga Parbat with Ali Sadpara [[everest2021]]. The <em>Himalayan Journal</em>’s Muhammad Ali Machulu also has five Gasherbrum II summits [[hj78]], and the Italian climber Simone Moro names a “Muhammad Khan, di Machulu” on a winter Nanga Parbat team [[moro]]. The evidence points to one man known by both names, but no source says so outright.</p>
-<p>Ibrahim Rustam, born in Machulu, joined a Pakistani expedition to Everest in 1995 and saw a climbing school in Kathmandu that inspired the one at home [[ffb2017]]. By 2006 he had summited Gasherbrum II twice and Muztagh Ata [[dawn2006]].</p>
-<p>Muhammad Ali Machulu, who has some thirty years of high-altitude work and is described by the <em>Journal</em> as a school planner, argues that most of the money from Karakoram expeditions goes to Nepali guides and outfitters rather than to the Balti climbers who carry the loads [[hj78]].</p>
+<p>In 2006 Dawn reported that two men of Machulu, with Nisar Hussain of Sadpara, were the first Balti climbers to reach the summit of K2, in 2004. By then, Dawn added, ten of the village climbing school’s fifty or so graduates had climbed 8,000&nbsp;m peaks [[dawn2006]].</p>
+<div class="people">
+<article class="person">
+  <h3>Muhammad Hussain</h3>
+  <p class="aka">“Little Hussain” · high-altitude climber and rescuer</p>
+  <dl class="stats">
+    <div><dt>K2</dt><dd>27 July 2004</dd></div>
+    <div><dt>Other summits</dt><dd>Masherbrum 1998, Broad Peak 2002, Gasherbrum II 2004</dd></div>
+    <div><dt>Rescues</dt><dd>Six, and seven body recoveries</dd></div>
+  </dl>
+  <p>His K2 summit is well attested: Dawn’s 2014 list of Pakistani summiters gives “Nisar Hussain and Mohammad Hussain (Chinese Expedition, July 27, 2004)” [[dawn2014]] [[aaj2005]]. In his own account in 2019 he describes leaving the top camp at 11&nbsp;pm and reaching the summit at 7:30&nbsp;am with the China–Tibet anniversary expedition. He began as an assistant cook in 1992, trained at the village’s Green Mountain School and climbed Masherbrum with “Ibrahim and Rustam” of Machulu. He was on the 2007 Broad Peak rescue team, on K2 with a Serbian team during the 2008 disaster, recovered a body from K2 in 2014 and fixed ropes for the 2018 K2 ski descent [[pt_hussain2019]]. The <em>Himalayan Journal</em> counts six high-altitude rescues, including on Broad Peak in 2021, and seven body recoveries, and dates his start to 1998 with a Korean women’s team on Gasherbrum II [[hj78]].</p>
+</article>
+<article class="person">
+  <h3>Muhammad Ali Machulu</h3>
+  <p class="aka">Also reported as Mohammad Khan · high-altitude climber</p>
+  <dl class="stats">
+    <div><dt>K2</dt><dd>2004, probably 28 July</dd></div>
+    <div><dt>Gasherbrum II</dt><dd>Five summits, 1998 to 2021</dd></div>
+    <div><dt>Career</dt><dd>About thirty years</dd></div>
+  </dl>
+  <p>Dawn’s 2006 report calls the second Machulu summiter Mohammad Khan; its 2014 list has no Mohammad Khan, but gives “Mohammad Ali and Shaheen Baig (K2 International Expedition, July 28, 2004)” [[dawn2006]] [[dawn2014]]. A 2021 climbing blog says “Muhammad and Hussain (Little Hussain) both from Machulo village” reached the summit in 2004, and credits this Muhammad with Gasherbrum II summits in 1998, 1999, 2007, 2013 and 2021, the recovery of the Austrian climber Markus Kronthaler’s body from Broad Peak in 2007, and two winter attempts on Nanga Parbat with Ali Sadpara [[everest2021]]. The <em>Himalayan Journal</em>’s Muhammad Ali Machulu also has five Gasherbrum II summits [[hj78]], and the Italian climber Simone Moro names a “Muhammad Khan, di Machulu” on a winter Nanga Parbat team [[moro]]. The evidence points to one man known by both names, but no source says so outright.</p>
+  <p>Described by the <em>Journal</em> as a school planner, he argues that most of the money from Karakoram expeditions goes to Nepali guides and outfitters rather than to the Balti climbers who carry the loads [[hj78]].</p>
+</article>
+<article class="person">
+  <h3>Ibrahim Rustam</h3>
+  <p class="aka">Climber · co-founder of the climbing school</p>
+  <dl class="stats">
+    <div><dt>Everest</dt><dd>Pakistani expedition, 1995</dd></div>
+    <div><dt>Summits</dt><dd>Gasherbrum II twice, Muztagh Ata</dd></div>
+  </dl>
+  <p>Born in Machulu, he joined a Pakistani expedition to Everest in 1995 and saw a climbing school in Kathmandu that inspired the one at home [[ffb2017]]. By 2006 he had summited Gasherbrum II twice and Muztagh Ata [[dawn2006]].</p>
+</article>
+</div>
 </section>
 
 <section>
@@ -631,18 +701,18 @@ page("/sources/", "Machulu sources: what the public record says | machulu.com",
  _toc_html + _html, kind="CollectionPage")
 
 # ---------------------------------------------------------------- render
-CSS_VER = "3"
+CSS_VER = "4"
 def render(p):
-    used = []
+    used = []  # one note per distinct cluster of sources
     def cite(m):
-        k = m.group(1)
-        if k not in used: used.append(k)
-        n = used.index(k) + 1
-        return f'<sup class="ref"><a href="#ref-{n}" aria-label="Source {n}">{n}</a></sup>'
+        keys = tuple(dict.fromkeys(re.findall(r"\[\[(\w+)\]\]", m.group(0))))
+        if keys not in used: used.append(keys)
+        n = used.index(keys) + 1
+        lab = f"Source {n}" if len(keys) == 1 else f"Sources, note {n}"
+        return f'<sup class="ref"><a href="#ref-{n}" aria-label="{lab}">{n}</a></sup>'
     body = re.sub(r"\s+\[\[", "[[", p["body"])
-    body = re.sub(r"\[\[(\w+)\]\]", cite, body)
-    body = re.sub(r"</sup> <sup", "</sup><sup", body)
-    refs = "".join(f'<li id="ref-{i+1}"><a href="{html.escape(S[k][1])}" rel="noopener">{html.escape(S[k][0])}</a></li>' for i, k in enumerate(used))
+    body = re.sub(r"(?:\[\[\w+\]\]\s*)*\[\[\w+\]\]", cite, body)
+    refs = "".join(f'<li id="ref-{i+1}">' + "; ".join(f'<a href="{html.escape(S[k][1])}" rel="noopener">{html.escape(S[k][0])}</a>' for k in ks) + "</li>" for i, ks in enumerate(used))
     refs_html = f'<section class="refs"><h2>Sources</h2><ol>{refs}</ol></section>' if used else ""
 
     url = SITE + p["path"]
@@ -654,6 +724,15 @@ def render(p):
         if n in ("village-among-poplars", "mosque-beneath-peaks"):
             og_img = SITE + f"/photos/{n}.jpg"
 
+    cover = p["path"] == "/"
+    if cover:
+        n, alt = p["hero"]
+        hero_html = ""
+        img = pic(n, alt, lazy=False).replace('sizes="(max-width: 760px) 100vw, 760px"', 'sizes="100vw"')
+        cover_html = (f'<div class="cover">{img}'
+                      f'<div class="cover-text"><h1>{html.escape(p["h1"])}</h1><p class="lede">{p["lede"]}</p></div></div>')
+    else:
+        cover_html = ""
     nav = "".join(f'<a href="{h}"{" aria-current=\"page\"" if h == p["path"] else ""}>{t}</a>' for h, t in NAV)
 
     graph = [{"@type": "WebSite", "@id": SITE + "/#website", "url": SITE + "/", "name": "machulu.com", "inLanguage": "en",
@@ -683,6 +762,7 @@ def render(p):
     ld = json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=1)
 
     crumbs = "" if p["path"] == "/" else f'<nav class="crumbs" aria-label="Breadcrumb"><a href="/">Machulu</a> &rsaquo; <span aria-current="page">{html.escape(p["h1"])}</span></nav>'
+    intro_html = "" if cover else (f'<div class="intro">{crumbs}<h1>{html.escape(p["h1"])}</h1><p class="lede">{p["lede"]}</p></div>')
     lb = LIGHTBOX if 'class="zoom"' in body else ""
     return f"""<!DOCTYPE html>
 <html lang="en">
@@ -713,7 +793,7 @@ def render(p):
   <a class="skip" href="#content">Skip to content</a>
   <header class="site">
     <div class="bar">
-      <a class="brand" href="/">machulu<span>.com</span></a>
+      <a class="brand" href="/"{" aria-current=\"page\"" if p["path"] == "/" else ""}>machulu<span>.com</span></a>
       <button id="theme-toggle" type="button" aria-label="Switch to dark theme">
         <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -721,19 +801,16 @@ def render(p):
     </div>
     <nav class="sitenav" aria-label="Site">{nav}</nav>
   </header>
-  <main id="content">
+  {cover_html}
+  <main id="content"{' class="has-cover"' if cover else ''}>
     {hero_html}
-    <div class="intro">
-      {crumbs}
-      <h1>{html.escape(p["h1"])}</h1>
-      <p class="lede">{p["lede"]}</p>
-    </div>
+    {intro_html}
     {body}
     {refs_html}
   </main>
   <footer class="site">
     <div>machulu.com: Machulu’s community and heritage site, kept by the Machlovi family. Updated {UPDATED}.</div>
-    <div><a href="https://machlovi.com/">machlovi.com</a> &middot; the story of the Machlovi name</div>
+    <nav class="footnav" aria-label="More">{" ".join(f'<a href="{h}">{t}</a>' for h, t in FOOTNAV)} <a href="https://machlovi.com/">The Machlovi name</a></nav>
   </footer>
 {lb}
   <script>
