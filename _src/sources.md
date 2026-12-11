@@ -97,7 +97,7 @@ There is **no recent official census figure for Machulu**. The only published co
 | 5,900 "as per the census of 2015" | [Visit In Pakistan](https://visitinpakistan.com/things-to-do-in-machulo-skardu-baltistan/) | TOUR. **False attribution: Pakistan held no 2015 census.** |
 | Hushe valley: 11,146 people in 8 villages (2017) | [FFB 2017](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf) | NGO |
 | Hushe valley: about 15,000 people in 11 villages (2023) | [Lurralde 2024](https://ingeba.org/lurralde/lurranet/lur47/04_Lurralde-47-2024_URKO%20BARBIER_IBAI%20RICO_ENAUT%20IZAGIRRE.pdf) | ACAD |
-| Ghanche District: 157,822 (2023 census) | [Wikipedia](https://en.wikipedia.org/wiki/Ghanche_District) | UGC citing census |
+| Ghanche District: 157,822 (2023 census; 21,174 households, average size 7) | [GB at a Glance 2025](https://www.pnd.gog.pk/storage/downloads/AiRIlDEcscWPC1s58oXIgpjlVAS7jd-metaR0IgQVQgR2xhbmNlIDIwMjUuMS5wZGY=-.pdf) | OFF |
 
 The two valley totals differ partly because they count different numbers of villages (8 vs. 11). A defensible public phrasing is "roughly 5,000 people (informal estimates); the largest village of the Hushe valley".
 
@@ -155,7 +155,7 @@ One account conflicts with all the others. A 2017 Herald travelogue describes Ma
 | Person | Claim | Source | Rating / flag |
 |---|---|---|---|
 | Mohammad Khan and Mohammad Hussain | Of Machulu; with Nisar Hussain (Sadpara), "first Balti climbers" to summit K2 (2004) | [Dawn 2006](https://www.dawn.com/news/222837) | MEDIA; Dawn's 2014 list has Mohammad Hussain (27 July 2004) and a Mohammad Ali (28 July 2004), not a Mohammad Khan; a 2021 blog names "Muhammad and Hussain (Little Hussain) both from Machulo" as 2004 K2 summiters, so "Khan" is probably Muhammad Ali (see revision 11) |
-| Ibrahim Rustam | Machulu-born; summited G-II twice and Muztagh Ata; member of a 1995 Everest expedition; climbing-school founder | [Dawn 2006](https://www.dawn.com/news/222837); [FFB 2017](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf) | MEDIA / NGO |
+| Ibrahim Rustam | Machulu-born and member of a 1995 Everest expedition (FFB 2017); summited G-II twice and Muztagh Ata (Dawn 2006); climbing-school founder | [Dawn 2006](https://www.dawn.com/news/222837); [FFB 2017](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf) | MEDIA / NGO |
 | Muhammad Hussain ("Little Hussain") | Of Machulu; carried out 6 high-altitude rescues; took part in the 2021 Broad Peak rescue of Anastasia Runova | [Himalayan Journal 78 (2023), Bernadette McDonald](https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/) | MEDIA/journal. Possibly the same person as Dawn's Mohammad Hussain; **unconfirmed** |
 | Muhammad Ali Machulu | About 30 years as a high-altitude worker; 5 summits of G-II | [Himalayan Journal 78](https://www.himalayanclub.org/hj/78/5/days-of-joy-and-sorrow/) | MEDIA/journal |
 | Shamsher / Shamshair Ali | Climbing-school coordinator (2006); co-founder of machulo.com.pk | [Dawn 2006](https://www.dawn.com/news/222837); [machulo.com.pk](https://machulo.com.pk/destinations/machulo-la-trek/) | Now likely one person: an FFB coordinator living in Machulo (2010) (see revision 15) |
@@ -202,7 +202,7 @@ The online record cannot answer the following. If you hold print records, docume
 
 - Dani (2001), the sole DOAM reference for the khanqah.
 - Hashmatullah Khan's *History of Baltistan* (1939, Urdu).
-- Hasnu/Hasrat, Afridi (1988), Rieck (1995) on the Noorbakhshis, and Francke's Khapalu chronicle, read in full.
+- Hasnu/Hasrat, Afridi (1988), Rieck (1995) on the Noorbakhshis, and a Khaplu chronicle, read in full. (Francke's vol. 2 p. 207, cited earlier as a "Khapalu chronicle", is his commentary on the Skardu chiefs.)
 - AAJ 2005 records, to verify the 2004 K2 summits.
 
 **Community and oral history:**
@@ -256,6 +256,10 @@ A second round of research in December 2026 found records under the colonial spe
 | 18 | "Dedicated news coverage is sparse" | Pamir Times Urdu has about 12 dated items (2017–2023); NPR 2023 and Dawn 2017 and 2025 are new | see Education and Environment sections above |
 | 19 | Possible merge of "Syed Muhammad Shah Machulu" with the late Mir Waiz | The 2018 DDO of that name was alive after the Mir Waiz's death, so do not merge them | [Pamir Times Urdu](https://urdu.pamirtimes.net/2018/03/20/ad-56/); [noorbakhshia.com](https://www.noorbakhshia.com/archives/1796) |
 | 20 | Spelling list | Add Machilu, Muchilu, Muchiloo, Machuloo, Macholo, Machelu | [Schuh](http://www.tibet-encyclopaedia.de/machulu-baltistan.html); [Lydekker](https://archive.org/details/recordsgeologic11indigoog) |
+| 21 | (December 2026 fact check) Several citations pointed to the wrong source | Ibrahim Rustam's Everest trip and the 1997 school founders now cite FFB 2017; the Green Mountain School cites Little Hussain's 2019 account; the right-bank and 15 km location cite the Gazetteer, Swift (1990) and operators; Francke p. 207 is relabelled; the 1381 date is Hamadani's mission, not the Chaqchan Mosque; the Felix guest house cites FFB 2017 | [FFB 2017](https://d3ayyz93zozlya.cloudfront.net/uploaded-files/organizationfile/report-on-content-training-phase-ii-felix-foundation-5b02550069da1.pdf) |
+| 22 | (December 2026) Little Hussain's K2 summit "not confirmed" | Confirmed by his own 2019 account and Dawn's 2014 list; the second summiter's name (Mohammad Khan or Mohammad Ali) is still open | [Pamir Times Urdu](https://urdu.pamirtimes.net/2019/01/03/asd-1392/) |
+| 23 | (December 2026) Talis mudflow "6 August 2010"; 2008 flood destroyed bridges; NPR rated Chunda's grafting most successful | 7 August 2010, 15 dead and 5 missing; only the 2002 flow took bridges; NPR praised an ice stupa in Pari, not Chunda | [Schuh, Talis](http://www.tibet-encyclopaedia.de/talis-baltistan.html); [ICIMOD](https://adaptationataltitude.org/wp-content/uploads/2023/08/himaldoc2022_ib_buildingresiliencetowater-inducedhazardsingb_1.pdf); [NPR](https://www.kunc.org/2023-09-03/in-pakistan-residents-are-returning-to-ancient-practices-to-deal-with-melting-glaciers) |
+| 24 | (December 2026) No official GB document names Machulu | The GB Annual Development Programme names it in at least ten schemes, including a Rs 319 m bridge to Haldi, under Constituency 24 | [ADP 2024-25](https://gilgitbaltistan.gov.pk/storage/downloads/4nonp7fFzXr2JYG4bT57xZqONdxNHI-metaQURQIDIwMjQtMjUucGRm-.pdf) |
 
 ## Errors that circulate online
 
@@ -274,4 +278,7 @@ These claims appear online but are wrong or unsupported. They are listed so they
 10. DOAM's "Tomb" label for the khanqah should be described as a prayer hall. DOAM's coordinates should not be used for maps.
 11. Vlog-title claims such as "near Siachen Glacier", "1000 year old village" and "world's highest ancient village" are clickbait, not facts.
 12. The "380-year-old" khanqah date and the Hamadani attribution conflict with the official 19th-century dating; at most they are reported tradition.
+13. Real Pakistan's Machulu guide (2025) calls the village "Predominantly Shia Islam (Twelver)". It is Noorbakhshi. Its Silk Route and "Tibetan and Dardic" origin claims are unsourced ([Real Pakistan](https://realpakistan.com.pk/machulu-valley/)).
+14. Wikipedia's Machulo La article gives the pass "about 5,000 metres" and a Nanga Parbat view, both sourced to tour pages; its coordinates sit about 2.3 km from the OpenStreetMap pass node.
+15. DOAM's khanqah coordinates fall on Talis, about 2.8 km north of Machulu.
 

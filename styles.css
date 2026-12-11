@@ -171,3 +171,10 @@ abbr.tag { display: inline-block; text-decoration: none; font-family: var(--sans
 [data-theme="dark"] .t-ngo { color: #e6b75a; } [data-theme="dark"] .t-tour { color: #f0a07a; } [data-theme="dark"] .t-ugc { color: #a4a7ad; }
 td:first-child { width: 44%; }
 @media (max-width: 600px) { td:first-child { width: auto; } }
+
+/* Plan your trip */
+.glance { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.glance > div { padding: 14px 16px; border: 1px solid var(--rule); border-radius: 12px; background: var(--chip-bg); }
+.glance h3 { margin: 0 0 4px; font-family: var(--sans); font-size: 0.8rem; font-weight: 600; letter-spacing: 0.02em; color: var(--accent); }
+.glance p { font-size: 0.96rem; line-height: 1.5; margin: 0; }
+@media (max-width: 520px) { .glance { grid-template-columns: 1fr; } }

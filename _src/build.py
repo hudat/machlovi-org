@@ -33,9 +33,9 @@ S = {
  "wiki_khaplu": ("Wikipedia: Khaplu", "https://en.wikipedia.org/wiki/Khaplu"),
  "wiki_mla": ("Wikipedia: Machulo La", "https://en.wikipedia.org/wiki/Machulo_La"),
  "wiki_chaqchan": ("Wikipedia: Chaqchan Mosque", "https://en.wikipedia.org/wiki/Chaqchan_Mosque"),
- "wiki_dogra": ("Wikipedia: Dogra invasion of Baltistan", "https://en.wikipedia.org/wiki/Dogra_invasion_of_Baltistan"),
+ "wiki_dogra": ("Wikipedia: Zorawar Singh (Dogra general), Baltistan campaign", "https://en.wikipedia.org/wiki/Zorawar_Singh_(Dogra_general)#Baltistan_campaign"),
  "tns2017": ("The News on Sunday (2017), “Kingdom in the high mountains”", "https://www.thenews.com.pk/tns/detail/564312-kingdom-high-mountains"),
- "francke": ("A. H. Francke, Antiquities of Indian Tibet, vol. 2, Khapalu chronicle", "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page-hr/0207.html.en"),
+ "francke": ("A. H. Francke, Antiquities of Indian Tibet, vol. 2, p. 207: commentary on the chiefs of Skardu", "https://dsr.nii.ac.jp/toyobunko/VII-8-5/V-2/page-hr/0207.html.en"),
  "noorb": ("Eng. Nazir Hussain, “Sufism and Noorbakhshiat in History of Gilgit Baltistan”, noorbakhshia.com, 1 June 2018", "https://www.noorbakhshia.com/en/?p=1308"),
  "noorb2018": ("Jamia Islamia Sufia Imamia Noorbakhshia, Karachi: list of graduates, noorbakhshia.com, 16 February 2018 (in Urdu)", "https://www.noorbakhshia.com/archives/1796"),
  "lydekker": ("R. Lydekker, Records of the Geological Survey of India, vol. XIV (1881), pp. 7–8", "https://archive.org/details/recordsgeologic11indigoog"),
@@ -98,6 +98,26 @@ S = {
  "wiki_ghanche": ("Wikipedia: Ghanche District (villages and muhallahs table)", "https://en.wikipedia.org/wiki/Ghanche_District"),
  "wiki_cones": ("Wikipedia: Haldi Cones", "https://en.wikipedia.org/wiki/Haldi_Cones"),
  "family": ("Machlovi family (family-provided information)", "https://machlovi.com/"),
+ "swift1990": ("Hugh Swift, Trekking in Pakistan and India (1990)", "https://archive.org/details/trekkinginpakist00swif"),
+ "schuh_haldi": ("Dieter Schuh, “Haldi”, Tibet-Encyclopaedia, drawing on the Shigar Nama (in German)", "http://www.tibet-encyclopaedia.de/haldi-baltistan.html"),
+ "adp2425": ("Gilgit-Baltistan Planning & Development Department, Annual Development Programme 2024–25", "https://gilgitbaltistan.gov.pk/storage/downloads/4nonp7fFzXr2JYG4bT57xZqONdxNHI-metaQURQIDIwMjQtMjUucGRm-.pdf"),
+ "adp2324": ("Gilgit-Baltistan Planning & Development Department, Annual Development Programme 2023–24", "https://www.pnd.gog.pk/storage/downloads/xUG5cAyJsT7n8m8L2d26XyOsOQ10IH-metaQURQIDIwMjMtMjQtTWVyZ2VkLnBkZg==-.pdf"),
+ "adp2021": ("Gilgit-Baltistan Planning & Development Department, Annual Development Programme 2020–21", "https://www.pnd.gog.pk/storage/downloads/fEUa71BFHvFpDn3eVe3u6hir6vxdbs-metaQURQIDIwMjAtMjEgKEZpbmFsIEZvciBQcmludCkucGRm-.pdf"),
+ "osm_glacier": ("OpenStreetMap: glacier mapping in the Hushe valley (example way)", "https://www.openstreetmap.org/way/1283817556"),
+ "wwf2025": ("WWF-Pakistan on X, August 2025: Haldi bridge collapse and displaced families", "https://x.com/WWFPak/status/1959918940383310122"),
+ "pt_flood2025": ("Pamir Times Urdu, 19 August 2025: flood damage in Ghanche (in Urdu)", "https://urdu.pamirtimes.net/2025/08/19/asd-3080/"),
+ "mtoutlaw": ("Bay Stephens, “Giving voice to a quiet revolution”, Mountain Outlaw, 4 December 2024", "https://www.mtoutlaw.com/culture-giving-voice-to-a-quiet-revolution/"),
+ "geonames": ("GeoNames: Machlu, feature 1169988 (alternate name Muchilu Bowari)", "https://www.geonames.org/1169988/machlu.html"),
+ "dawnnews_urdu": ("Syed Mehdi Bukhari, Ghanche travelogue, DawnNews Urdu (2015) (in Urdu)", "https://www.dawnnews.tv/news/1019794"),
+ "moro": ("Simone Moro, La montagna nuda (book; seen as a search snippet)", "https://archive.org/details/la-montagna-nuda-la-prima-ascensione-invernale"),
+ "kordan": ("Daniel Kordan: Karakoram photography tour, April 2026 itinerary", "https://danielkordan.com/portfolio-item/karakoram-photography-tour/"),
+ "skardutrekkers": ("Skardu Trekkers: Machulo La trek (tour operator)", "https://skardutrekkers.com/trip/machulo-la-trek-202/"),
+ "realpk": ("Real Pakistan, Machulu Valley travel guide (2025; travel site, unverified)", "https://realpakistan.com.pk/machulu-valley/"),
+ "dawn_visa2026": ("Dawn, February 2026: trekking visas and permits through tour operators", "https://www.dawn.com/news/1970289"),
+ "yt_khanqah": ("YouTube, November 2024: “مچلو خانقاہ تکمیل کے اخری مراحل میں” (Machulo khanqah in its final stages)", "https://www.youtube.com/watch?v=o3MsYznkOeA"),
+ "sagaster": ("Ulrike Sagaster, Die Baltis (1989) (in German; seen as a search snippet)", "https://archive.org/details/diebaltiseinberg0000saga"),
+ "spectrum": ("Spectrum Guide to Pakistan (1989) (seen as a search snippet)", "https://archive.org/details/spectrumguidetop0000unse"),
+ "gbglance": ("Gilgit-Baltistan Planning & Development Department, GB at a Glance 2025", "https://www.pnd.gog.pk/storage/downloads/AiRIlDEcscWPC1s58oXIgpjlVAS7jd-metaR0IgQVQgR2xhbmNlIDIwMjUuMS5wZGY=-.pdf"),
 }
 
 # ---------------------------------------------------------------- pages
@@ -122,11 +142,11 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
  "A Balti village of terraced fields and apricot orchards in the lower Hushe valley, Ghanche District, Gilgit-Baltistan, Pakistan. Also written Machulo, Machlu and مچلو, and in colonial records Machilu.",
  """
 <dl class="facts">
-  <div><dt>Location</dt><dd>Right (west) bank of the lower Hushe, about 15&nbsp;km by road from Khaplu [[lydekker]] [[schuh]] [[apricot_day]]</dd></div>
-  <div><dt>District</dt><dd>Ghanche, Gilgit-Baltistan, Pakistan; Masherbrum subdivision [[pturdu2019]]</dd></div>
+  <div><dt>Location</dt><dd>Right (west) bank of the lower Hushe, about 15&nbsp;km by road from Khaplu [[gaz1890]] [[swift1990]] [[apricot_day]] [[prince]]</dd></div>
+  <div><dt>District</dt><dd>Ghanche, Gilgit-Baltistan, Pakistan; Masherbrum subdivision [[pturdu2019]]; listed under Constituency 24 in the 2024–25 development programme [[adp2425]]</dd></div>
   <div><dt>Coordinates</dt><dd>35.242°&nbsp;N, 76.398°&nbsp;E [[osm_village]]</dd></div>
   <div><dt>Elevation</dt><dd>About 2,600&nbsp;m (8,600&nbsp;ft); terrain data give 2,637&nbsp;m at the village centre [[gaz1890]] [[apricot_la]] [[srtm]]</dd></div>
-  <div><dt>People</dt><dd>1,119 (c.&nbsp;1951) and 1,255 (c.&nbsp;1961), census counts quoted by Afridi (1988) [[schuh]]; roughly 5,000 today by informal estimates [[lurralde]] [[frogs]]</dd></div>
+  <div><dt>People</dt><dd>1,119 (c.&nbsp;1951) and 1,255 (c.&nbsp;1961), census counts quoted by Afridi (1988) [[schuh]]; 4,000 to 5,000 today by informal estimates [[schuh]] [[lurralde]] [[frogs]]</dd></div>
   <div><dt>Language</dt><dd>Balti [[ffb2017]]</dd></div>
   <div><dt>Landmark</dt><dd><a href="/khanqah-e-mualla/">Khanqah-e-Mualla</a>, 19th century [[doam]]</dd></div>
 </dl>
@@ -135,7 +155,7 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 <h2>The village</h2>
 <p>Machulu lies in its own side valley, cut by the Machulo Nallah stream, where it meets the lower Hushe River across the Shyok from Khaplu [[icimod]] [[gaz1890]]. The valley above the village covers about 32.5&nbsp;km² [[lurralde]]. In 1890 the <em>Gazetteer of Kashmir and Ladak</em> described it as “a collection of villages” at the junction of the Saltoro and Hushe streams, with more than two hundred houses together with neighbouring Tallis [[gaz1890]].</p>
 <p>Apricot orchards dominate the fields, and the village is known for dried apricots and apricot-kernel oil [[lurralde]] [[frogs]]. A long irrigation channel feeds the terraces [[visitin]], and local farmers built the first greenhouses in the valley [[ffb2015]]. Portering and expedition work on the Karakoram peaks are a major source of income [[prince]] [[dawn2006]].</p>
-<p>Machulu is the largest of the Hushe valley’s villages by most accounts, with an estimated 5,000 of the valley’s roughly 15,000 people [[lurralde]]. Its people are Balti and, like the whole valley, follow the Noorbakhshi tradition of Islam [[ffb2017]]. Its neighbourhoods (muhallahs) include Bongri, Teshiri, Marin and Mallon [[noorb2018]] [[wiki_ghanche]]. Hushe and the other upper-valley villages fall in the Machulo union council [[wiki_hushe]].</p>
+<p>Machulu is the largest of the Hushe valley’s villages by most accounts. Estimates for the whole valley range from 11,146 people in eight villages (2017) to about 15,000 in eleven (2023), and the village’s share is put at 4,000 to 5,000 [[ffb2017]] [[lurralde]] [[schuh]]. Its people are Balti and, like the whole valley, follow the Noorbakhshi tradition of Islam, recorded in Khaplu as early as the 1830s [[ffb2017]] [[vigne]]. Its neighbourhoods (muhallahs) include Bongri, Teshiri, Marin and Mallon [[noorb2018]] [[wiki_ghanche]]. Machulo is also the name of a union council; Hushe is listed in it [[pt_power2]] [[wiki_hushe]].</p>
 <p>Travel sites often call it the “Machlu valley” or “Machulo valley”: the name of the side valley and its stream as well as of the village. From Machulu you can see Masherbrum and the granite Haldi Cones, and the village is the starting point of the Machulo La trek to a view of K2 [[apricot_day]] [[wiki_mla]]. <a href="/faq/">Common questions about Machulu</a>.</p>
 <p>In older records the village is the gateway to the Hushe valley: the place where a British officer’s party was ferried across the river on skin rafts in 1894, where the 1938 Masherbrum expedition found its strongest porters, and where trekkers spent their first night in the 1980s [[adair]] [[hj1938]] [[swift1982]]. <a href="/history/">Read the history</a>.</p>
 </section>
@@ -172,38 +192,46 @@ page("/history/", "History of Machulu, Ghanche: from 1847 to today | machulu.com
 <section>
 <h2>Machulu in the written record</h2>
 <ol class="lineage">
+  <li><span class="role">1650s – 1680s</span><span class="name">Castles at Haldi and Saling</span>
+  <span class="note">The earliest dated events in Machulu’s immediate neighbourhood come from the <em>Shigar Nama</em>, as summarised by Dieter Schuh. In the 1650s Murad Khan of Skardu “hurried on to Haldi and destroyed the castle”, across the river from Machulu. In 1674 Ladakhi troops installed Hatam Khan as ruler of the Hushe and Saltoro valleys, and after 1679 Yakub of Khaplu stormed the castle at Saling, “the border district”, just downstream of Machulu [[schuh_haldi]].</span></li>
+  <li><span class="role">c. 1835</span><span class="name">Noorbakhshi Khaplu</span>
+  <span class="note">The traveller G.&nbsp;T. Vigne recorded that “the Rajah and inhabitants of Khopalu” followed the doctrines of “a Syud, who came from Kashmir”: the earliest European note of the Noorbakhshi faith that Machulu still follows. He also climbed the ridge behind “Ghortsuh”, Gurtse, across the river from Machulu [[vigne]].</span></li>
   <li><span class="role">November 1847</span><span class="name">The “Machulu river”</span>
   <span class="note">The botanist Thomas Thomson crossed the Shyok and named the combined Saltoro and Hushe stream the “Machulu river”, describing “the wide valley of the Machulu”. This is the earliest dated use of the name found in print [[thomson]].</span></li>
   <li><span class="role">1880</span><span class="name">A geologist at “Machilu”</span>
   <span class="note">Richard Lydekker of the Geological Survey of India wrote: “From the village of Machilu I made a trip up the Hushi valley northwards, to the foot of snowy peak numbered K1”, the peak now called Masherbrum. He placed the village’s rocks “on the right bank of the Hushi stream” [[lydekker]]. The Survey later indexed Machilu on Survey of India map sheet 52&nbsp;A/8 [[gsi1938]].</span></li>
   <li><span class="role">1890</span><span class="name">The Gazetteer’s “MACHALU”</span>
-  <span class="note">The <em>Gazetteer of Kashmir and Ladak</em> gives Machalu its own entry: “a collection of villages” at the junction of the Saltoro river and the Hushe stream, at about 8,600&nbsp;ft, with “over two hundred houses” together with Tallis [[gaz1890]]. Its population table for the Khapalu district counts Machulu with Tallis at 250 houses [[gaz1890pop]]. The Gazetteer contradicts itself on which bank of the Hushe the village stands [[gaz1890]]; surveyors and later writers agree it is the right (west) bank [[lydekker]] [[swift1982]] [[schuh]].</span></li>
+  <span class="note">The <em>Gazetteer of Kashmir and Ladak</em> gives Machalu its own entry: “a collection of villages” at the junction of the Saltoro river and the Hushe stream, at about 8,600&nbsp;ft, with “over two hundred houses” together with Tallis [[gaz1890]]. Its population table for the Khapalu district counts Machulu with Tallis at 250 houses [[gaz1890pop]]. The same entry names the Rajah of Khaplu, “Hatim Khan, a fine-looking man of about 40 … the most influential of the rájas of Baltistán” [[gaz1890pop]]. The Gazetteer contradicts itself on which bank of the Hushe the village stands [[gaz1890]]; surveyors and later writers agree it is the right (west) bank [[lydekker]] [[swift1990]] [[schuh_haldi]].</span></li>
   <li><span class="role">1894</span><span class="name">Barley, apricots and skin rafts</span>
   <span class="note">Captain F.&nbsp;E.&nbsp;S. Adair came down to “the fields of Machilu, the village at the entrance of the Hushe Nalah”, left his stores there, and found the villages growing “apparently only sufficient barley and apricots for their own use”. On his return the Rajah of Kapalu sent an official, Karim, to escort him, and boatmen ferried the party across the Hushe on <em>zaks</em>, rafts of inflated skins. His book includes an illustration titled “Shyok Valley from Machilu” [[adair]].</span></li>
   <li><span class="role">19th century</span><span class="name">Khanqah-e-Mualla</span>
   <span class="note">The khanqah at the centre of the historic settlement is dated to the 19th century by Pakistan’s Department of Archaeology [[doam]]. <a href="/khanqah-e-mualla/">More on the khanqah</a>.</span></li>
   <li><span class="role">June 1938</span><span class="name">Hussein and Rahim</span>
-  <span class="note">On the 1938 attempt on Masherbrum, “All the men except the Sherpas and two of the local coolies, Hussein and Rahim—both from a village near Saling Machilu—were completely done up” at Camp 1a. They are the earliest Machulu porters named in any expedition record [[hj1938]].</span></li>
+  <span class="note">On the 1938 attempt on Masherbrum, “All the men except the Sherpas and two of the local coolies, Hussein and Rahim—both from a village near Saling Machilu—were completely done up” at Camp 1a. They are the earliest Machulu porters named in any expedition record. The same diary records that by 14 June “Hussein and Rahim were sick and would not move” [[hj1938]].</span></li>
   <li><span class="role">c. 1951 and c. 1961</span><span class="name">Census counts</span>
-  <span class="note">Machulu had 1,119 people and then 1,255, the largest place in the Hushe valley; neighbouring Talis had 537 and 571. The figures come from B.&nbsp;G. Afridi’s <em>Baltistan in History</em> (1988), as quoted by Dieter Schuh [[schuh]] [[schuh_talis]]. The Census of India volumes for Kashmir from 1911 to 1931 have no village tables [[census1931]].</span></li>
+  <span class="note">Machulu had 1,119 people and then 1,255, the largest place in the Hushe valley; neighbouring Talis had 537 and 571. The figures come from B.&nbsp;G. Afridi’s <em>Baltistan in History</em> (1988), as quoted by Dieter Schuh, who prints the years as 1950 and 1960; Pakistan’s censuses were held in 1951 and 1961 [[schuh]] [[schuh_talis]]. Neighbouring Haldi had 413 and 469 [[schuh_haldi]]. The Census of India volumes for Kashmir from 1911 to 1931 have no village tables [[census1931]].</span></li>
   <li><span class="role">1950s</span><span class="name">The first school</span>
   <span class="note">The scholar Ali Musa founded the primary school at Machulu Marain. It became a middle school in the 1970s and moved to a new building in 1990 [[pt2016]].</span></li>
   <li><span class="role">1979 – 1996</span><span class="name">The first halt up the Hushe</span>
-  <span class="note">Guidebooks record a government rest house at Machulu by about 1979, jeeps running from Khaplu by 1987, and the village as “the usual first stop” and “first night halt” for trekkers [[ngs1979]] [[lp1987]] [[swift1982]] [[fodors1990]]. In 1996 a bridge was under construction across the river to Gurtse [[handbook1996]].</span></li>
+  <span class="note">Guidebooks record a government rest house at Machulu by about 1979, jeeps running from Khaplu by 1987, and the village as “the usual first stop” and “first night halt” for trekkers [[ngs1979]] [[lp1987]] [[swift1982]] [[fodors1990]]. Guides of 1989 list a public-works rest house and a post office in the village [[spectrum]] [[sagaster]]. One guide warned of “a bedbuggy rest house” and named “venerable Haji Hussein” of Machilu as an employer of porters [[swift1990]]. In 1996 a bridge was under construction across the river to Gurtse [[handbook1996]].</span></li>
   <li><span class="role">1997</span><span class="name">A climbing school</span>
-  <span class="note">Young men of Machulu began a climbing school on their own initiative, remembered as the Green Mountain School and later named after the Basque climber Félix Iñurrategi [[ffb2017]] [[dawn2006]] [[pt_hussain2019]].</span></li>
+  <span class="note">Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali and other young men of Machulu began a climbing school “on self-basis” [[ffb2017]]. It is remembered as the Green Mountain School, and was later named after the Basque climber Félix Iñurrategi [[pt_hussain2019]] [[baltistan_eus]].</span></li>
   <li><span class="role">2002 – 2012</span><span class="name">Floods on the Machulo Nallah</span>
-  <span class="note">Debris flows in 2002 and 2008 destroyed flour mills and bridges; flash floods in 2011 and 2012 damaged forest and farmland [[icimod]].</span></li>
+  <span class="note">A debris flow in 2002 destroyed eight flour mills and two bridges, and one in 2008 seven flour mills; flash floods in 2011 and 2012 damaged forest and farmland [[icimod]].</span></li>
   <li><span class="role">2004</span><span class="name">K2</span>
-  <span class="note">Mohammad Hussain of Machulu reached the summit of K2 on 27 July 2004 with a Chinese expedition, among the first Balti climbers to do so [[dawn2006]] [[dawn2014]] [[aaj2005]]. <a href="/mountaineering/">More on Machulu’s climbers</a>.</span></li>
-  <li><span class="role">6 August 2010</span><span class="name">Mudflow at Talis</span>
-  <span class="note">A mudflow destroyed more than fifty houses in neighbouring Talis, about a kilometre north of Machulu [[schuh_talis]].</span></li>
+  <span class="note">Mohammad Hussain of Machulu, “Little Hussain”, reached the summit of K2 on 27 July 2004 with a Chinese expedition, among the first Balti climbers to do so. His own account and Dawn’s list of summiters agree [[pt_hussain2019]] [[dawn2014]] [[aaj2005]]. A second Machulu man is also reported to have summited [[dawn2006]]. <a href="/mountaineering/">More on Machulu’s climbers</a>.</span></li>
+  <li><span class="role">7 August 2010</span><span class="name">Mudflow at Talis</span>
+  <span class="note">After rain on 6 August, a mudflow struck neighbouring Talis, about a kilometre north of Machulu, at two in the morning. It killed fifteen people, left five missing and destroyed more than fifty houses [[schuh_talis]].</span></li>
   <li><span class="role">July 2017</span><span class="name">A new school</span>
   <span class="note">Enayatullah Machlovi celebrated the grand opening of his school in Machulu [[family]].</span></li>
   <li><span class="role">July 2018</span><span class="name">Protest over power cuts</span>
   <span class="note">Residents of Saling and Machulo blocked the road over long power cuts [[pt_power1]].</span></li>
   <li><span class="role">29 July 2022</span><span class="name">Flood</span>
   <span class="note">A flood event “Machulo to gamba bagh” was recorded in the UNDP GLOF-II flood report, which marks Machulo as outside the valleys its glacial-lake project monitors [[undp]].</span></li>
+  <li><span class="role">2018 – 2024</span><span class="name">A bridge to Haldi</span>
+  <span class="note">The Gilgit-Baltistan government approved a 140&nbsp;m concrete bridge over the Hushe River “at Macholu to Haldi” in October 2018. Of its Rs&nbsp;319.1&nbsp;million cost, Rs&nbsp;318.9&nbsp;million had been spent by June 2024 [[adp2021]] [[adp2425]]. No record of its opening has been found.</span></li>
+  <li><span class="role">Summer 2025</span><span class="name">Floods across the river</span>
+  <span class="note">Floods in the Hushe valley collapsed the Haldi bridge and displaced 67 families in Haldi [[wwf2025]]. A local report of the damage names Haldi, Balegon, Ghursay and Hushe, but not Machulu [[pt_flood2025]].</span></li>
 </ol>
 <p class="muted">Before 1947 the village was usually written “Machilu” in English, which is why it is easy to miss in older records. No record has been found of Machulu during the wars of 1947–48 and 1971. Family papers, the khanqah’s records and the memories of elders can fill those gaps; <a href="/about/">please share what you know</a>.</p>
 </section>
@@ -215,9 +243,10 @@ page("/history/", "History of Machulu, Ghanche: from 1847 to today | machulu.com
 <thead><tr><th>Event</th><th>What sources say</th></tr></thead>
 <tbody>
 <tr><td>Origins of the Yabgo rulers of Khaplu</td><td>About 800 AD [[tns2017]], or after the 10th century [[wiki_khaplu]]</td></tr>
-<tr><td>Islam reaches Khaplu; the Chaqchan Mosque</td><td>Dated to 1370 [[wiki_chaqchan]] or 1381 [[noorb]]</td></tr>
-<tr><td>Skardu annexes Khaplu</td><td>1820 [[wiki_ghanche]], or about 1825–28 by Vigne’s account [[vigne]]</td></tr>
-<tr><td>Dogra conquest</td><td>1839–41 [[wiki_dogra]] [[francke]]</td></tr>
+<tr><td>Islam reaches Baltistan; the Chaqchan Mosque</td><td>The mosque is dated to 1370, on weak sources [[wiki_chaqchan]]; 1381 (783 AH) is the traditional date of Mir Sayyid Ali Hamadani’s mission to Baltistan [[noorb]]</td></tr>
+<tr><td>Skardu rules Khaplu</td><td>Annexed in 1820 by one account [[wiki_ghanche]]; in the 1820s Vigne describes a Skardu force attacking “Khopalu, then in a state of rebellion”, which implies earlier rule [[vigne]]</td></tr>
+<tr><td>Ladakhi invasion of Khaplu</td><td>1670 [[gaz1890pop]]; 1674 in the <em>Shigar Nama</em> [[schuh_haldi]]</td></tr>
+<tr><td>Dogra conquest</td><td>1839–41, under Zorawar Singh [[wiki_dogra]] [[francke]]</td></tr>
 <tr><td>Khaplu Palace built</td><td>1840 [[tns2017]] [[akdn]]</td></tr>
 <tr><td>Part of Pakistan</td><td>After the 1947–48 war [[wiki_ghanche]]</td></tr>
 <tr><td>End of Khaplu’s princely rule</td><td>1972 [[tns2017]]</td></tr>
@@ -245,14 +274,14 @@ page("/khanqah-e-mualla/", "Khanqah-e-Mualla, Machulu: 19th-century khanqah | ma
   <div><dt>Record’s reference</dt><dd>A. H. Dani, <em>History of Northern Areas of Pakistan</em> (2001) [[doam]]</dd></div>
 </dl>
 <p>The record’s description closely matches the one made by the archaeologist A.&nbsp;H. Dani in the 1980s: a square building with four columns and verandahs to the east and south. By May 2012 it had become a large hall on nine columns, its south side still unfinished [[schuh]]. The record therefore describes the older building, not today’s.</p>
-<p class="muted">The record files the khanqah as a “tomb”, as it does every khanqah in Ghanche; it is a place of prayer. No conservation work by the Aga Khan Trust for Culture has taken place in Machulu; its Ghanche projects are in Khaplu [[akdn]].</p>
+<p class="muted">The record’s map coordinates (35.2663,&nbsp;76.3896) fall about 2.8&nbsp;km north of the village, almost exactly on Talis, so they should not be used to locate the khanqah [[doam]] [[osm_village]]. The record cites Dani’s 2001 book; its description most likely comes from his 1980s survey, but that is an inference. The record files the khanqah as a “tomb”, as it does every khanqah in Ghanche; it is a place of prayer. No conservation work by the Aga Khan Trust for Culture has taken place in Machulu; its Ghanche projects are in Khaplu [[akdn]].</p>
 </section>
 
 <section>
 <h2>Tradition and leadership</h2>
-<p>Villagers told the Tibetologist Dieter Schuh in 2012 that the prayer hall was first built by “Amir Kabeer Syed” [[schuh]]. Amir-e-Kabir is the honorific of Mir Sayyid Ali Hamadani, the 14th-century missionary of Kashmir and Baltistan, so this is a founding tradition rather than a date. North of the khanqah stands a small rebuilt shrine (astana) with the grave of the saint Syed Ibrahim [[schuh]].</p>
-<p>The khanqah is led by a Mir Waiz, its chief preacher. A 2018 list of graduates of the Noorbakhshi seminary in Karachi names Syed Munir Hussain, who graduated in 2003, as Mir Waiz of Khanqah-e-Mualla Machulu (خانقاہ معلی مچلو), and as the son of the late Syed Muhammad, Mir Waiz of Machulu [[noorb2018]]. The same list names scholars serving in Machulu’s neighbourhoods, including a teacher at Madrasa-e-Aal-e-Muhammad in Bongri and a Qur’an school teacher in Marin [[noorb2018]]. An earlier list of Noorbakhshi scholars names Shaikh Abdul Kareem Imami Machulu and Syed Muhammad Shah Machulu, without dates [[noorb]].</p>
-<p>A travel website describes the khanqah as about 380 years old, extended several times and able to hold more than 6,000 worshippers [[visitin]]. No official or academic source confirms the age or the capacity.</p>
+<p>According to information given locally and published by the Tibetologist Dieter Schuh around 2012, the prayer hall was first built by “Amir Kabbeer Syed” [[schuh]]. Amir-e-Kabir is the honorific of Mir Sayyid Ali Hamadani, the 14th-century missionary of Kashmir and Baltistan, so this is a founding tradition rather than a date. Mir Mukhtar Akhyar (died 1719) is credited with building more than 22 khanqahs in Baltistan and Ladakh, but no source names Machulu among them [[noorb]]. North of the khanqah stands a small rebuilt shrine (astana) with the grave of the saint Syed Ibrahim [[schuh]].</p>
+<p>The khanqah is led by a Mir Waiz, its chief preacher. A 2018 list of graduates of the Noorbakhshi seminary in Karachi names Syed Munir Hussain, who graduated in 2003, as Mir Waiz of Khanqah-e-Mualla Machulu (خانقاہ معلی مچلو), and as the son of the late Syed Muhammad, Mir Waiz of Machulu [[noorb2018]]. He also works in the education department. The same list names other Machulu clergy: Maulana Ghulam Hassan (graduated 2005), who also teaches in government schools; Maulana Noor Ali (2013); Akhund Muhammad Ibrahim, prayer leader at the Madrasa-e-Aal-e-Muhammad mosque in Bongri; and a Qur’an school teacher in Marin [[noorb2018]]. Another list of Noorbakhshi scholars, published four months later, names Shaikh Abdul Kareem Imami Machulu and Syed Muhammad Shah Machulu, without dates [[noorb]].</p>
+<p>A travel website describes the khanqah as about 380 years old and extended three times by 2022, says it “has more than 6000 people”, and reports a fourth extension, “80% almost concrete”, planned for about 9,000 [[visitin]]. A video from November 2024 shows the khanqah in “the final stages of completion” [[yt_khanqah]]. No official or academic source confirms the age or the capacity.</p>
 <p>The khanqah’s founding, its building phases and the lives of its leaders are best recorded by the community itself. <a href="/about/">If you can help, please get in touch</a>.</p>
 </section>
 
@@ -286,14 +315,16 @@ page("/mountaineering/", "Machulu’s climbers: K2, rescues and a climbing schoo
 
 <section>
 <h2>K2 and the high peaks</h2>
-<p>In 2006 Dawn reported that Mohammad Khan and Mohammad Hussain of Machulu, with Nisar Hussain of Sadpara, were the first Balti climbers to reach the summit of K2, in 2004 [[dawn2006]]. Dawn’s 2014 list of Pakistani K2 summiters gives “Nisar Hussain and Mohammad Hussain (Chinese Expedition, July 27, 2004)” and “Mohammad Ali and Shaheen Baig (K2 International Expedition, July 28, 2004)”, but no Mohammad Khan [[dawn2014]] [[aaj2005]]. A 2021 climbing blog says that “Muhammad and Hussain (Little Hussain) both from Machulo village” reached the summit of K2 in 2004 [[everest2021]]. Together these suggest that Dawn’s “Mohammad Khan” is Muhammad Ali of Machulu, though no source says so directly. The same report names Ibrahim Rustam, born in Machulu, who had summited Gasherbrum II twice and Muztagh Ata and joined a 1995 Everest expedition [[dawn2006]].</p>
-<p>In 2023 the <em>Himalayan Journal</em> profiled Muhammad Hussain of Machulu, known as “Little Hussain”, who has carried out six high-altitude rescues, including on Broad Peak in 2021, and Muhammad Ali Machulu, with some thirty years of high-altitude work and five summits of Gasherbrum II [[hj78]]. In his own account in 2019, Little Hussain says he is from Machulo, trained at the village’s Green Mountain School and climbed with Ibrahim and Rustam [[pt_hussain2019]]; he began by carrying loads for a Korean women’s team on Gasherbrum II [[hj78]]. The 2021 blog identifies him as one of the 2004 K2 summiters [[everest2021]]; no official record confirms it.</p>
-<p>Muhammad Ali Machulu, described by the <em>Journal</em> as a school planner, argues that most of the money from Karakoram expeditions goes to Nepali guides and outfitters rather than to the Balti climbers who carry the loads [[hj78]].</p>
+<p>In 2006 Dawn reported that Mohammad Khan and Mohammad Hussain of Machulu, with Nisar Hussain of Sadpara, were the first Balti climbers to reach the summit of K2, in 2004. By then, Dawn added, ten of the village climbing school’s fifty or so graduates had climbed 8,000&nbsp;m peaks [[dawn2006]].</p>
+<p><b>Muhammad Hussain, “Little Hussain”.</b> His summit is well attested. Dawn’s 2014 list of Pakistani K2 summiters gives “Nisar Hussain and Mohammad Hussain (Chinese Expedition, July 27, 2004)” [[dawn2014]] [[aaj2005]], and in his own account in 2019 he describes leaving the top camp at 11&nbsp;pm and reaching the summit at 7:30&nbsp;am with the China–Tibet anniversary expedition [[pt_hussain2019]]. He says he began as an assistant cook in 1992 and trained at the village’s Green Mountain School; he climbed Masherbrum in 1998 with “Ibrahim and Rustam” of Machulu, Broad Peak in 2002, and Gasherbrum II in 2004. He was on the 2007 Broad Peak rescue team, on K2 with a Serbian team during the 2008 disaster, recovered a body from K2 in 2014 and fixed ropes for the 2018 K2 ski descent [[pt_hussain2019]]. The <em>Himalayan Journal</em> credits him with six high-altitude rescues, including on Broad Peak in 2021, and seven body recoveries; it dates his start to 1998, carrying loads for a Korean women’s team on Gasherbrum II [[hj78]].</p>
+<p><b>The second summiter.</b> Dawn’s 2006 report calls him Mohammad Khan; its 2014 list has no Mohammad Khan, but gives “Mohammad Ali and Shaheen Baig (K2 International Expedition, July 28, 2004)” [[dawn2006]] [[dawn2014]]. A 2021 climbing blog says “Muhammad and Hussain (Little Hussain) both from Machulo village” reached the summit in 2004, and credits this Muhammad with Gasherbrum II summits in 1998, 1999, 2007, 2013 and 2021, the recovery of the Austrian climber Markus Kronthaler’s body from Broad Peak in 2007, and two winter attempts on Nanga Parbat with Ali Sadpara [[everest2021]]. The <em>Himalayan Journal</em>’s Muhammad Ali Machulu also has five Gasherbrum II summits [[hj78]], and the Italian climber Simone Moro names a “Muhammad Khan, di Machulu” on a winter Nanga Parbat team [[moro]]. The evidence points to one man known by both names, but no source says so outright.</p>
+<p>Ibrahim Rustam, born in Machulu, joined a Pakistani expedition to Everest in 1995 and saw a climbing school in Kathmandu that inspired the one at home [[ffb2017]]. By 2006 he had summited Gasherbrum II twice and Muztagh Ata [[dawn2006]].</p>
+<p>Muhammad Ali Machulu, who has some thirty years of high-altitude work and is described by the <em>Journal</em> as a school planner, argues that most of the money from Karakoram expeditions goes to Nepali guides and outfitters rather than to the Balti climbers who carry the loads [[hj78]].</p>
 </section>
 
 <section>
 <h2>The climbing school</h2>
-<p>A climbing school was begun in Machulu in 1997 “on self-basis” by Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali and others, and was later named after the Basque climber Félix Iñurrategi, who died on Gasherbrum II in 2000 [[ffb2017]] [[zehra]]. By 2006 it had about fifty graduates [[dawn2006]]. Shamshair Ali, one of its founders, later coordinated the Felix Foundation from Machulu, “where I live”, as he wrote in 2010 [[schuh_talis]].</p>
+<p>A climbing school was begun in Machulu in 1997 “on self-basis” by Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali and others, and was later named after the Basque climber Félix Iñurrategi, who died on Gasherbrum II in 2000 [[ffb2017]] [[zehra]]. By 2006 it had about fifty graduates, trained by the Spanish instructor Tasio Alwaro among others [[dawn2006]]. Shamshair Ali, one of its founders, later coordinated the Felix Foundation from Machulu, “where I live”, as he wrote in 2010 [[schuh_talis]].</p>
 <p>The Felix Foundation Baltistan, based in Machulu and supported from the Basque Country, grew out of that friendship. It has run teacher training, a women’s training centre opened in 2007, higher-education grants and a guest house [[ffbabout]] [[zehra]] [[ffb2017]]. In 2017 the Swiss Sherpa Foundation trained porters from the Hushe valley [[swisssherpa]].</p>
 </section>
 """,
@@ -305,10 +336,24 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
  "Visiting Machulu",
  "Machulu is reached by road from Khaplu, and it is the starting point of the Machulo La trek, sold as the easiest way to see K2.",
  """
-<section>
+<section class="plan" aria-labelledby="plan-h">
+<h2 id="plan-h">Plan your trip</h2>
+<div class="glance">
+  <div><h3>When to go</h3><p>Apricot blossom in early April; the Machulo La trek June to September. Summer storms can bring flash floods and block the road [[kordan]] [[apricot_la]] [[trekkk]] [[icimod]]. <a href="#when">More</a></p></div>
+  <div><h3>Getting there</h3><p>Fly Islamabad to Skardu (flights depend on weather), then about four hours by road via Khaplu [[apricot_la]] [[machulocompk]]. <a href="#getting-there">Route</a></p></div>
+  <div><h3>Where to stay</h3><p>The Felix Foundation guest house in the village, or a hotel in Khaplu, 15&nbsp;km away [[ffb2017]] [[machulocompk]] [[apricot_day]].</p></div>
+  <div><h3>What it costs</h3><p>Operators charge USD&nbsp;1,100–1,600 for a Machulo La package, and USD&nbsp;130–150 for a guided day in the village from Khaplu [[skardutrekkers]] [[apricot_la]] [[apricot_day]].</p></div>
+  <div><h3>Permits and guides</h3><p>Disputed. Some sources say no permit is needed; others list a park fee and a licensed guide. <a href="#permits">What each source says</a></p></div>
+  <div><h3>Money and signal</h3><p>No reliable source covers mobile coverage or card payments. One 2025 travel guide advises carrying cash and says mobile internet is limited [[realpk]].</p></div>
+  <div><h3>Health</h3><p>A government Basic Health Unit is in the village; in 2023–24 a doctor attended two or three days a week [[osm_bhu]] [[lurralde]].</p></div>
+  <div><h3>Respect</h3><p>Machulu is a Noorbakhshi Muslim village. A travel site says non-Muslims are not admitted inside the khanqah; ask before entering [[ffb2017]] [[visitin]].</p></div>
+</div>
+</section>
+
+<section id="getting-there">
 <h2>Getting there</h2>
 <p>From Skardu, Machulu is about four hours by road [[machulocompk]]. The road to Khaplu takes three to four hours. From Khaplu the road crosses the Shyok at the Saling bridge into the Hushe valley, and Machulu is about 15&nbsp;km, or half an hour, further on [[apricot_day]] [[jasmine]] [[ffb2017]]. Some sources give about 10&nbsp;km. A 2017 travelogue describes reaching an upper part of the village on foot [[herald2017]].</p>
-<p>Tour operators sell day trips from Khaplu for the apricot orchards and views [[apricot_day]]. The Felix Guest House, run by the Felix Foundation, takes visitors and trekkers [[machulocompk]].</p>
+<p>Flights from Islamabad to Skardu are often cancelled in bad weather; operators then fall back on a long drive via Chilas [[apricot_la]]. Tour operators sell day trips from Khaplu for the apricot orchards and views [[apricot_day]]. The Felix Foundation runs a guest house in the village that takes visitors and trekkers [[ffb2017]] [[machulocompk]].</p>
 </section>
 
 <section>
@@ -318,18 +363,19 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
 
 <section>
 <h2>The Machulo La trek</h2>
-<p>Above the village, the Machulo La pass and ridge give a view of K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum [[wiki_mla]]. The route climbs through the village’s summer pastures [[apricot_la]] [[machulocompk]].</p>
+<p>Above the village, the Machulo La pass and ridge give a view of K2, Broad Peak, the Gasherbrums, K6 and K7; Masherbrum comes into view by walking along the ridge to the southeast. Wikipedia also lists Nanga Parbat, which this site doubts [[wiki_mla]]. The route climbs through the village’s summer pastures [[apricot_la]] [[machulocompk]]. Machulo Treks &amp; Tours, a local operator, says its founders Shamshair Ali and Akhon Ibrahim explored the viewpoint in 1994 and first led visitors there in 1995 [[machulocompk]].</p>
 <div class="tw"><table class="stack">
 <thead><tr><th>Height given</th><th>Source</th></tr></thead>
 <tbody>
 <tr><td>4,300 m (a mapped pass point)</td><td>[[osm_pass]]</td></tr>
-<tr><td>4,500 m</td><td>[[pktraveler]]</td></tr>
+<tr><td>4,100 m and 5,200 m</td><td>[[trekkk]]</td></tr>
+<tr><td>4,500 m (from a page that also routes the trek into Ladakh’s Nubra Valley, so unreliable)</td><td>[[pktraveler]]</td></tr>
 <tr><td>4,700–4,800 m</td><td>[[machulocompk]]</td></tr>
 <tr><td>About 5,000 m</td><td>[[wiki_mla]]</td></tr>
 <tr><td>5,071 m</td><td>[[jasmine]]</td></tr>
 <tr><td>4,900 m and 5,200 m</td><td>[[apricot_la]]</td></tr>
 </tbody></table></div>
-<p class="muted">Elevation data at both mapped positions of the pass give about 4,300&nbsp;m [[srtm]]; the higher figures may refer to the ridge-top viewpoint. The heights differ because sources measure the pass, the viewpoint and the camps. The local operator Machulo Treks &amp; Tours says its founders first explored the viewpoint in 1994 [[machulocompk]].</p>
+<p class="muted">No surveyed height has been published. OpenStreetMap and Wikipedia place the pass about 2.3&nbsp;km apart, and terrain data give about 4,300&nbsp;m at both points [[osm_pass]] [[wiki_mla]] [[srtm]]; the higher figures probably refer to the ridge-top viewpoint. GeoNames lists the pass as “Muchilu La” [[geonames]].</p>
 </section>
 
 <section id="how-long">
@@ -343,13 +389,17 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
 <tr><td>3</td><td>Machulo La viewpoint</td><td>4,900–5,200&nbsp;m</td></tr>
 <tr><td>4</td><td>Back down to Machulu, about six hours</td><td>2,600&nbsp;m</td></tr>
 </tbody></table></div>
-<p>The local operator Machulo Treks &amp; Tours does it in two days: up to one camp at Qoli Brangsa (about 4,300&nbsp;m), then the viewpoint (4,700–4,800&nbsp;m) and back, after a night in the Felix Foundation guest house in the village [[machulocompk]]. Apricot Tours rates the trek “moderate to difficult”, needing fitness and acclimatisation, and notes that camps lie close to where Machulu’s people keep their cattle in summer [[apricot_la]].</p>
+<p>The local operator Machulo Treks &amp; Tours does it in two days: up to one camp at Qoli Brangsa (about 4,300&nbsp;m), then the viewpoint (4,700–4,800&nbsp;m) and back, after a night in the Felix Foundation guest house in the village [[machulocompk]]. Apricot Tours rates the trek “moderate to difficult”, needing fitness and acclimatisation, and notes that its second camp lies close to where Machulu’s people keep their cattle in summer [[apricot_la]].</p>
 </section>
 
-<section>
-<h2>When to go, permits and guides</h2>
-<p>Operators run the trek in summer, June to September, with scheduled departures from late June [[apricot_la]] [[trekkk]]. Day visits to the village are offered all year, with apricot blossom in spring and orchard colour in autumn [[apricot_day]] [[machulocompk]].</p>
-<p>Sources disagree on permits. A Skardu operator describes Machulo La as an “open area” with no restricted-zone permit, and Dawn reported in 2026 that foreign tourists in open-zone areas do not need permits [[trekkk]] [[dawn2026]]. But Wikipedia places the pass inside Central Karakoram National Park, the park’s visitor guide says the “Hushe approach to Masherbrum” is in its core zone, where a park fee of about PKR&nbsp;2,000 per foreign trekker applies, and the local operator Machulo Treks &amp; Tours lists a park permit in its package [[wiki_mla]] [[cknp2026]] [[machulocompk]]. Apricot Tours lists a licensed guide as a “government requirement” and says paperwork in Skardu can take up to two days [[apricot_la]]. Rules change: confirm with a licensed operator or the Gilgit-Baltistan tourism department before you go.</p>
+<section id="when">
+<h2>When to go</h2>
+<p>Operators run the trek in summer, June to September, with scheduled departures from late June [[apricot_la]] [[trekkk]]. Village day tours are priced separately for winter, spring, summer and autumn [[apricot_day]]. The apricot blossom comes in early April: a 2026 photography tour scheduled “sunrise among apricot blossoms” in Machulu on 3 April [[kordan]]. Autumn turns the orchards gold and red [[machulocompk]].</p>
+</section>
+
+<section id="permits">
+<h2>Permits and guides</h2>
+<p>Sources disagree on permits. A Skardu operator describes Machulo La as an “open area” with no restricted-zone permit, and Dawn reported in 2026 that foreign tourists in open-zone areas do not need permits [[trekkk]] [[dawn2026]]. But Wikipedia places the pass inside Central Karakoram National Park, and the local operator Machulo Treks &amp; Tours lists a park permit in its package [[wiki_mla]] [[machulocompk]]. No official park map confirming this has been found. A park visitor guide of uncertain authorship says the “Hushe approach to Masherbrum” is in the core zone; that the permit itself is free, with a fee of about PKR&nbsp;2,000 per foreign trekker and half that for Pakistanis, paid at the Hushe checkpoint; and that solo trekking is not allowed there [[cknp2026]]. Dawn reported in February 2026 that trekking visas are issued only after permits are obtained through Pakistani tour operators [[dawn_visa2026]]. Apricot Tours lists a licensed guide as a “government requirement” and says paperwork in Skardu can take up to two days [[apricot_la]]. Rules change: confirm with a licensed operator or the Gilgit-Baltistan tourism department before you go.</p>
 </section>
 
 <section>
@@ -360,9 +410,9 @@ page("/visit/", "Visiting Machulu and the Machulo La K2 viewpoint trek | machulu
  hero=("harvest-path-peaks", "A path between harvested fields beneath the Karakoram peaks in Machulu"), kind="Article",
  schema=[{"@type": "TouristAttraction", "@id": SITE + "/visit/#machulo-la", "name": "Machulo La",
    "alternateName": ["Machulu La", "Machulo La K2 viewpoint", "K2 viewpoint (Machulo La)"],
-   "description": "Pass and ridge above Machulu village in Central Karakoram National Park, reached on a 2–4 day trek, with a view of K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum.",
+   "description": "Pass and ridge above Machulu village, reached on a 2–4 day trek, with a view of K2, Broad Peak, the Gasherbrums, K6 and K7, and of Masherbrum from further along the ridge.",
    "geo": {"@type": "GeoCoordinates", "latitude": 35.2712, "longitude": 76.3440},
-   "containedInPlace": {"@type": "Place", "name": "Central Karakoram National Park", "sameAs": "https://en.wikipedia.org/wiki/Central_Karakoram_National_Park"},
+   "containedInPlace": {"@id": SITE + "/#machulu"},
    "sameAs": ["https://en.wikipedia.org/wiki/Machulo_La", "https://www.openstreetmap.org/node/9772909018"],
    "touristType": "Trekkers", "url": SITE + "/visit/"}])
 
@@ -374,34 +424,54 @@ page("/today/", "Life in Machulu today: water, power, schools, health and hazard
  """
 <section>
 <h2>Land and orchards</h2>
-<p>Machulu stands on the right (west) bank of the lower Hushe, at about 35.242°&nbsp;N, 76.398°&nbsp;E [[osm_village]] [[schuh]]. Talis lies about a kilometre to the north [[schuh_talis]], and the mouth of the Saltoro valley is across the river [[lp1993]]. Machulu is one of the warmer, southern villages of the valley, where apricot orchards dominate, “along with many other fruit trees such as apple and cherry trees” [[lurralde]].</p>
+<p>Machulu stands on the right (west) bank of the lower Hushe, at about 35.242°&nbsp;N, 76.398°&nbsp;E [[osm_village]] [[gaz1890]] [[swift1990]]. Talis lies about a kilometre to the north [[schuh_talis]], and the mouth of the Saltoro valley is across the river [[lp1993]]. Machulu is one of the warmer, southern villages of the valley, where apricot orchards dominate, “along with many other fruit trees such as apple and cherry trees” [[lurralde]].</p>
 </section>
 
 <section>
 <h2>Water</h2>
 <p>A new irrigation pipe system has improved the fields, but in 2023–24 running water still did not reach homes: women carried glacier-fed water in jerrycans [[lurralde]]. In summer 2023, NPR found villagers sharing stream water on a rota [[npr2023]].</p>
-<p>Machulu is also a site of glacier grafting, an old Balti practice of “planting” ice to store water. In 2018 a University of Baltistan team used drones to study a planted glacier in the village [[pt_graft2018]], and in 2023 UNDP’s coordinator in Baltistan said grafting is carried out in Machulo every year [[pt_graft2023]]. NPR’s report places the most successful grafting in another village, Chunda, so the results in Machulu are not yet clear [[npr2023]].</p>
+<p>Machulu is also a site of glacier grafting, an old Balti practice of “planting” ice to store water. In 2018 a University of Baltistan team used drones to study a planted glacier in the village [[pt_graft2018]], and in 2023 UNDP’s Baltistan coordinator, Rashid Ahmed, said grafting is carried out “with UNDP support” every year in Machulo, Chanda, Kwardu and Hussainabad [[pt_graft2023]]. NPR’s 2023 report, which featured grafting in Chunda, found Machulo’s villagers still rationing stream water; one elder hoped to try building an ice stupa that autumn [[npr2023]]. No independent study has yet confirmed how well grafting works in Machulu.</p>
 </section>
 
 <section>
 <h2>Power</h2>
-<p>In July 2018 residents of Saling and Machulo blocked the road over long power cuts [[pt_power1]]. Local reports then described the old Balegon power house as the only supply for the whole union council of Machulo, which they put at more than 10,000 people [[pt_power2]]. A 2024 study names a hydroelectric station at Marzigon as the source, with frequent outages [[lurralde]]; the two may be the same plant.</p>
+<p>In July 2018 residents of Saling and Machulo blocked the road over long power cuts [[pt_power1]]. Local reports then described the Balegon power house, its machines “dilapidated”, as the only supply for the whole union council of Machulo, which they put at more than 10,000 people [[pt_power2]]. A 2024 study names a hydroelectric station at Marzigon as the source, with frequent outages [[lurralde]]; the two may be the same plant.</p>
 </section>
 
 <section>
 <h2>Schools and health</h2>
-<p>Planning-department data on OpenStreetMap lists a Boys High School Machulo and a Government Model School in Khadi [[osm_school]] [[whatschool]]. The village school traces back to the primary school founded by Ali Musa in the 1950s [[pt2016]]. Four Machulu schools took part in a five-year, Australian-funded school-improvement project of the Aga Khan Foundation and Aga Khan University, which reported its results in 2015 [[pt2015]]. In January 2018 the union council’s education committee and parents protested that teachers were not holding winter classes [[pt_edu2018]]. Munawar Public School and a women’s training centre were set up with the Felix Foundation [[zehra]] [[ffb2017]].</p>
-<p>The village has a government Basic Health Unit [[osm_bhu]]. In 2023–24 a doctor attended two or three times a week, and there is no hospital in the valley [[lurralde]].</p>
+<p>Planning-department data on OpenStreetMap lists a Boys High School Machulo (school ID 63015, start date 1980) and a Government Model School in Khadi [[osm_school]] [[whatschool]]. The village school traces back to the primary school founded by Ali Musa in the 1950s [[pt2016]]. The provincial development programme funds the upgrade of the middle school to a high school (approved 2019) and of High School Machulu to a higher secondary school (approved 2022) [[adp2425]]; these may be different schools, and the dates do not yet fit together. The high school teaches girls as well as boys for the matriculation exams [[pt_edu2018]]. Four Machulu schools took part in a five-year, Australian-funded school-improvement project of the Aga Khan Foundation and Aga Khan University, which reported its results in 2015 [[pt2015]]. In January 2018 the union council’s education committee and parents protested that the high school had not arranged winter tuition for its grade 9 and 10 pupils [[pt_edu2018]]. Teachers from Munawar Public School Machulo took part in the Felix Foundation’s training [[ffb2017]]. In 2023 a US charity, Iqra Fund, began a partnership with a government school in Machulu [[mtoutlaw]].</p>
+<p>The village has a government Basic Health Unit [[osm_bhu]]. In 2023–24 a doctor attended two or three times a week, and there is no hospital in the valley. One interviewee credited ultrasound machines, introduced around 2018–19, with ending child and maternal deaths; that is a personal account, not audited data [[lurralde]]. A small dispensary at “Khari Machulu” is proposed but not yet approved [[adp2425]].</p>
+</section>
+
+<section>
+<h2>Public works</h2>
+<p>The Gilgit-Baltistan government’s annual development programmes name Machulu, under four spellings, in at least ten schemes [[adp2425]]:</p>
+<div class="tw"><table class="stack">
+<thead><tr><th>Scheme</th><th>Status in the 2024–25 programme</th></tr></thead>
+<tbody>
+<tr><td>140&nbsp;m concrete bridge over the Hushe River, Machulu to Haldi</td><td>Approved October 2018, Rs&nbsp;319.1&nbsp;m; Rs&nbsp;318.9&nbsp;m spent by June 2024</td></tr>
+<tr><td>Middle school upgraded to high school</td><td>Approved February 2019</td></tr>
+<tr><td>High School Machulu upgraded to higher secondary</td><td>Approved November 2022, Rs&nbsp;20&nbsp;m; Rs&nbsp;7&nbsp;m spent</td></tr>
+<tr><td>Women’s vocational centre at Macholo</td><td>Approved May 2023, shared with five other villages</td></tr>
+<tr><td>Flood protection bund for Talis, Machulu, Balegon and other villages</td><td>Approved October 2022, Rs&nbsp;17&nbsp;m; Rs&nbsp;6.5&nbsp;m spent</td></tr>
+<tr><td>Irrigation channel from Machulu through Khaney towards Balegon, and its feasibility study</td><td>Proposed, not yet approved</td></tr>
+<tr><td>Dispensary at Khari Machulu</td><td>Proposed, not yet approved</td></tr>
+<tr><td>Link road “Macholu Lah and Ghursay”</td><td>Approved September 2016</td></tr>
+<tr><td>Tehsil offices at Macholo-Talis</td><td>Listed under Constituency 24 by the Chief Minister’s directive</td></tr>
+</tbody></table></div>
+<p class="muted">A further scheme builds 3&nbsp;km of road from the Saling bridge to Macholo [[adp2324]]. What “Macholu Lah” refers to, and whether a tehsil has been created at Machulu, are not yet known.</p>
 </section>
 
 <section>
 <h2>Community</h2>
+<p>The Felix Foundation Baltistan, a local partner of Basque supporters, runs a teacher-training centre in the village, the Professional Development Center Machulo, which hosted an eleven-day course for 24 teachers from ten schools in 2017, and a guest house [[ffb2017]]. The Basque Baltistan Fundazioa began women’s committees in 2006 and created the Machulo Women’s Training Centre from a 2007 project; by 2014 there were centres in eight valley villages, and its local partner ran free buses for students [[zehra]].</p>
 <p>A village welfare association, Anjuman Falah o Behbood Machulo, has had Facho Sharif Khan as its general secretary since 2021 [[fst]]. Students from the village in Islamabad organise as the Mashabrum Student Community (Machulo), which ran a clean-up hike in 2018 [[pt_msc2018]].</p>
 </section>
 
 <section>
 <h2>Hazards</h2>
-<p>Machulu’s recorded disasters come from its own stream, not from glacial lakes: debris flows and flash floods on the Machulo Nallah in 2002, 2008, 2011 and 2012, and a flood in July 2022 [[icimod]] [[undp]]. No glacier or lake is mapped in its catchment [[osm_village]]. Researchers were told that the valley’s western slope, where most villages and the road stand, is the most unstable [[lurralde]], and the road can be blocked by landslides above Machulu [[mock2002]]. In August 2010 a mudflow destroyed more than fifty houses in neighbouring Talis [[schuh_talis]].</p>
+<p>Machulu’s recorded disasters come from its own stream, not from glacial lakes: debris flows and flash floods on the Machulo Nallah in 2002, 2008, 2011 and 2012, and a flood in July 2022 [[icimod]] [[undp]]. Mapped glaciers in the valley lie well to the north, and the UNDP glacial-lake project lists the 2022 event outside its monitored valleys [[osm_glacier]] [[undp]]. Researchers were told that the valley’s western slope, where most villages and the road stand, is the most unstable [[lurralde]], and the road can be blocked by landslides above Machulu [[mock2002]]. On 7 August 2010 a mudflow in neighbouring Talis killed fifteen people and destroyed more than fifty houses [[schuh_talis]]. In summer 2025 floods collapsed the Haldi bridge across the river; a local damage report did not name Machulu [[wwf2025]] [[pt_flood2025]].</p>
 </section>
 
 <section>
@@ -461,9 +531,9 @@ page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.
 # ---- faq
 FAQ = [
  ("where", "Where is Machulu?",
-  "Machulu is a village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, at about 35.242° N, 76.398° E. It sits on the right (west) bank of the Hushe River, about 15&nbsp;km by road from Khaplu, the district headquarters [[osm_village]] [[apricot_day]] [[schuh]]."),
+  "Machulu is a village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, at about 35.242° N, 76.398° E. It sits on the right (west) bank of the Hushe River, about 15&nbsp;km by road from Khaplu, the district headquarters [[osm_village]] [[gaz1890]] [[apricot_day]]."),
  ("spelling", "Are Machlu, Machulo and Machulu the same place?",
-  "Yes. The same village is written Machulu, Machulo, Machlu, Machollo and Machalu in English, Machilu in colonial records and مچلو in Urdu. Dawn uses Machlu; Pakistan’s archaeology department and OpenStreetMap use Machulo [[dawn2015]] [[doam]] [[osm_village]] [[gaz1890]]. This site uses Machulu, as Thomson did in 1847. It is not Machil (Machhal) valley in Kupwara, Indian-administered Kashmir, nor the village of Machulo in Kachin State, Myanmar."),
+  "Yes. The same village is written Machulu, Machulo, Machlu, Machollo and Machalu in English, Machilu in colonial records and مچلو in Urdu. Dawn uses Machlu, and its Urdu service writes مچلو; Pakistan’s archaeology department and OpenStreetMap use Machulo [[dawn2015]] [[dawnnews_urdu]] [[doam]] [[osm_village]] [[gaz1890]]. This site uses Machulu, as Thomson did in 1847. It is not Machil (Machhal) valley in Kupwara, Indian-administered Kashmir, nor the village of Machulo in Kachin State, Myanmar."),
  ("valley", "Is Machulu a valley?",
   "Machulu is a village, but it lies in its own side valley, cut by the Machulo Nallah stream where it meets the Hushe River. Travel sites call this the “Machlu valley” or “Machulo valley”. It covers about 32.5&nbsp;km² and is part of the larger Hushe valley [[icimod]] [[lurralde]] [[apricot_day]]."),
  ("getting", "How do I get to Machulu from Skardu?",
@@ -471,27 +541,27 @@ FAQ = [
  ("altitude", "What is the altitude of Machulu?",
   "About 2,600&nbsp;m (8,600&nbsp;ft) above sea level. The 1890 Gazetteer of Kashmir and Ladak gives 8,600&nbsp;ft, a tour operator gives 2,600&nbsp;m, and satellite terrain data give 2,637&nbsp;m at the village centre [[gaz1890]] [[apricot_la]] [[srtm]]. Fields and houses climb the slope above that."),
  ("k2", "Can you see K2 from Machulu?",
-  "Not from the village itself. K2 is seen from Machulo La, the pass and ridge above Machulu, two to four days’ walk up and back. From there trekkers see K2, Broad Peak, Gasherbrum I–IV, K6, K7 and Masherbrum. From the village you can see Masherbrum and the Haldi Cones [[wiki_mla]] [[apricot_la]] [[apricot_day]]."),
+  "Not from the village itself. K2 is seen from Machulo La, the pass and ridge above Machulu, two to four days’ walk up and back. From there trekkers see K2, Broad Peak, the Gasherbrums, K6 and K7, and Masherbrum from further along the ridge. From the village you can see Masherbrum and the Haldi Cones [[wiki_mla]] [[apricot_la]] [[apricot_day]]."),
  ("trek", "How long and how hard is the Machulo La trek?",
-  "Two to four days on foot from Machulu, or 9 to 12 days as a package from Islamabad. Camps are at Khadi Broq (about 3,800&nbsp;m) and Qouli Brangsa (4,150–4,300&nbsp;m). Stated heights for the viewpoint range from 4,300 to 5,200&nbsp;m. One operator rates it “moderate to difficult” and acclimatisation matters [[apricot_la]] [[machulocompk]] [[srtm]]. <a href=\"/visit/#how-long\">Day by day</a>."),
+  "Two to four days on foot from Machulu, or 9 to 12 days as a package from Islamabad. Camps are at Khadi Broq (about 3,800&nbsp;m) and Qouli Brangsa (4,150–4,300&nbsp;m). Terrain data put the mapped pass at about 4,300&nbsp;m; operators quote 4,100 to 5,200&nbsp;m for the pass or viewpoint. Packages cost about USD&nbsp;1,100–1,600. One operator rates it “moderate to difficult” and acclimatisation matters [[apricot_la]] [[machulocompk]] [[srtm]] [[trekkk]] [[skardutrekkers]]. <a href=\"/visit/#how-long\">Day by day</a>."),
  ("when", "When is the best time to visit Machulu?",
-  "For the Machulo La trek, summer: operators run it from June to September, with departures from late June. For the village, spring brings apricot blossom and autumn turns the orchards gold and red. Summer, the monsoon season, also brings a risk of flash floods and debris flows on the Machulo Nallah, and landslides can block the road [[apricot_la]] [[trekkk]] [[machulocompk]] [[icimod]] [[mock2002]]."),
+  "For the Machulo La trek, summer: operators run it from June to September, with departures from late June. For the village, the apricot blossom comes in early April and autumn turns the orchards gold and red [[kordan]]. Summer, the monsoon season, also brings a risk of flash floods and debris flows on the Machulo Nallah, and landslides can block the road [[apricot_la]] [[trekkk]] [[machulocompk]] [[icimod]] [[mock2002]]."),
  ("permit", "Do you need a permit to trek Machulo La?",
-  "Sources disagree. A Skardu operator calls Machulo La an “open area” with no restricted-zone permit, and Dawn reported in 2026 that foreigners need no permit in open-zone areas. But the pass is placed inside Central Karakoram National Park, where a park fee of about PKR&nbsp;2,000 per foreign trekker applies in the core zone, and operators include a park permit and a licensed guide in their packages. Confirm with a licensed operator or the Gilgit-Baltistan tourism department [[trekkk]] [[dawn2026]] [[wiki_mla]] [[cknp2026]] [[machulocompk]] [[apricot_la]]."),
+  "Sources disagree. A Skardu operator calls Machulo La an “open area” with no restricted-zone permit, and Dawn reported in 2026 that foreigners need no permit in open-zone areas. But Wikipedia places the pass inside Central Karakoram National Park, though no official map confirms it. A park visitor guide says the permit is free and the core-zone fee is about PKR&nbsp;2,000 per foreign trekker (half for Pakistanis), and operators include a park permit and a licensed guide in their packages. Confirm with a licensed operator or the Gilgit-Baltistan tourism department [[trekkk]] [[dawn2026]] [[wiki_mla]] [[cknp2026]] [[machulocompk]] [[apricot_la]]."),
  ("stay", "Where can you stay in Machulu?",
-  "The Felix Guest House, run by the Felix Foundation in the village, is the usual base for visitors and Machulo La trekkers. Many visitors stay in Khaplu, 15&nbsp;km away, and come for the day [[machulocompk]] [[apricot_day]]."),
+  "The Felix Foundation runs a guest house in the village, the usual base for visitors and Machulo La trekkers. Many visitors stay in Khaplu, 15&nbsp;km away, and come for the day [[ffb2017]] [[machulocompk]] [[apricot_day]]. <a href=\"/visit/\">Plan your trip</a>."),
  ("known", "What is Machulu known for?",
   "Apricot orchards, dried apricots and apricot-kernel oil; the 19th-century Khanqah-e-Mualla; its mountaineers and porters, including some of the first Balti climbers to summit K2 (2004); and the Machulo La trek to a view of K2 [[lurralde]] [[doam]] [[dawn2006]] [[wiki_mla]]."),
  ("people", "What language do people speak in Machulu, and what is their religion?",
   "Balti, a Tibetic language. Like the rest of the Hushe valley, the village follows the Noorbakhshi tradition of Islam, and its religious centre is the Khanqah-e-Mualla [[ffb2017]] [[noorb2018]]."),
  ("population", "What is the population of Machulu?",
-  "The last published counts are 1,119 people at the census of about 1951 and 1,255 in about 1961. Recent informal estimates put it at roughly 5,000, making it the largest village in the Hushe valley. No recent census figure for the village has been published [[schuh]] [[lurralde]] [[frogs]]."),
+  "The last published counts are 1,119 people at the census of about 1951 and 1,255 in about 1961. Recent informal estimates put it at 4,000 to 5,000, making it the largest village in the Hushe valley. No recent census figure for the village has been published; Ghanche District had 157,822 people in 2023 [[schuh]] [[lurralde]] [[frogs]] [[gbglance]]."),
  ("khanqah", "What is the Khanqah-e-Mualla in Machulu?",
   "A 19th-century Noorbakhshi khanqah (a prayer and gathering hall) of stone and timber at the centre of the old village. Pakistan’s Department of Archaeology &amp; Museums lists it as site 8198 [[doam]]. <a href=\"/khanqah-e-mualla/\">Read more</a>."),
  ("climbers", "Have climbers from Machulu summited K2?",
-  "Yes, two by most accounts, both in July 2004: Muhammad Hussain, known as “Little Hussain”, and Muhammad Ali. Dawn reported in 2006 that two Machulu men were among the first Balti climbers to summit K2; Dawn’s 2014 list gives Mohammad Hussain (27 July 2004) and Mohammad Ali (28 July 2004), and a 2021 climbing blog names both as from Machulo. Dawn’s 2006 article calls the second man Mohammad Khan. The village has had a climbing school since 1997 [[dawn2006]] [[dawn2014]] [[everest2021]]. <a href=\"/mountaineering/\">Machulu’s climbers</a>."),
+  "Yes. Muhammad Hussain, known as “Little Hussain”, reached the summit on 27 July 2004 with a Chinese expedition; Dawn’s list of Pakistani summiters and his own account agree. Dawn reported in 2006 that a second Machulu man, Mohammad Khan, also summited, among the first Balti climbers to do so. He is probably the Mohammad Ali on Dawn’s 2014 list (28 July 2004), but no source says so outright. The village has had a climbing school since 1997 [[dawn2014]] [[pt_hussain2019]] [[dawn2006]] [[everest2021]] [[ffb2017]]. <a href=\"/mountaineering/\">Machulu’s climbers</a>."),
  ("hazards", "Is Machulu prone to floods?",
-  "Yes, in summer. The Machulo Nallah has had debris flows and flash floods in 2002, 2008, 2011, 2012 and 2022. A 2010 mudflow also struck neighbouring Talis [[icimod]] [[undp]] [[schuh_talis]]. <a href=\"/today/\">Life in Machulu today</a>."),
+  "Yes, in summer. The Machulo Nallah has had debris flows and flash floods in 2002, 2008, 2011, 2012 and 2022. A 2010 mudflow killed fifteen people in neighbouring Talis, and 2025 floods collapsed the Haldi bridge across the river [[icimod]] [[undp]] [[schuh_talis]] [[wwf2025]]. <a href=\"/today/\">Life in Machulu today</a>."),
  ("machlovi", "What does the surname Machlovi mean?",
   "“From Machulu”. Machlovi is a family name taken from the village. The family’s story is on <a href=\"https://machlovi.com/\">machlovi.com</a> [[family]]."),
 ]
@@ -561,7 +631,7 @@ page("/sources/", "Machulu sources: what the public record says | machulu.com",
  _toc_html + _html, kind="CollectionPage")
 
 # ---------------------------------------------------------------- render
-CSS_VER = "2"
+CSS_VER = "3"
 def render(p):
     used = []
     def cite(m):

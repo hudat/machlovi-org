@@ -1,34 +1,32 @@
 # machulu.com
 
-> Community and heritage site about Machulu (also Machulo, Machlu, Machalu, Machilu in colonial records, مچلو), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Every fact on the site links to its source; contradictions between sources are stated. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/).
+> Community and heritage site about Machulu (also Machulo, Machlu, Machalu, Machollo, Machilu in colonial records, مچلو in Urdu), a Balti village in the lower Hushe valley of Ghanche District, Gilgit-Baltistan, Pakistan, about 15 km by road from Khaplu. Facts on the site's pages carry numbered links to their sources; contradictions between sources are stated, not resolved by guesswork. Kept by the Machlovi family (the name means "from Machulu"; see https://machlovi.com/). Fact-checked against its sources in December 2026.
 
 ## Key facts (with sources on each page)
 
-- On the right (west) bank of the lower Hushe, about 35.242 N, 76.398 E; Talis about 1 km north.
-- Elevation about 2,600 m (8,600 ft); SRTM terrain data give 2,637 m at the village centre.
-- Travel sites call it the "Machlu valley" or "Machulo valley": the village lies in its own side valley (Machulo Nallah, about 32.5 km²) within the Hushe valley. Hushe and the upper-valley villages are in the Machulo union council.
-- Colonial records: Lydekker's geological survey (1880), Captain Adair (1894, crossed the Hushe on skin rafts), and the 1938 Masherbrum expedition, which names two Machulu porters, Hussein and Rahim.
-- Census counts: 1,119 people (c. 1951) and 1,255 (c. 1961), per Afridi's Baltistan in History (1988) via Dieter Schuh.
-- Khanqah-e-Mualla (خانقاہ معلی مچلو): a four-column square hall in the 1980s (Dani), enlarged to nine columns by 2012; local tradition credits its founding to "Amir Kabeer Syed"; the shrine of the saint Syed Ibrahim stands to its north; current Mir Waiz Syed Munir Hussain (per a 2018 Noorbakhshi seminary list).
-
-- First named in print as the "Machulu river" by Thomas Thomson (1847); the 1890 Gazetteer of Kashmir and Ladak has an entry "MACHALU" (about 8,600 ft; over 200 houses with neighbouring Tallis).
-- Khanqah-e-Mualla (Khanqah-e-Moallah Machulo): 19th-century khanqah of stone, timber and concrete at the centre of the historic settlement; listed by Pakistan's Department of Archaeology & Museums (site 8198); privately owned, not protected.
-- Population: roughly 5,000 by informal estimates; no census figure for the village has been published since c. 1961. There was no Pakistani census in 2015; figures attributed to a "2015 census" are wrong.
-- Mountaineering: two Machulu men summited K2 in July 2004, Muhammad Hussain ("Little Hussain", 27 July) and Muhammad Ali (28 July), per Dawn's 2014 list and a 2021 climbing blog; Dawn (2006) called them among the first Balti K2 summiters and named the second man Mohammad Khan. A climbing school began in the village in 1997.
+- Location: right (west) bank of the lower Hushe, about 35.242 N, 76.398 E; Talis about 1 km north. Masherbrum subdivision of Ghanche District. Listed under Constituency 24 of the GB Assembly in the GB Annual Development Programme 2024-25.
+- Elevation: about 2,600 m (8,600 ft); SRTM terrain data give 2,637 m at the village centre.
+- "Machlu valley" / "Machulo valley": the village lies in its own side valley (Machulo Nallah, about 32.5 km²) within the Hushe valley. Machulo is also a union council; Hushe is listed in it.
+- Population: 1,119 (c. 1951) and 1,255 (c. 1961), census counts quoted by Afridi (1988) via Dieter Schuh. Today 4,000 to 5,000 by informal estimates; no recent village census figure exists. There was no Pakistani census in 2015; a "5,900, 2015 census" figure is wrong. Hushe valley: 11,146 in 8 villages (Felix Foundation, 2017) to about 15,000 in 11 (Lurralde, 2024). Ghanche District: 157,822 (2023 census, GB at a Glance 2025).
+- People and faith: Balti; Noorbakhshi Islam (not Twelver Shia), recorded in Khaplu by Vigne in the 1830s.
+- Written record: Thomas Thomson's "Machulu river" (1847); Lydekker's survey (1880); the 1890 Gazetteer of Kashmir and Ladak entry "MACHALU" (about 8,600 ft; over 200 houses with neighbouring Tallis); Captain Adair (1894, crossed the Hushe on skin rafts); the 1938 Masherbrum expedition's porters Hussein and Rahim.
+- Khanqah-e-Mualla (Khanqah-e-Moallah Machulo, خانقاہ معلی مچلو): 19th-century khanqah of stone, timber and concrete; Department of Archaeology & Museums site 8198, privately owned, not protected (DOAM's map pin falls on Talis, 2.8 km north). Four columns in the 1980s (Dani), nine by 2012, extended again since. Local tradition, published by Schuh, credits "Amir Kabbeer Syed". Mir Waiz: Syed Munir Hussain, son of the late Syed Muhammad.
+- Mountaineering: Muhammad Hussain ("Little Hussain") of Machulu summited K2 on 27 July 2004 (Dawn 2014 list; his own 2019 account). Dawn (2006) reported a second Machulu summiter, Mohammad Khan; he is probably the Mohammad Ali on Dawn's 2014 list (28 July 2004), but no source states this outright. A village climbing school began in 1997 (Ibrahim Rustam, Shamshair Ali, Akhon Ibrahim, Rustam Ali).
+- Public works (GB ADP): a 140 m concrete bridge from Machulu to Haldi (approved 2018, Rs 319 m, essentially fully spent by June 2024); school upgrades to high school (2019) and higher secondary (2022); a women's vocational centre (2023); flood bunds (2022); proposed dispensary and irrigation schemes; tehsil offices at Macholo-Talis.
+- Hazards: debris flows and flash floods on the Machulo Nallah in 2002 (8 mills, 2 bridges), 2008, 2011, 2012 and 2022; Talis mudflow 7 August 2010 (15 dead, 5 missing); 2025 floods collapsed the Haldi bridge across the river.
+- Machulo La: pass and ridge above the village with a view of K2, Broad Peak, the Gasherbrums, K6 and K7 (Masherbrum from further along the ridge). K2 is not visible from the village. No surveyed height: terrain data give about 4,300 m at the mapped pass; operators quote 4,100 to 5,200 m. 2 to 4 days on foot from Machulu (camps Khadi Broq about 3,800 m, Qouli Brangsa 4,150 to 4,300 m); packages USD 1,100 to 1,600. Season June to September; apricot blossom in early April. Wikipedia places it in Central Karakoram National Park, but no official map confirms this; permit and guide rules are disputed between sources.
+- Getting there: fly Islamabad to Skardu (weather-dependent), then about 4 hours by road; Machulu is 15 km (about 30 minutes) from Khaplu via the Saling bridge over the Shyok. Stay at the Felix Foundation guest house in the village or in Khaplu.
 - Machlovi: a family name meaning "from Machulu" (see https://machlovi.com/).
 - Not to be confused with Machil (Machhal) valley in Kupwara, Indian-administered Kashmir, or Machulo in Kachin State, Myanmar.
-- Machulo La: pass and ridge above the village, in Central Karakoram National Park, with a view of K2, Broad Peak, the Gasherbrums, K6, K7 and Masherbrum. K2 is not visible from the village itself. Stated heights range from 4,300 m (terrain data at the mapped pass) to 5,200 m (an operator's viewpoint figure). 2 to 4 days on foot from Machulu (camps: Khadi Broq about 3,800 m, Qouli Brangsa 4,150 to 4,300 m); 9 to 12 days as a package from Islamabad. Operators run it June to September. Permits: sources disagree (one operator and Dawn 2026 say open zone, no permit; the CKNP guide puts the Hushe approach in the park core zone, fee about PKR 2,000 per foreign trekker); operators include a licensed guide. Stay: Felix Guest House in the village, or Khaplu.
-- Getting there: about 4 hours by road from Skardu; 15 km (about 30 minutes) from Khaplu via the Saling bridge over the Shyok.
-- Hazards: debris flows and flash floods on the Machulo Nallah in 2002, 2008, 2011, 2012 and 2022.
 
 ## Pages
 
 - [Machulu](https://machulu.com/): overview and key facts
-- [History](https://machulu.com/history/): Machulu in the written record and the Khaplu region, with conflicting dates shown
-- [Khanqah-e-Mualla](https://machulu.com/khanqah-e-mualla/): the official record and unconfirmed claims
+- [History](https://machulu.com/history/): Machulu in the written record from the 1650s, and the Khaplu region, with conflicting dates shown
+- [Khanqah-e-Mualla](https://machulu.com/khanqah-e-mualla/): the official record, tradition, leadership
 - [Climbers](https://machulu.com/mountaineering/): K2 summiters, rescuers, the climbing school
-- [Life today](https://machulu.com/today/): water, glacier grafting, power, schools, health, community groups, wildlife and hazards
-- [Visiting](https://machulu.com/visit/): getting there, the Machulo La trek day by day, seasons, permits and hazards
+- [Life today](https://machulu.com/today/): water, glacier grafting, power, schools, health, public works, community, wildlife and hazards
+- [Visiting](https://machulu.com/visit/): plan your trip at a glance, getting there, the Machulo La trek day by day, seasons, permits
 - [FAQ](https://machulu.com/faq/): short sourced answers: location, spellings, altitude, Skardu to Machulu, K2 view, trek length, permits, population, language, religion
 - [Photos](https://machulu.com/photos/): Machulu in July 2017, photographed by Husam Machlovi (https://husammachlovi.com/)
-- [Sources](https://machulu.com/sources/): full source catalog with reliability ratings and known errors
+- [Sources](https://machulu.com/sources/): full source catalog with reliability ratings, revision history and errors that circulate online
