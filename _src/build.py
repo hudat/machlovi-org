@@ -587,17 +587,17 @@ for n, cap, alt, w, h, cls, anchor in PHOTOS:
 page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.com",
  "Photographs of Machulu village in Ghanche, Gilgit-Baltistan, taken by Husam Machlovi in July 2017: Khanqah-e-Mualla, terraced fields, houses, lanes, valleys and family.",
  "Photos",
- 'Machulu in July 2017, photographed by <a href="https://husammachlovi.com/">Husam Machlovi</a>.',
- '<section><div class="gallery">' + "\n".join(figs) + '''</div><p class="muted">All photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in Machulu in July 2017 [[photos]]. Photos © Husam Machlovi. Please ask before reusing them; credit “Husam Machlovi / machulu.com”.</p></section>
+ 'Machulu in July 2017, photographed by <a href="https://husammachlovi.com/">Husam Machlovi</a>. Free to reuse with credit, under <a href="#reuse">CC BY 4.0</a>.',
+ '<section><div class="gallery">' + "\n".join(figs) + '''</div><p class="muted" id="reuse">All photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in Machulu in July 2017 [[photos]]. You are free to reuse them, including commercially, under a <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">Creative Commons Attribution 4.0 (CC BY 4.0)</a> licence, as long as you credit “Photo: Husam Machlovi / machulu.com”. Click any photo for a larger version.</p></section>
 <section><h2>More images elsewhere</h2><ul>
 <li>Freely licensed photos of Machulu on Wikimedia Commons [[commons_cat]].</li>
 <li>“Shyok Valley from Machilu”, an illustration in Captain Adair’s <em>A Summer in High Asia</em> (1899), out of copyright [[adair]].</li>
 </ul><p class="muted">Have older photos of Machulu? <a href="/about/">Please share them</a>.</p></section>''',
  hero=None, kind="CollectionPage",
  schema=[{"@type": "Person", "@id": "https://machlovi.com/#husam", "name": "Husam Machlovi", "url": "https://husammachlovi.com/", "sameAs": ["https://husammachlovi.com/"]}] +
-        [{"@type": "ImageObject", "contentUrl": SITE + f"/photos/{n}-1200.webp", "name": cap, "description": alt,
+        [{"@type": "ImageObject", "contentUrl": SITE + f"/photos/{n}-2000.webp", "thumbnailUrl": SITE + f"/photos/{n}-700.webp", "name": cap, "description": alt,
           "creator": {"@id": "https://machlovi.com/#husam"}, "copyrightHolder": {"@id": "https://machlovi.com/#husam"},
-          "creditText": "Husam Machlovi", "copyrightNotice": "© Husam Machlovi", "dateCreated": "2017-07",
+          "creditText": "Photo: Husam Machlovi / machulu.com", "copyrightNotice": "© 2017 Husam Machlovi, CC BY 4.0", "license": "https://creativecommons.org/licenses/by/4.0/", "acquireLicensePage": SITE + "/photos/#reuse", "dateCreated": "2017-07",
           "contentLocation": {"@id": SITE + "/#machulu"}} for n, cap, alt, *_ in PHOTOS])
 
 # ---- faq
@@ -661,7 +661,7 @@ page("/about/", "About machulu.com | Machulu’s community and heritage site",
  """
 <section>
 <h2>Who keeps it</h2>
-<p>The site is kept by the Machlovi family. The family name was created by Enayatullah Machlovi and means “from Machulu”; the story of the name is at <a href="https://machlovi.com/">machlovi.com</a> [[family]]. Photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in July 2017.</p>
+<p>The site is kept by the Machlovi family. The family name was created by Enayatullah Machlovi and means “from Machulu”; the story of the name is at <a href="https://machlovi.com/">machlovi.com</a> [[family]]. Photos on this site were taken by <a href="https://husammachlovi.com/">Husam Machlovi</a> in July 2017. They are free to reuse under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license">CC BY 4.0</a>, with the credit “Photo: Husam Machlovi / machulu.com” (<a href="/photos/#reuse">details</a>).</p>
 </section>
 <section>
 <h2>How facts are sourced</h2>
@@ -703,7 +703,7 @@ page("/sources/", "Machulu sources: what the public record says | machulu.com",
  _toc_html + _html, kind="CollectionPage")
 
 # ---------------------------------------------------------------- render
-CSS_VER = "5"
+CSS_VER = "6"
 def render(p):
     used = []  # one note per distinct cluster of sources
     def cite(m):
@@ -721,7 +721,7 @@ def render(p):
     hero_html, og_img = "", SITE + "/photos/village-among-poplars.jpg"
     if p["hero"]:
         n, alt = p["hero"]
-        hero_html = f'<div class="hero-image">{pic(n, alt, lazy=False)}</div>'
+        hero_html = f'<div class="hero-image">{pic(n, alt, lazy=False)}' + f'<p class="photo-credit">Photo: <a href="https://husammachlovi.com/">Husam Machlovi</a> · <a href="/photos/#reuse">CC BY 4.0</a></p>' + '</div>'
         og_img = SITE + f"/photos/{n}-1200.webp"
         if n in ("village-among-poplars", "mosque-beneath-peaks", "harvest-path-peaks"):
             og_img = SITE + f"/photos/{n}.jpg"
@@ -731,7 +731,7 @@ def render(p):
         n, alt = p["hero"]
         hero_html = ""
         img = pic(n, alt, lazy=False).replace('sizes="(max-width: 760px) 100vw, 760px"', 'sizes="100vw"').replace(f'/photos/{n}-2000.webp 2000w"', f'/photos/{n}-2000.webp 2000w, /photos/{n}-2800.webp 2800w"')
-        cover_html = (f'<div class="cover">{img}'
+        cover_html = (f'<div class="cover">{img}' + f'<p class="photo-credit">Photo: <a href="https://husammachlovi.com/">Husam Machlovi</a> · <a href="/photos/#reuse">CC BY 4.0</a></p>' +
                       f'<div class="cover-text"><h1>{html.escape(p["h1"])}</h1><p class="lede">{p["lede"]}</p></div></div>')
     else:
         cover_html = ""

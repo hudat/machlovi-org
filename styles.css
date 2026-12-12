@@ -238,3 +238,11 @@ main.has-cover .facts { margin-top: 18px; }
 .cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 @media (max-width: 520px) { .pcards, .cards-3 { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .pcards a, .pcards img { transition: none; } .pcards a:hover { transform: none; } .pcards a:hover img { transform: none; } }
+
+/* v6: photo credit on covers and hero images */
+.hero-image { position: relative; }
+.photo-credit { position: absolute; right: 10px; bottom: 8px; z-index: 2; margin: 0; padding: 3px 9px; border-radius: 999px; background: rgba(0,0,0,0.42); color: rgba(255,255,255,0.88); font-family: var(--sans, system-ui, sans-serif); font-size: 0.7rem; line-height: 1.4; -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+.photo-credit a { color: #fff; text-decoration: none; }
+.photo-credit a:hover, .photo-credit a:focus-visible { text-decoration: underline; }
+.cover .photo-credit { right: 14px; bottom: 12px; }
+@media (max-width: 760px) { .cover .photo-credit { top: 10px; bottom: auto; } }
