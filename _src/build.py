@@ -165,7 +165,7 @@ def locator_map():
 def pic(name, alt, w=1200, h=800, cls="", lazy=True, pos=""):
     st = f' style="object-position:{pos}"' if pos else ""
     load = 'loading="lazy" ' if lazy else 'fetchpriority="high" '
-    return (f'<img class="{cls}" src="/photos/{name}-700.webp" srcset="/photos/{name}-700.webp 700w, /photos/{name}-1200.webp 1200w" '
+    return (f'<img class="{cls}" src="/photos/{name}-700.webp" srcset="/photos/{name}-700.webp 700w, /photos/{name}-1200.webp 1200w, /photos/{name}-2000.webp 2000w" '
             f'sizes="(max-width: 760px) 100vw, 760px" alt="{html.escape(alt + '. Photo by Husam Machlovi')}" width="{w}" height="{h}" {load}decoding="async"{st} />')
 
 PAGES = []
@@ -204,16 +204,18 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 
 <section>
 <h2>Explore</h2>
-<div class="cards">
-  <a href="/history/"><b>History</b><span>From Thomson’s “Machulu river” in 1847 to the kingdom of Khaplu.</span></a>
-  <a href="/khanqah-e-mualla/"><b>Khanqah-e-Mualla</b><span>The 19th-century khanqah at the heart of the village.</span></a>
-  <a href="/mountaineering/"><b>Climbers</b><span>Machulu’s K2 summiters, rescuers and its climbing school.</span></a>
-  <a href="/today/"><b>Life today</b><span>Water, power, schools, health and the hazards the village lives with.</span></a>
-  <a href="/visit/"><b>Visiting</b><span>Getting there, and the Machulo La trek to a view of K2.</span></a>
-  <a href="/photos/"><b>Photos</b><span>Machulu in July 2017, photographed by Husam Machlovi.</span></a>
+<div class="pcards">
+  <a href="/history/"><img src="/photos/wooden-gallery-700.webp" srcset="/photos/wooden-gallery-700.webp 700w, /photos/wooden-gallery-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>History</b><span>From Thomson’s “Machulu river” in 1847 to the kingdom of Khaplu.</span></a>
+  <a href="/khanqah-e-mualla/"><img src="/photos/mosque-beneath-peaks-700.webp" srcset="/photos/mosque-beneath-peaks-700.webp 700w, /photos/mosque-beneath-peaks-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>Khanqah-e-Mualla</b><span>The 19th-century khanqah at the heart of the village.</span></a>
+  <a href="/mountaineering/"><img src="/photos/village-below-peaks-700.webp" srcset="/photos/village-below-peaks-700.webp 700w, /photos/village-below-peaks-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>Climbers</b><span>Machulu’s K2 summiters, rescuers and its climbing school.</span></a>
+  <a href="/today/"><img src="/photos/working-the-terraces-700.webp" srcset="/photos/working-the-terraces-700.webp 700w, /photos/working-the-terraces-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>Life today</b><span>Water, power, schools, health and the hazards the village lives with.</span></a>
+  <a href="/visit/"><img src="/photos/valley-view-700.webp" srcset="/photos/valley-view-700.webp 700w, /photos/valley-view-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>Visiting</b><span>Getting there, and the Machulo La trek to a view of K2.</span></a>
+  <a href="/photos/"><img src="/photos/covered-lane-700.webp" srcset="/photos/covered-lane-700.webp 700w, /photos/covered-lane-1200.webp 1200w" sizes="(max-width: 520px) 100vw, 380px" alt="" width="700" height="467" loading="lazy" decoding="async" /><b>Photos</b><span>Machulu in July 2017, photographed by Husam Machlovi.</span></a>
+</div>
+<div class="cards cards-3">
   <a href="/faq/"><b>Questions</b><span>Short, sourced answers: where it is, altitude, how to get there, the K2 trek.</span></a>
   <a href="/sources/"><b>Sources</b><span>The sources behind this site, and how reliable each one is.</span></a>
-  <a href="https://machlovi.com/"><b>The Machlovi name</b><span>The family name that means “from Machulu”, on machlovi.com.</span></a>
+  <a href="https://machlovi.com/" target="_blank" rel="noopener"><b>The Machlovi name</b><span>The family name that means “from Machulu”, on machlovi.com.</span></a>
 </div>
 </section>
 
@@ -222,7 +224,7 @@ page("/", "Machulu, Ghanche: a village in Gilgit-Baltistan | machulu.com",
 <p>Machulu has no Wikipedia article and no community website, and much of what circulates online about it is copied without checking. This site gathers what can be sourced, says plainly where sources disagree, and invites the people of Machulu to add what only they know. It is kept by the <a href="https://machlovi.com/">Machlovi family</a>, whose name means “from Machulu” [[family]]. Its photographs were taken in Machulu by <a href="https://husammachlovi.com/">Husam Machlovi</a> in July 2017 [[photos]]. <a href="/about/">More about this site</a>.</p>
 </section>
 """,
- hero=("village-among-poplars", "Houses among poplars and orchards in Machulu, beneath the Karakoram"),
+ hero=("harvest-path-peaks", "A path between harvested fields and fruit trees beneath jagged Karakoram peaks, Machulu"),
  kind="WebPage")
 
 # ---- history
@@ -581,7 +583,7 @@ figs = []
 for n, cap, alt, w, h, cls, anchor in PHOTOS:
     idattr = f' id="{anchor}"' if anchor else ""
     c = f' class="{cls}"' if cls else ""
-    figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-1200.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap).replace("Husam Machlovi", HUSAM)}</figcaption></figure>')
+    figs.append(f'<figure{c}{idattr}><a class="zoom" href="/photos/{n}-2000.webp">{pic(n, alt, w, h)}</a><figcaption>{html.escape(cap).replace("Husam Machlovi", HUSAM)}</figcaption></figure>')
 page("/photos/", "Photos of Machulu, Ghanche, Gilgit-Baltistan (2017) | machulu.com",
  "Photographs of Machulu village in Ghanche, Gilgit-Baltistan, taken by Husam Machlovi in July 2017: Khanqah-e-Mualla, terraced fields, houses, lanes, valleys and family.",
  "Photos",
@@ -701,7 +703,7 @@ page("/sources/", "Machulu sources: what the public record says | machulu.com",
  _toc_html + _html, kind="CollectionPage")
 
 # ---------------------------------------------------------------- render
-CSS_VER = "4"
+CSS_VER = "5"
 def render(p):
     used = []  # one note per distinct cluster of sources
     def cite(m):
@@ -721,14 +723,14 @@ def render(p):
         n, alt = p["hero"]
         hero_html = f'<div class="hero-image">{pic(n, alt, lazy=False)}</div>'
         og_img = SITE + f"/photos/{n}-1200.webp"
-        if n in ("village-among-poplars", "mosque-beneath-peaks"):
+        if n in ("village-among-poplars", "mosque-beneath-peaks", "harvest-path-peaks"):
             og_img = SITE + f"/photos/{n}.jpg"
 
     cover = p["path"] == "/"
     if cover:
         n, alt = p["hero"]
         hero_html = ""
-        img = pic(n, alt, lazy=False).replace('sizes="(max-width: 760px) 100vw, 760px"', 'sizes="100vw"')
+        img = pic(n, alt, lazy=False).replace('sizes="(max-width: 760px) 100vw, 760px"', 'sizes="100vw"').replace(f'/photos/{n}-2000.webp 2000w"', f'/photos/{n}-2000.webp 2000w, /photos/{n}-2800.webp 2800w"')
         cover_html = (f'<div class="cover">{img}'
                       f'<div class="cover-text"><h1>{html.escape(p["h1"])}</h1><p class="lede">{p["lede"]}</p></div></div>')
     else:
